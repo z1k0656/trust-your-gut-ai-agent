@@ -1,0 +1,1233 @@
+{
+ "summary": {
+  "n": 100,
+  "success": 77,
+  "first_try": 5,
+  "mean_tries_ok": 2.17,
+  "ms_p50": 818,
+  "ms_p95": 5187,
+  "wrong_clicks": 0
+ },
+ "results": [
+  {
+   "label": "13 16 Split",
+   "ok": false,
+   "tries": 11,
+   "seen": [
+    "13 16 ?nlit",
+    "16 Straight",
+    "13 Straight",
+    "13 16 Spilt",
+    "13 14 16 17 Cornor",
+    "13 - 18 Six Lino",
+    "13 14 16 17 Cornor",
+    "13 14 16 17 Corner",
+    "13 - 18 Six Line",
+    "16 Straight",
+    "13 Straight"
+   ],
+   "ms": 5387
+  },
+  {
+   "label": "28 31 Split",
+   "ok": false,
+   "tries": 11,
+   "seen": [
+    "28 31 Spilt",
+    "31 Straight",
+    "28 Stralght",
+    "28 31 Spiit",
+    "28 29 31 32 Cornor",
+    "28 - 33 Six Lino",
+    "28 29 31 32 Cornor",
+    "31 Straight",
+    "28 - 33 Six Line",
+    "31 Straight",
+    "28 Straight"
+   ],
+   "ms": 5417
+  },
+  {
+   "label": "Black",
+   "ok": true,
+   "tries": 2,
+   "seen": [
+    "Biaok",
+    "Black"
+   ],
+   "ms": 589
+  },
+  {
+   "label": "7 - 12 Six Line",
+   "ok": true,
+   "tries": 2,
+   "seen": [
+    "7 - 12 Six Line",
+    "7 - 12 Six Line"
+   ],
+   "ms": 993
+  },
+  {
+   "label": "4 - 6 Street",
+   "ok": false,
+   "tries": 11,
+   "seen": [
+    "1st Dozon",
+    "4 - 6 Stroot",
+    "1 - 6 Six Lino",
+    "1st Dozon",
+    "1 - 6 Six Lino",
+    "1st Dozon",
+    "1 - 6 Six Lino",
+    "4 Straight",
+    "1st Dozon",
+    "4 - 6 Stroot",
+    "1st Dozon"
+   ],
+   "ms": 4981
+  },
+  {
+   "label": "10 Straight",
+   "ok": true,
+   "tries": 2,
+   "seen": [
+    "10 Straight",
+    "10 Straight"
+   ],
+   "ms": 823
+  },
+  {
+   "label": "18 21 Split",
+   "ok": false,
+   "tries": 11,
+   "seen": [
+    "18 Straight",
+    "18 21 Spilt",
+    "18 Straight",
+    "17 18 20 21 Cornor",
+    "18 Straight",
+    "17 18 20 21 Cornor",
+    "18 Straight",
+    "18 21 Spilt",
+    "17 18 Spilt",
+    "21 Straight",
+    "18 Straight"
+   ],
+   "ms": 4693
+  },
+  {
+   "label": "13 14 16 17 Corner",
+   "ok": true,
+   "tries": 5,
+   "seen": [
+    "",
+    "13 14 16 17 Cornor",
+    "13 14 Spilt",
+    "13 16 Spilt",
+    "13 14 16 17 Corner"
+   ],
+   "ms": 1953
+  },
+  {
+   "label": "26 27 29 30 Corner",
+   "ok": true,
+   "tries": 2,
+   "seen": [
+    "",
+    "26 27 29 30 Corner"
+   ],
+   "ms": 715
+  },
+  {
+   "label": "4 - 6 Street",
+   "ok": false,
+   "tries": 11,
+   "seen": [
+    "1st Dozon",
+    "4 - 6 Stroot",
+    "1 - 6 Six Lino",
+    "1st Dozon",
+    "4 - 6 Stroot",
+    "1st Dozon",
+    "1 - 6 Six Lino",
+    "4 Straight",
+    "1st Dozon",
+    "4 - 9 Six Lino",
+    "1st Dozon"
+   ],
+   "ms": 4983
+  },
+  {
+   "label": "24 Straight",
+   "ok": true,
+   "tries": 2,
+   "seen": [
+    "24 Straight",
+    "24 Straight"
+   ],
+   "ms": 712
+  },
+  {
+   "label": "25 26 28 29 Corner",
+   "ok": true,
+   "tries": 3,
+   "seen": [
+    "",
+    "25 26 28 29 Cornor",
+    "25 26 28 29 Corner"
+   ],
+   "ms": 894
+  },
+  {
+   "label": "31 34 Split",
+   "ok": true,
+   "tries": 4,
+   "seen": [
+    "31 34 Spiit",
+    "34 Straight",
+    "31 34 Spilt",
+    "31 34 Split"
+   ],
+   "ms": 1621
+  },
+  {
+   "label": "22 - 24 Street",
+   "ok": false,
+   "tries": 11,
+   "seen": [
+    "22 - 24 Stroot",
+    "22 - 27 Six Lino",
+    "22 - 24 Stroot",
+    "2nd Dozon",
+    "22 Straight",
+    "2nd Dozon",
+    "22 Straight",
+    "22 - 27 Six Lino",
+    "2nd Dozon",
+    "22 - 27 Six Lino",
+    "19 - 24 Six Line"
+   ],
+   "ms": 5336
+  },
+  {
+   "label": "5 Straight",
+   "ok": true,
+   "tries": 2,
+   "seen": [
+    "5 Straight",
+    "5 Straight"
+   ],
+   "ms": 709
+  },
+  {
+   "label": "16 19 Split",
+   "ok": false,
+   "tries": 11,
+   "seen": [
+    "19 Straight",
+    "19 Straight",
+    "16 19 Spiit",
+    "16 - 21 Six Lino",
+    "",
+    "19 - 21 Stroot",
+    "16 19 Spilt",
+    "16 17 19 20 Cornor",
+    "16 - 21 Six Lino",
+    "19 Straight",
+    "16 Straight"
+   ],
+   "ms": 5066
+  },
+  {
+   "label": "12 Straight",
+   "ok": true,
+   "tries": 2,
+   "seen": [
+    "12 Straight",
+    "12 Straight"
+   ],
+   "ms": 822
+  },
+  {
+   "label": "25 Straight",
+   "ok": true,
+   "tries": 2,
+   "seen": [
+    "25 Straight",
+    "25 Straight"
+   ],
+   "ms": 933
+  },
+  {
+   "label": "1 Straight",
+   "ok": true,
+   "tries": 2,
+   "seen": [
+    "1 Straight",
+    "1 Straight"
+   ],
+   "ms": 714
+  },
+  {
+   "label": "8 Straight",
+   "ok": true,
+   "tries": 2,
+   "seen": [
+    "8 Straight",
+    "8 Straight"
+   ],
+   "ms": 823
+  },
+  {
+   "label": "22 - 27 Six Line",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "22 - 27 Six Line"
+   ],
+   "ms": 646
+  },
+  {
+   "label": "23 24 Split",
+   "ok": true,
+   "tries": 2,
+   "seen": [
+    "23 24 Spilt",
+    "23 24 Split"
+   ],
+   "ms": 818
+  },
+  {
+   "label": "3 Straight",
+   "ok": true,
+   "tries": 2,
+   "seen": [
+    "3 Stralght",
+    "3 Straight"
+   ],
+   "ms": 761
+  },
+  {
+   "label": "4 - 6 Street",
+   "ok": false,
+   "tries": 11,
+   "seen": [
+    "1st ?0???",
+    "1st Dozon",
+    "1st Dozen",
+    "1st Dozen",
+    "4 - 6 Stroot",
+    "1st Dozon",
+    "1 - 6 Six Lino",
+    "4 Straight",
+    "1st Dozon",
+    "4 - 9 Six Line",
+    "1st Dozon"
+   ],
+   "ms": 4251
+  },
+  {
+   "label": "4 - 9 Six Line",
+   "ok": true,
+   "tries": 2,
+   "seen": [
+    "4 - 9 Six Lino",
+    "4 - 9 Six Line"
+   ],
+   "ms": 834
+  },
+  {
+   "label": "0 Straight",
+   "ok": true,
+   "tries": 2,
+   "seen": [
+    "0 Straight",
+    "0 Straight"
+   ],
+   "ms": 770
+  },
+  {
+   "label": "33 Straight",
+   "ok": true,
+   "tries": 4,
+   "seen": [
+    "33 Straight",
+    "33 36 Spilt",
+    "33 Stralght",
+    "33 Straight"
+   ],
+   "ms": 1531
+  },
+  {
+   "label": "24 Straight",
+   "ok": true,
+   "tries": 2,
+   "seen": [
+    "24 Straight",
+    "24 Straight"
+   ],
+   "ms": 825
+  },
+  {
+   "label": "19 - 21 Street",
+   "ok": false,
+   "tries": 11,
+   "seen": [
+    "2nd Dozon",
+    "19 - 24 Six Line",
+    "2nd Dozon",
+    "2nd Dozen",
+    "19 - 21 Stroot",
+    "2nd Dozon",
+    "19 - 21 Stroot",
+    "19 - 24 Six Lino",
+    "2nd Dozon",
+    "19 - 24 Six Lino",
+    "2nd Dozon"
+   ],
+   "ms": 4721
+  },
+  {
+   "label": "34 Straight",
+   "ok": true,
+   "tries": 2,
+   "seen": [
+    "34 Straight",
+    "34 Straight"
+   ],
+   "ms": 712
+  },
+  {
+   "label": "7 - 12 Six Line",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "7 - 12 Six Line"
+   ],
+   "ms": 642
+  },
+  {
+   "label": "17 18 Split",
+   "ok": false,
+   "tries": 11,
+   "seen": [
+    "17 18 Spilt",
+    "17 18 20 21 Cornor",
+    "17 18 Spilt",
+    "17 Straight",
+    "18 Stralght",
+    "17 Straight",
+    "",
+    "",
+    "17 Straight",
+    "17 18 20 21 Cornor",
+    "14 15 17 18 Corner"
+   ],
+   "ms": 4938
+  },
+  {
+   "label": "29 Straight",
+   "ok": true,
+   "tries": 2,
+   "seen": [
+    "29 Straight",
+    "29 Straight"
+   ],
+   "ms": 707
+  },
+  {
+   "label": "13 - 15 Street",
+   "ok": false,
+   "tries": 11,
+   "seen": [
+    "13 - 15 Stroot",
+    "13 - 18 Six Line",
+    "13 - 15 Stroot",
+    "2nd Dozon",
+    "13 Straight",
+    "13 - 18 Six Lino",
+    "13 Straight",
+    "13 Straight",
+    "2nd Dozon",
+    "13 - 18 Six Lino",
+    "10 - 15 Six Line"
+   ],
+   "ms": 5395
+  },
+  {
+   "label": "1st Dozen",
+   "ok": true,
+   "tries": 2,
+   "seen": [
+    "1st Dozon",
+    "1st Dozen"
+   ],
+   "ms": 654
+  },
+  {
+   "label": "1 Straight",
+   "ok": true,
+   "tries": 2,
+   "seen": [
+    "1 Straight",
+    "1 Straight"
+   ],
+   "ms": 766
+  },
+  {
+   "label": "1 - 6 Six Line",
+   "ok": true,
+   "tries": 2,
+   "seen": [
+    "1 - 6 Six Lino",
+    "1 - 6 Six Line"
+   ],
+   "ms": 766
+  },
+  {
+   "label": "1 Straight",
+   "ok": true,
+   "tries": 2,
+   "seen": [
+    "1 Straight",
+    "1 Straight"
+   ],
+   "ms": 652
+  },
+  {
+   "label": "31 34 Split",
+   "ok": false,
+   "tries": 11,
+   "seen": [
+    "31 34 Spilt",
+    "34 Straight",
+    "31 Straight",
+    "31 34 Spilt",
+    "31 32 34 35 Corner",
+    "31 - 36 Six Lino",
+    "31 32 34 35 Corner",
+    "34 Straight",
+    "31 ?t??????",
+    "34 Straight",
+    "31 Straight"
+   ],
+   "ms": 5370
+  },
+  {
+   "label": "28 - 33 Six Line",
+   "ok": true,
+   "tries": 3,
+   "seen": [
+    "28 - 33 Six Lino",
+    "3rd Dozon",
+    "28 - 33 Six Line"
+   ],
+   "ms": 1468
+  },
+  {
+   "label": "00 Straight",
+   "ok": true,
+   "tries": 2,
+   "seen": [
+    "",
+    "00 Straight"
+   ],
+   "ms": 644
+  },
+  {
+   "label": "Odd",
+   "ok": true,
+   "tries": 2,
+   "seen": [
+    "Ddd",
+    "Odd"
+   ],
+   "ms": 692
+  },
+  {
+   "label": "22 - 24 Street",
+   "ok": true,
+   "tries": 2,
+   "seen": [
+    "22 - 24 Stroot",
+    "22 - 24 Street"
+   ],
+   "ms": 828
+  },
+  {
+   "label": "32 Straight",
+   "ok": true,
+   "tries": 2,
+   "seen": [
+    "32 Straight",
+    "32 Straight"
+   ],
+   "ms": 820
+  },
+  {
+   "label": "16 Straight",
+   "ok": true,
+   "tries": 2,
+   "seen": [
+    "16 Straight",
+    "16 Straight"
+   ],
+   "ms": 822
+  },
+  {
+   "label": "23 24 26 27 Corner",
+   "ok": false,
+   "tries": 11,
+   "seen": [
+    "",
+    "23 24 26 27 Cornor",
+    "23 24 Spilt",
+    "23 24 26 27 Cornor",
+    "24 27 Spiit",
+    "23 26 Spilt",
+    "24 Straight",
+    "27 Stralght",
+    "23 Straight",
+    "26 27 Spilt",
+    "23 24 ??ii?"
+   ],
+   "ms": 4575
+  },
+  {
+   "label": "34 Straight",
+   "ok": true,
+   "tries": 2,
+   "seen": [
+    "34 Straight",
+    "34 Straight"
+   ],
+   "ms": 767
+  },
+  {
+   "label": "1 Straight",
+   "ok": true,
+   "tries": 2,
+   "seen": [
+    "1 Straight",
+    "1 Straight"
+   ],
+   "ms": 712
+  },
+  {
+   "label": "27 Straight",
+   "ok": true,
+   "tries": 2,
+   "seen": [
+    "27 Stralght",
+    "27 Straight"
+   ],
+   "ms": 776
+  },
+  {
+   "label": "17 18 20 21 Corner",
+   "ok": true,
+   "tries": 2,
+   "seen": [
+    "",
+    "17 18 20 21 Corner"
+   ],
+   "ms": 720
+  },
+  {
+   "label": "4 - 6 Street",
+   "ok": false,
+   "tries": 11,
+   "seen": [
+    "1 - 6 Six Line",
+    "4 - 6 Stroot",
+    "1 - 6 Six Lino",
+    "1st Dozon",
+    "1 - 6 Six Lino",
+    "1st Dozon",
+    "1 - 6 Six Lino",
+    "4 Straight",
+    "1st Dozon",
+    "4 - 6 Stroot",
+    "1st Dozon"
+   ],
+   "ms": 5052
+  },
+  {
+   "label": "23 Straight",
+   "ok": true,
+   "tries": 2,
+   "seen": [
+    "23 Stralght",
+    "23 Straight"
+   ],
+   "ms": 765
+  },
+  {
+   "label": "26 27 29 30 Corner",
+   "ok": false,
+   "tries": 11,
+   "seen": [
+    "",
+    "26 27 29 30 Cornor",
+    "27 Stralght",
+    "26 27 29 30 Cornor",
+    "27 Straight",
+    "26 27 29 30 Cornor",
+    "27 Straight",
+    "27 30 Spilt",
+    "26 Straight",
+    "29 30 Spiit",
+    "27 Straight"
+   ],
+   "ms": 4925
+  },
+  {
+   "label": "28 29 31 32 Corner",
+   "ok": true,
+   "tries": 3,
+   "seen": [
+    "",
+    "28 29 31 32 Cornor",
+    "28 29 31 32 Corner"
+   ],
+   "ms": 950
+  },
+  {
+   "label": "17 18 Split",
+   "ok": true,
+   "tries": 2,
+   "seen": [
+    "17 18 Spilt",
+    "17 18 Split"
+   ],
+   "ms": 759
+  },
+  {
+   "label": "20 23 Split",
+   "ok": false,
+   "tries": 11,
+   "seen": [
+    "20 ?? ?????",
+    "23 Stralght",
+    "20 Straight",
+    "20 23 Spilt",
+    "20 21 23 24 Corner",
+    "",
+    "20 21 23 24 Cornor",
+    "20 21 23 24 Corner",
+    "19 20 22 23 Cornor",
+    "23 Straight",
+    "20 Straight"
+   ],
+   "ms": 4873
+  },
+  {
+   "label": "17 18 Split",
+   "ok": true,
+   "tries": 2,
+   "seen": [
+    "17 18 Spilt",
+    "17 18 Split"
+   ],
+   "ms": 756
+  },
+  {
+   "label": "32 35 Split",
+   "ok": false,
+   "tries": 11,
+   "seen": [
+    "32 Straight",
+    "32 35 Spiit",
+    "32 Stralght",
+    "31 32 Spiit",
+    "",
+    "",
+    "",
+    "32 35 Spiit",
+    "32 Straight",
+    "",
+    "32 Straight"
+   ],
+   "ms": 4393
+  },
+  {
+   "label": "17 18 20 21 Corner",
+   "ok": true,
+   "tries": 2,
+   "seen": [
+    "17 18 20 21 Cornor",
+    "17 18 20 21 Corner"
+   ],
+   "ms": 837
+  },
+  {
+   "label": "4 - 6 Street",
+   "ok": false,
+   "tries": 11,
+   "seen": [
+    "1 - 6 Six Lino",
+    "4 - 6 Stroot",
+    "1 - 6 Six Lino",
+    "1st Dozon",
+    "1 - 6 Six Lino",
+    "1st Dozon",
+    "1 - 6 Six Lino",
+    "4 Stralght",
+    "1st Dozon",
+    "4 - 6 Stroot",
+    "1 - 6 Six Lino"
+   ],
+   "ms": 5081
+  },
+  {
+   "label": "25 - 27 Street",
+   "ok": true,
+   "tries": 2,
+   "seen": [
+    "25 - 27 Stroot",
+    "25 - 27 Street"
+   ],
+   "ms": 770
+  },
+  {
+   "label": "19 20 Split",
+   "ok": false,
+   "tries": 11,
+   "seen": [
+    "19 ?? ?????",
+    "19 20 Spiit",
+    "16 17 19 20 Cornor",
+    "19 Straight",
+    "20 Straight",
+    "19 Straight",
+    "20 Straight",
+    "20 Straight",
+    "",
+    "",
+    "16 17 19 20 Corner"
+   ],
+   "ms": 4405
+  },
+  {
+   "label": "1 - 6 Six Line",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "1 - 6 Six Line"
+   ],
+   "ms": 637
+  },
+  {
+   "label": "22 Straight",
+   "ok": true,
+   "tries": 2,
+   "seen": [
+    "22 Straight",
+    "22 Straight"
+   ],
+   "ms": 713
+  },
+  {
+   "label": "9 Straight",
+   "ok": true,
+   "tries": 2,
+   "seen": [
+    "9 Stralght",
+    "9 Straight"
+   ],
+   "ms": 763
+  },
+  {
+   "label": "28 29 Split",
+   "ok": true,
+   "tries": 2,
+   "seen": [
+    "28 29 Spilt",
+    "28 29 Split"
+   ],
+   "ms": 696
+  },
+  {
+   "label": "31 32 Split",
+   "ok": true,
+   "tries": 2,
+   "seen": [
+    "31 32 Spilt",
+    "31 32 Split"
+   ],
+   "ms": 757
+  },
+  {
+   "label": "12 Straight",
+   "ok": true,
+   "tries": 2,
+   "seen": [
+    "12 Straight",
+    "12 Straight"
+   ],
+   "ms": 709
+  },
+  {
+   "label": "16 - 21 Six Line",
+   "ok": false,
+   "tries": 11,
+   "seen": [
+    "2nd ?????",
+    "16 - 21 Six Lino",
+    "2nd Dozon",
+    "2nd Dozen",
+    "16 Straight",
+    "2nd Dozon",
+    "16 Straight",
+    "16 - 21 Six Lino",
+    "2nd Oo?vn",
+    "16 - 21 Six Lino",
+    "2nd Dozon"
+   ],
+   "ms": 4481
+  },
+  {
+   "label": "31 - 36 Six Line",
+   "ok": true,
+   "tries": 2,
+   "seen": [
+    "31 - 36 Six Lino",
+    "31 - 36 Six Line"
+   ],
+   "ms": 772
+  },
+  {
+   "label": "34 Straight",
+   "ok": true,
+   "tries": 2,
+   "seen": [
+    "34 Straight",
+    "34 Straight"
+   ],
+   "ms": 655
+  },
+  {
+   "label": "High",
+   "ok": true,
+   "tries": 2,
+   "seen": [
+    "High",
+    "High"
+   ],
+   "ms": 692
+  },
+  {
+   "label": "19 20 Split",
+   "ok": true,
+   "tries": 2,
+   "seen": [
+    "19 20 Spilt",
+    "19 20 Split"
+   ],
+   "ms": 755
+  },
+  {
+   "label": "13 14 16 17 Corner",
+   "ok": true,
+   "tries": 7,
+   "seen": [
+    "",
+    "13 14 16 17 Cornor",
+    "13 14 Spiit",
+    "13 16 Spilt",
+    "14 17 Spilt",
+    "13 14 16 17 Cornor",
+    "13 14 16 17 Corner"
+   ],
+   "ms": 2830
+  },
+  {
+   "label": "36 Straight",
+   "ok": true,
+   "tries": 2,
+   "seen": [
+    "36 Stralght",
+    "36 Straight"
+   ],
+   "ms": 769
+  },
+  {
+   "label": "20 21 23 24 Corner",
+   "ok": true,
+   "tries": 2,
+   "seen": [
+    "20 21 23 24 Cornor",
+    "20 21 23 24 Corner"
+   ],
+   "ms": 839
+  },
+  {
+   "label": "34 Straight",
+   "ok": true,
+   "tries": 2,
+   "seen": [
+    "34 Straight",
+    "34 Straight"
+   ],
+   "ms": 711
+  },
+  {
+   "label": "34 35 Split",
+   "ok": true,
+   "tries": 2,
+   "seen": [
+    "34 35 Spilt",
+    "34 35 Split"
+   ],
+   "ms": 703
+  },
+  {
+   "label": "26 27 Split",
+   "ok": true,
+   "tries": 2,
+   "seen": [
+    "26 27 Spilt",
+    "26 27 Split"
+   ],
+   "ms": 758
+  },
+  {
+   "label": "23 24 26 27 Corner",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "23 24 26 27 Corner"
+   ],
+   "ms": 662
+  },
+  {
+   "label": "26 27 Split",
+   "ok": true,
+   "tries": 2,
+   "seen": [
+    "26 27 Spilt",
+    "26 27 Split"
+   ],
+   "ms": 700
+  },
+  {
+   "label": "8 Straight",
+   "ok": true,
+   "tries": 2,
+   "seen": [
+    "8 Straight",
+    "8 Straight"
+   ],
+   "ms": 709
+  },
+  {
+   "label": "32 33 35 36 Corner",
+   "ok": true,
+   "tries": 2,
+   "seen": [
+    "32 33 35 36 Cornor",
+    "32 33 35 36 Corner"
+   ],
+   "ms": 829
+  },
+  {
+   "label": "16 17 19 20 Corner",
+   "ok": true,
+   "tries": 2,
+   "seen": [
+    "16 17 19 20 Cornor",
+    "16 17 19 20 Corner"
+   ],
+   "ms": 893
+  },
+  {
+   "label": "19 22 Split",
+   "ok": false,
+   "tries": 11,
+   "seen": [
+    "19 22 Spilt",
+    "22 Straight",
+    "19 22 Spilt",
+    "19 - 24 Six Lino",
+    "19 22 Spilt",
+    "22 - ?? ??????",
+    "19 22 Spiit",
+    "22 Straight",
+    "19 - 24 Six Lino",
+    "22 Straight",
+    "19 Straight"
+   ],
+   "ms": 4473
+  },
+  {
+   "label": "19 20 22 23 Corner",
+   "ok": true,
+   "tries": 3,
+   "seen": [
+    "",
+    "19 20 22 23 Cornor",
+    "19 20 22 23 Corner"
+   ],
+   "ms": 905
+  },
+  {
+   "label": "29 Straight",
+   "ok": true,
+   "tries": 2,
+   "seen": [
+    "29 Straight",
+    "29 Straight"
+   ],
+   "ms": 772
+  },
+  {
+   "label": "Odd",
+   "ok": true,
+   "tries": 3,
+   "seen": [
+    "Ddd",
+    "Odd",
+    "Odd"
+   ],
+   "ms": 878
+  },
+  {
+   "label": "26 27 29 30 Corner",
+   "ok": true,
+   "tries": 3,
+   "seen": [
+    "",
+    "26 27 29 30 Cornor",
+    "26 27 29 30 Corner"
+   ],
+   "ms": 899
+  },
+  {
+   "label": "Black",
+   "ok": true,
+   "tries": 2,
+   "seen": [
+    "Biaok",
+    "Black"
+   ],
+   "ms": 642
+  },
+  {
+   "label": "26 27 Split",
+   "ok": true,
+   "tries": 2,
+   "seen": [
+    "26 27 Spilt",
+    "26 27 Split"
+   ],
+   "ms": 818
+  },
+  {
+   "label": "22 23 25 26 Corner",
+   "ok": true,
+   "tries": 2,
+   "seen": [
+    "22 23 25 26 Cornor",
+    "22 23 25 26 Corner"
+   ],
+   "ms": 781
+  },
+  {
+   "label": "29 Straight",
+   "ok": true,
+   "tries": 2,
+   "seen": [
+    "29 Straight",
+    "29 Straight"
+   ],
+   "ms": 655
+  },
+  {
+   "label": "Even",
+   "ok": true,
+   "tries": 2,
+   "seen": [
+    "Evon",
+    "Even"
+   ],
+   "ms": 700
+  },
+  {
+   "label": "10 - 12 Street",
+   "ok": true,
+   "tries": 2,
+   "seen": [
+    "10 - 12 Stroot",
+    "10 - 12 Street"
+   ],
+   "ms": 773
+  },
+  {
+   "label": "25 28 Split",
+   "ok": false,
+   "tries": 11,
+   "seen": [
+    "25 28 Spilt",
+    "28 Stralght",
+    "25 Straight",
+    "25 - 30 Six Lino",
+    "",
+    "25 - 30 Six Lino",
+    "",
+    "25 26 28 29 Corner",
+    "25 - 30 Six Lino",
+    "28 Straight",
+    "25 Straight"
+   ],
+   "ms": 5187
+  },
+  {
+   "label": "17 Straight",
+   "ok": true,
+   "tries": 2,
+   "seen": [
+    "17 Straight",
+    "17 Straight"
+   ],
+   "ms": 826
+  },
+  {
+   "label": "36 Straight",
+   "ok": true,
+   "tries": 2,
+   "seen": [
+    "36 Stralght",
+    "36 Straight"
+   ],
+   "ms": 766
+  },
+  {
+   "label": "7 - 12 Six Line",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "7 - 12 Six Line"
+   ],
+   "ms": 643
+  },
+  {
+   "label": "22 23 Split",
+   "ok": false,
+   "tries": 11,
+   "seen": [
+    "",
+    "23 Straight",
+    "19 20 22 23 Cornor",
+    "",
+    "23 Straight",
+    "22 Stralght",
+    "20 23 Spiit",
+    "23 Straight",
+    "19 20 22 23 Cornor",
+    "",
+    "20 ?? ?????"
+   ],
+   "ms": 4386
+  }
+ ]
+}

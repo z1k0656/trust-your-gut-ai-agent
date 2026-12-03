@@ -1,0 +1,4 @@
+# PyTorch CUDA build for training (dev only). Installed separately because it comes from the PyTorch wheel index.
+--index-url https://download.pytorch.org/whl/cu128
+torch
+torchvision

@@ -1,0 +1,350 @@
+{"label": "17 20 Split", "ok": true, "tries": 1, "seen": ["17 20 Split"], "reloc_px": null, "ms": 832}
+{"label": "29 Straight", "ok": true, "tries": 1, "seen": ["29 Straight"], "reloc_px": null, "ms": 772}
+{"label": "28 - 33 Six Line", "ok": true, "tries": 1, "seen": ["28 - 33 Six Line"], "reloc_px": null, "ms": 810}
+{"label": "13 14 Split", "ok": true, "tries": 1, "seen": ["13 14 Split"], "reloc_px": null, "ms": 763}
+{"label": "21 Straight", "ok": true, "tries": 1, "seen": ["21 Straight"], "reloc_px": null, "ms": 843}
+{"label": "3 Straight", "ok": true, "tries": 1, "seen": ["3 Straight"], "reloc_px": null, "ms": 771}
+{"label": "25 26 28 29 Corner", "ok": true, "tries": 1, "seen": ["25 26 28 29 Corner"], "reloc_px": null, "ms": 808}
+{"label": "31 - 36 Six Line", "ok": true, "tries": 1, "seen": ["31 - 36 Six Line"], "reloc_px": null, "ms": 843}
+{"label": "29 30 32 33 Corner", "ok": true, "tries": 1, "seen": ["29 30 32 33 Corner"], "reloc_px": null, "ms": 833}
+{"label": "10 Straight", "ok": true, "tries": 1, "seen": ["10 Straight"], "reloc_px": null, "ms": 709}
+{"label": "3 Straight", "ok": true, "tries": 1, "seen": ["3 Straight"], "reloc_px": null, "ms": 701}
+{"label": "00 Straight", "ok": true, "tries": 2, "seen": ["", "00 Straight"], "reloc_px": 10.3, "ms": 2896}
+{"label": "9 Straight", "ok": true, "tries": 1, "seen": ["9 Straight"], "reloc_px": null, "ms": 708}
+{"label": "25 26 28 29 Corner", "ok": true, "tries": 1, "seen": ["25 26 28 29 Corner"], "reloc_px": null, "ms": 790}
+{"label": "18 Straight", "ok": true, "tries": 2, "seen": ["", "18 Straight"], "reloc_px": 0.0, "ms": 2430}
+{"label": "28 29 31 32 Corner", "ok": true, "tries": 1, "seen": ["28 29 31 32 Corner"], "reloc_px": null, "ms": 724}
+{"label": "17 18 Split", "ok": true, "tries": 1, "seen": ["17 18 Split"], "reloc_px": null, "ms": 765}
+{"label": "16 17 19 20 Corner", "ok": true, "tries": 1, "seen": ["16 17 19 20 Corner"], "reloc_px": null, "ms": 781}
+{"label": "34 35 Split", "ok": true, "tries": 1, "seen": ["34 35 Split"], "reloc_px": null, "ms": 822}
+{"label": "25 26 28 29 Corner", "ok": true, "tries": 1, "seen": ["25 26 28 29 Corner"], "reloc_px": null, "ms": 903}
+{"label": "28 - 33 Six Line", "ok": true, "tries": 1, "seen": ["28 - 33 Six Line"], "reloc_px": null, "ms": 775}
+{"label": "9 Straight", "ok": true, "tries": 1, "seen": ["9 Straight"], "reloc_px": null, "ms": 704}
+{"label": "28 29 31 32 Corner", "ok": true, "tries": 2, "seen": ["", "28 29 31 32 Corner"], "reloc_px": 8.1, "ms": 3378}
+{"label": "25 26 28 29 Corner", "ok": true, "tries": 1, "seen": ["25 26 28 29 Corner"], "reloc_px": null, "ms": 730}
+{"label": "22 23 25 26 Corner", "ok": true, "tries": 1, "seen": ["22 23 25 26 Corner"], "reloc_px": null, "ms": 784}
+{"label": "31 32 34 35 Corner", "ok": true, "tries": 1, "seen": ["31 32 34 35 Corner"], "reloc_px": null, "ms": 844}
+{"label": "High", "ok": true, "tries": 1, "seen": ["High"], "reloc_px": null, "ms": 684}
+{"label": "14 15 17 18 Corner", "ok": true, "tries": 1, "seen": ["14 15 17 18 Corner"], "reloc_px": null, "ms": 793}
+{"label": "17 18 Split", "ok": true, "tries": 1, "seen": ["17 18 Split"], "reloc_px": null, "ms": 699}
+{"label": "31 32 34 35 Corner", "ok": true, "tries": 1, "seen": ["31 32 34 35 Corner"], "reloc_px": null, "ms": 783}
+{"label": "14 15 17 18 Corner", "ok": true, "tries": 1, "seen": ["14 15 17 18 Corner"], "reloc_px": null, "ms": 932}
+{"label": "Low", "ok": true, "tries": 1, "seen": ["Low"], "reloc_px": null, "ms": 808}
+{"label": "27 30 Split", "ok": true, "tries": 1, "seen": ["27 30 Split"], "reloc_px": null, "ms": 774}
+{"label": "22 - 27 Six Line", "ok": true, "tries": 1, "seen": ["22 - 27 Six Line"], "reloc_px": null, "ms": 785}
+{"label": "35 Straight", "ok": true, "tries": 1, "seen": ["35 Straight"], "reloc_px": null, "ms": 840}
+{"label": "00 Straight", "ok": true, "tries": 2, "seen": ["", "00 Straight"], "reloc_px": 10.0, "ms": 3601}
+{"label": "32 33 35 36 Corner", "ok": true, "tries": 1, "seen": ["32 33 35 36 Corner"], "reloc_px": null, "ms": 723}
+{"label": "4 Straight", "ok": true, "tries": 1, "seen": ["4 Straight"], "reloc_px": null, "ms": 923}
+{"label": "10 Straight", "ok": true, "tries": 1, "seen": ["10 Straight"], "reloc_px": null, "ms": 790}
+{"label": "14 17 Split", "ok": true, "tries": 4, "seen": ["14 Straight", "13 14 16 17 Corner", "14 Straight", "14 17 Split"], "reloc_px": 1.0, "ms": 4382}
+{"label": "4 - 6 Street", "ok": true, "tries": 6, "seen": ["1st Dozen", "1st Dozen", "1 - 6 Six Line", "1st Dozen", "1 - 6 Six Line", "4 - 6 Street"], "reloc_px": 0.0, "ms": 5140}
+{"label": "29 Straight", "ok": true, "tries": 1, "seen": ["29 Straight"], "reloc_px": null, "ms": 965}
+{"label": "10 - 15 Six Line", "ok": true, "tries": 1, "seen": ["10 - 15 Six Line"], "reloc_px": null, "ms": 719}
+{"label": "19 22 Split", "ok": true, "tries": 1, "seen": ["19 22 Split"], "reloc_px": null, "ms": 826}
+{"label": "4 Straight", "ok": true, "tries": 1, "seen": ["4 Straight"], "reloc_px": null, "ms": 772}
+{"label": "1 Straight", "ok": true, "tries": 1, "seen": ["1 Straight"], "reloc_px": null, "ms": 709}
+{"label": "7 Straight", "ok": true, "tries": 1, "seen": ["7 Straight"], "reloc_px": null, "ms": 775}
+{"label": "High", "ok": true, "tries": 1, "seen": ["High"], "reloc_px": null, "ms": 689}
+{"label": "19 - 21 Street", "ok": true, "tries": 3, "seen": ["2nd Dozen", "2nd Dozen", "19 - 21 Street"], "reloc_px": 2.1, "ms": 3059}
+{"label": "25 26 28 29 Corner", "ok": true, "tries": 1, "seen": ["25 26 28 29 Corner"], "reloc_px": null, "ms": 709}
+{"label": "2nd Dozen", "ok": true, "tries": 1, "seen": ["2nd Dozen"], "reloc_px": null, "ms": 799}
+{"label": "34 Straight", "ok": true, "tries": 1, "seen": ["34 Straight"], "reloc_px": null, "ms": 786}
+{"label": "Odd", "ok": true, "tries": 1, "seen": ["Odd"], "reloc_px": null, "ms": 816}
+{"label": "22 - 27 Six Line", "ok": true, "tries": 1, "seen": ["22 - 27 Six Line"], "reloc_px": null, "ms": 787}
+{"label": "34 35 Split", "ok": true, "tries": 1, "seen": ["34 35 Split"], "reloc_px": null, "ms": 833}
+{"label": "5 Straight", "ok": true, "tries": 2, "seen": ["5 Straight", "5 Straight"], "reloc_px": 2.7, "ms": 2813}
+{"label": "23 24 26 27 Corner", "ok": true, "tries": 1, "seen": ["23 24 26 27 Corner"], "reloc_px": null, "ms": 929}
+{"label": "22 23 25 26 Corner", "ok": true, "tries": 1, "seen": ["22 23 25 26 Corner"], "reloc_px": null, "ms": 786}
+{"label": "35 36 Split", "ok": true, "tries": 1, "seen": ["35 36 Split"], "reloc_px": null, "ms": 825}
+{"label": "7 - 12 Six Line", "ok": true, "tries": 1, "seen": ["7 - 12 Six Line"], "reloc_px": null, "ms": 719}
+{"label": "28 Straight", "ok": true, "tries": 1, "seen": ["28 Straight"], "reloc_px": null, "ms": 709}
+{"label": "23 Straight", "ok": true, "tries": 1, "seen": ["23 Straight"], "reloc_px": null, "ms": 778}
+{"label": "13 16 Split", "ok": true, "tries": 1, "seen": ["13 16 Split"], "reloc_px": null, "ms": 894}
+{"label": "Odd", "ok": true, "tries": 2, "seen": ["Odd", "Odd"], "reloc_px": 0.0, "ms": 2190}
+{"label": "21 24 Split", "ok": true, "tries": 1, "seen": ["21 24 Split"], "reloc_px": null, "ms": 700}
+{"label": "12 Straight", "ok": true, "tries": 1, "seen": ["12 Straight"], "reloc_px": null, "ms": 831}
+{"label": "10 - 12 Street", "ok": true, "tries": 1, "seen": ["10 - 12 Street"], "reloc_px": null, "ms": 847}
+{"label": "13 16 Split", "ok": true, "tries": 1, "seen": ["13 16 Split"], "reloc_px": null, "ms": 828}
+{"label": "26 27 29 30 Corner", "ok": true, "tries": 1, "seen": ["26 27 29 30 Corner"], "reloc_px": null, "ms": 737}
+{"label": "16 Straight", "ok": true, "tries": 1, "seen": ["16 Straight"], "reloc_px": null, "ms": 715}
+{"label": "18 Straight", "ok": true, "tries": 2, "seen": ["", "18 Straight"], "reloc_px": 3.9, "ms": 3038}
+{"label": "32 35 Split", "ok": true, "tries": 1, "seen": ["32 35 Split"], "reloc_px": null, "ms": 765}
+{"label": "23 24 Split", "ok": true, "tries": 1, "seen": ["23 24 Split"], "reloc_px": null, "ms": 871}
+{"label": "4 Straight", "ok": true, "tries": 1, "seen": ["4 Straight"], "reloc_px": null, "ms": 716}
+{"label": "31 - 36 Six Line", "ok": true, "tries": 1, "seen": ["31 - 36 Six Line"], "reloc_px": null, "ms": 789}
+{"label": "Even", "ok": true, "tries": 1, "seen": ["Even"], "reloc_px": null, "ms": 825}
+{"label": "19 22 Split", "ok": true, "tries": 3, "seen": ["19 Straight", "19 - 24 Six Line", "19 22 Split"], "reloc_px": 17.8, "ms": 4032}
+{"label": "22 Straight", "ok": true, "tries": 1, "seen": ["22 Straight"], "reloc_px": null, "ms": 782}
+{"label": "26 27 Split", "ok": true, "tries": 1, "seen": ["26 27 Split"], "reloc_px": null, "ms": 798}
+{"label": "8 Straight", "ok": true, "tries": 1, "seen": ["8 Straight"], "reloc_px": null, "ms": 703}
+{"label": "22 - 27 Six Line", "ok": true, "tries": 1, "seen": ["22 - 27 Six Line"], "reloc_px": null, "ms": 783}
+{"label": "28 Straight", "ok": true, "tries": 1, "seen": ["28 Straight"], "reloc_px": null, "ms": 777}
+{"label": "20 23 Split", "ok": true, "tries": 2, "seen": ["23 Straight", "20 23 Split"], "reloc_px": 2.9, "ms": 2634}
+{"label": "28 - 30 Street", "ok": true, "tries": 1, "seen": ["28 - 30 Street"], "reloc_px": null, "ms": 720}
+{"label": "29 30 32 33 Corner", "ok": true, "tries": 3, "seen": ["29 30 32 33 Corner", "32 Straight", "29 30 32 33 Corner"], "reloc_px": 3.6, "ms": 4317}
+{"label": "22 25 Split", "ok": true, "tries": 1, "seen": ["22 25 Split"], "reloc_px": null, "ms": 824}
+{"label": "29 30 32 33 Corner", "ok": true, "tries": 1, "seen": ["29 30 32 33 Corner"], "reloc_px": null, "ms": 842}
+{"label": "17 18 Split", "ok": true, "tries": 1, "seen": ["17 18 Split"], "reloc_px": null, "ms": 762}
+{"label": "20 21 Split", "ok": true, "tries": 1, "seen": ["20 21 Split"], "reloc_px": null, "ms": 762}
+{"label": "32 Straight", "ok": true, "tries": 1, "seen": ["32 Straight"], "reloc_px": null, "ms": 770}
+{"label": "1 Straight", "ok": true, "tries": 2, "seen": ["", "1 Straight"], "reloc_px": 0.0, "ms": 2730}
+{"label": "Even", "ok": true, "tries": 1, "seen": ["Even"], "reloc_px": null, "ms": 755}
+{"label": "19 - 24 Six Line", "ok": true, "tries": 1, "seen": ["19 - 24 Six Line"], "reloc_px": null, "ms": 781}
+{"label": "3 Straight", "ok": true, "tries": 1, "seen": ["3 Straight"], "reloc_px": null, "ms": 702}
+{"label": "32 33 35 36 Corner", "ok": true, "tries": 1, "seen": ["32 33 35 36 Corner"], "reloc_px": null, "ms": 779}
+{"label": "33 Straight", "ok": true, "tries": 1, "seen": ["33 Straight"], "reloc_px": null, "ms": 709}
+{"label": "14 17 Split", "ok": true, "tries": 1, "seen": ["14 17 Split"], "reloc_px": null, "ms": 766}
+{"label": "33 Straight", "ok": true, "tries": 1, "seen": ["33 Straight"], "reloc_px": null, "ms": 705}
+{"label": "High", "ok": true, "tries": 1, "seen": ["High"], "reloc_px": null, "ms": 683}
+{"label": "2 Straight", "ok": true, "tries": 2, "seen": ["", "2 Straight"], "reloc_px": 8.3, "ms": 3324}
+{"label": "28 - 33 Six Line", "ok": true, "tries": 1, "seen": ["28 - 33 Six Line"], "reloc_px": null, "ms": 773}
+{"label": "28 Straight", "ok": true, "tries": 1, "seen": ["28 Straight"], "reloc_px": null, "ms": 711}
+{"label": "28 31 Split", "ok": true, "tries": 1, "seen": ["28 31 Split"], "reloc_px": null, "ms": 763}
+{"label": "13 - 15 Street", "ok": true, "tries": 1, "seen": ["13 - 15 Street"], "reloc_px": null, "ms": 779}
+{"label": "34 35 Split", "ok": true, "tries": 1, "seen": ["34 35 Split"], "reloc_px": null, "ms": 826}
+{"label": "31 34 Split", "ok": true, "tries": 1, "seen": ["31 34 Split"], "reloc_px": null, "ms": 828}
+{"label": "16 Straight", "ok": true, "tries": 2, "seen": ["", "16 Straight"], "reloc_px": 10.5, "ms": 3469}
+{"label": "31 32 34 35 Corner", "ok": true, "tries": 1, "seen": ["31 32 34 35 Corner"], "reloc_px": null, "ms": 733}
+{"label": "8 Straight", "ok": true, "tries": 1, "seen": ["8 Straight"], "reloc_px": null, "ms": 700}
+{"label": "28 Straight", "ok": true, "tries": 1, "seen": ["28 Straight"], "reloc_px": null, "ms": 705}
+{"label": "19 - 21 Street", "ok": true, "tries": 3, "seen": ["2nd Dozen", "2nd Dozen", "19 - 21 Street"], "reloc_px": 9.4, "ms": 4208}
+{"label": "19 20 22 23 Corner", "ok": true, "tries": 3, "seen": ["19 22 Split", "19 22 Split", "19 20 22 23 Corner"], "reloc_px": 1.5, "ms": 3015}
+{"label": "13 14 16 17 Corner", "ok": true, "tries": 1, "seen": ["13 14 16 17 Corner"], "reloc_px": null, "ms": 796}
+{"label": "10 Straight", "ok": true, "tries": 1, "seen": ["10 Straight"], "reloc_px": null, "ms": 778}
+{"label": "25 28 Split", "ok": true, "tries": 5, "seen": ["28 Straight", "25 - 30 Six Line", "28 Straight", "", "25 28 Split"], "reloc_px": 3.4, "ms": 5962}
+{"label": "Even", "ok": true, "tries": 1, "seen": ["Even"], "reloc_px": null, "ms": 756}
+{"label": "31 32 34 35 Corner", "ok": true, "tries": 1, "seen": ["31 32 34 35 Corner"], "reloc_px": null, "ms": 796}
+{"label": "25 28 Split", "ok": true, "tries": 1, "seen": ["25 28 Split"], "reloc_px": null, "ms": 823}
+{"label": "12 15 Split", "ok": true, "tries": 1, "seen": ["12 15 Split"], "reloc_px": null, "ms": 760}
+{"label": "20 23 Split", "ok": true, "tries": 1, "seen": ["20 23 Split"], "reloc_px": null, "ms": 894}
+{"label": "7 - 12 Six Line", "ok": true, "tries": 2, "seen": ["", "7 - 12 Six Line"], "reloc_px": 7.8, "ms": 3740}
+{"label": "10 Straight", "ok": true, "tries": 1, "seen": ["10 Straight"], "reloc_px": null, "ms": 780}
+{"label": "22 25 Split", "ok": true, "tries": 1, "seen": ["22 25 Split"], "reloc_px": null, "ms": 757}
+{"label": "14 15 17 18 Corner", "ok": true, "tries": 1, "seen": ["14 15 17 18 Corner"], "reloc_px": null, "ms": 843}
+{"label": "1 - 6 Six Line", "ok": true, "tries": 1, "seen": ["1 - 6 Six Line"], "reloc_px": null, "ms": 775}
+{"label": "19 20 Split", "ok": true, "tries": 1, "seen": ["19 20 Split"], "reloc_px": null, "ms": 764}
+{"label": "23 24 26 27 Corner", "ok": true, "tries": 1, "seen": ["23 24 26 27 Corner"], "reloc_px": null, "ms": 847}
+{"label": "4 - 9 Six Line", "ok": true, "tries": 3, "seen": ["", "1st Dozen", "4 - 9 Six Line"], "reloc_px": 4.0, "ms": 3700}
+{"label": "22 Straight", "ok": true, "tries": 1, "seen": ["22 Straight"], "reloc_px": null, "ms": 708}
+{"label": "Low", "ok": true, "tries": 1, "seen": ["Low"], "reloc_px": null, "ms": 811}
+{"label": "13 14 16 17 Corner", "ok": true, "tries": 1, "seen": ["13 14 16 17 Corner"], "reloc_px": null, "ms": 786}
+{"label": "10 - 15 Six Line", "ok": true, "tries": 1, "seen": ["10 - 15 Six Line"], "reloc_px": null, "ms": 783}
+{"label": "3 Straight", "ok": true, "tries": 1, "seen": ["3 Straight"], "reloc_px": null, "ms": 769}
+{"label": "30 33 Split", "ok": true, "tries": 2, "seen": ["", "30 33 Split"], "reloc_px": 2.0, "ms": 2772}
+{"label": "4 - 6 Street", "ok": true, "tries": 14, "seen": ["1st Dozen", "1st Dozen", "1 - 6 Six Line", "1st Dozen", "1 - 6 Six Line", "1st Dozen", "1st Dozen", "1st Dozen", "1 - 6 Six Line", "1st Dozen", "", "4 Straight", "1st Dozen", "4 - 6 Street"], "reloc_px": 1.1, "ms": 11116}
+{"label": "10 - 15 Six Line", "ok": true, "tries": 1, "seen": ["10 - 15 Six Line"], "reloc_px": null, "ms": 782}
+{"label": "22 - 24 Street", "ok": true, "tries": 1, "seen": ["22 - 24 Street"], "reloc_px": null, "ms": 840}
+{"label": "34 35 Split", "ok": true, "tries": 1, "seen": ["34 35 Split"], "reloc_px": null, "ms": 892}
+{"label": "29 Straight", "ok": true, "tries": 1, "seen": ["29 Straight"], "reloc_px": null, "ms": 866}
+{"label": "20 21 23 24 Corner", "ok": true, "tries": 1, "seen": ["20 21 23 24 Corner"], "reloc_px": null, "ms": 846}
+{"label": "28 29 31 32 Corner", "ok": true, "tries": 1, "seen": ["28 29 31 32 Corner"], "reloc_px": null, "ms": 1170}
+{"label": "Odd", "ok": true, "tries": 1, "seen": ["Odd"], "reloc_px": null, "ms": 808}
+{"label": "19 - 24 Six Line", "ok": true, "tries": 1, "seen": ["19 - 24 Six Line"], "reloc_px": null, "ms": 780}
+{"label": "26 27 Split", "ok": true, "tries": 2, "seen": ["27 Straight", "26 27 Split"], "reloc_px": 3.6, "ms": 2711}
+{"label": "17 20 Split", "ok": true, "tries": 1, "seen": ["17 20 Split"], "reloc_px": null, "ms": 834}
+{"label": "10 - 12 Street", "ok": true, "tries": 1, "seen": ["10 - 12 Street"], "reloc_px": null, "ms": 922}
+{"label": "19 Straight", "ok": true, "tries": 1, "seen": ["19 Straight"], "reloc_px": null, "ms": 772}
+{"label": "0 Straight", "ok": true, "tries": 2, "seen": ["", "0 Straight"], "reloc_px": 4.9, "ms": 2779}
+{"label": "11 12 14 15 Corner", "ok": true, "tries": 1, "seen": ["11 12 14 15 Corner"], "reloc_px": null, "ms": 733}
+{"label": "13 - 15 Street", "ok": true, "tries": 1, "seen": ["13 - 15 Street"], "reloc_px": null, "ms": 832}
+{"label": "2nd Dozen", "ok": true, "tries": 1, "seen": ["2nd Dozen"], "reloc_px": null, "ms": 782}
+{"label": "28 - 30 Street", "ok": true, "tries": 1, "seen": ["28 - 30 Street"], "reloc_px": null, "ms": 783}
+{"label": "10 - 12 Street", "ok": true, "tries": 3, "seen": ["10 - 12 Street", "1st Dozen", "10 - 12 Street"], "reloc_px": 14.2, "ms": 4893}
+{"label": "16 17 Split", "ok": true, "tries": 1, "seen": ["16 17 Split"], "reloc_px": null, "ms": 825}
+{"label": "22 25 Split", "ok": true, "tries": 2, "seen": ["25 Straight", "22 25 Split"], "reloc_px": 2.1, "ms": 2631}
+{"label": "19 20 Split", "ok": true, "tries": 1, "seen": ["19 20 Split"], "reloc_px": null, "ms": 990}
+{"label": "30 33 Split", "ok": true, "tries": 1, "seen": ["30 33 Split"], "reloc_px": null, "ms": 826}
+{"label": "18 Straight", "ok": true, "tries": 1, "seen": ["18 Straight"], "reloc_px": null, "ms": 709}
+{"label": "14 15 17 18 Corner", "ok": true, "tries": 2, "seen": ["14 15 17 18 Corner", "14 15 17 18 Corner"], "reloc_px": 1.3, "ms": 2785}
+{"label": "33 36 Split", "ok": true, "tries": 1, "seen": ["33 36 Split"], "reloc_px": null, "ms": 763}
+{"label": "10 - 15 Six Line", "ok": true, "tries": 1, "seen": ["10 - 15 Six Line"], "reloc_px": null, "ms": 785}
+{"label": "Low", "ok": true, "tries": 1, "seen": ["Low"], "reloc_px": null, "ms": 744}
+{"label": "20 21 Split", "ok": true, "tries": 1, "seen": ["20 21 Split"], "reloc_px": null, "ms": 767}
+{"label": "1st Dozen", "ok": true, "tries": 1, "seen": ["1st Dozen"], "reloc_px": null, "ms": 684}
+{"label": "21 24 Split", "ok": true, "tries": 1, "seen": ["21 24 Split"], "reloc_px": null, "ms": 765}
+{"label": "13 16 Split", "ok": true, "tries": 1, "seen": ["13 16 Split"], "reloc_px": null, "ms": 825}
+{"label": "High", "ok": true, "tries": 2, "seen": ["", "High"], "reloc_px": 13.2, "ms": 3867}
+{"label": "22 - 24 Street", "ok": true, "tries": 1, "seen": ["22 - 24 Street"], "reloc_px": null, "ms": 724}
+{"label": "22 - 24 Street", "ok": true, "tries": 1, "seen": ["22 - 24 Street"], "reloc_px": null, "ms": 291}
+{"label": "25 - 27 Street", "ok": true, "tries": 1, "seen": ["25 - 27 Street"], "reloc_px": null, "ms": 776}
+{"label": "Low", "ok": true, "tries": 1, "seen": ["Low"], "reloc_px": null, "ms": 735}
+{"label": "27 30 Split", "ok": true, "tries": 1, "seen": ["27 30 Split"], "reloc_px": null, "ms": 768}
+{"label": "22 - 27 Six Line", "ok": true, "tries": 1, "seen": ["22 - 27 Six Line"], "reloc_px": null, "ms": 842}
+{"label": "31 32 Split", "ok": true, "tries": 1, "seen": ["31 32 Split"], "reloc_px": null, "ms": 822}
+{"label": "High", "ok": true, "tries": 1, "seen": ["High"], "reloc_px": null, "ms": 1035}
+{"label": "2nd Dozen", "ok": true, "tries": 1, "seen": ["2nd Dozen"], "reloc_px": null, "ms": 777}
+{"label": "32 Straight", "ok": true, "tries": 2, "seen": ["32 33 35 36 Corner", "32 Straight"], "reloc_px": 6.9, "ms": 2590}
+{"label": "28 29 Split", "ok": true, "tries": 1, "seen": ["28 29 Split"], "reloc_px": null, "ms": 1177}
+{"label": "13 - 15 Street", "ok": true, "tries": 1, "seen": ["13 - 15 Street"], "reloc_px": null, "ms": 780}
+{"label": "30 Straight", "ok": true, "tries": 1, "seen": ["30 Straight"], "reloc_px": null, "ms": 783}
+{"label": "7 - 9 Street", "ok": true, "tries": 3, "seen": ["1st Dozen", "1st Dozen", "7 - 9 Street"], "reloc_px": 2.9, "ms": 3412}
+{"label": "26 27 Split", "ok": true, "tries": 2, "seen": ["27 Straight", "26 27 Split"], "reloc_px": 13.2, "ms": 3223}
+{"label": "19 - 21 Street", "ok": true, "tries": 1, "seen": ["19 - 21 Street"], "reloc_px": null, "ms": 782}
+{"label": "23 24 Split", "ok": true, "tries": 1, "seen": ["23 24 Split"], "reloc_px": null, "ms": 826}
+{"label": "31 32 34 35 Corner", "ok": true, "tries": 1, "seen": ["31 32 34 35 Corner"], "reloc_px": null, "ms": 789}
+{"label": "34 Straight", "ok": true, "tries": 2, "seen": ["", "34 Straight"], "reloc_px": 2.4, "ms": 2788}
+{"label": "34 35 Split", "ok": true, "tries": 2, "seen": ["35 Straight", "34 35 Split"], "reloc_px": 0.0, "ms": 1999}
+{"label": "17 20 Split", "ok": true, "tries": 1, "seen": ["17 20 Split"], "reloc_px": null, "ms": 812}
+{"label": "19 22 Split", "ok": true, "tries": 1, "seen": ["19 22 Split"], "reloc_px": null, "ms": 758}
+{"label": "23 24 Split", "ok": true, "tries": 1, "seen": ["23 24 Split"], "reloc_px": null, "ms": 825}
+{"label": "18 Straight", "ok": true, "tries": 7, "seen": ["", "", "", "", "", "", "18 Straight"], "reloc_px": 0.0, "ms": 8565}
+{"label": "27 30 Split", "ok": true, "tries": 1, "seen": ["27 30 Split"], "reloc_px": null, "ms": 633}
+{"label": "19 22 Split", "ok": true, "tries": 1, "seen": ["19 22 Split"], "reloc_px": null, "ms": 824}
+{"label": "28 29 31 32 Corner", "ok": true, "tries": 2, "seen": ["29 32 Split", "28 29 31 32 Corner"], "reloc_px": 1.5, "ms": 2930}
+{"label": "20 21 Split", "ok": true, "tries": 2, "seen": ["", "20 21 Split"], "reloc_px": 0.0, "ms": 2207}
+{"label": "00 Straight", "ok": true, "tries": 6, "seen": ["", "", "", "", "", "00 Straight"], "reloc_px": 0.0, "ms": 7132}
+{"label": "5 Straight", "ok": true, "tries": 1, "seen": ["5 Straight"], "reloc_px": null, "ms": 707}
+{"label": "22 Straight", "ok": true, "tries": 1, "seen": ["22 Straight"], "reloc_px": null, "ms": 708}
+{"label": "29 30 32 33 Corner", "ok": true, "tries": 1, "seen": ["29 30 32 33 Corner"], "reloc_px": null, "ms": 848}
+{"label": "1st Dozen", "ok": true, "tries": 1, "seen": ["1st Dozen"], "reloc_px": null, "ms": 706}
+{"label": "1 - 6 Six Line", "ok": true, "tries": 1, "seen": ["1 - 6 Six Line"], "reloc_px": null, "ms": 710}
+{"label": "22 - 24 Street", "ok": true, "tries": 1, "seen": ["22 - 24 Street"], "reloc_px": null, "ms": 714}
+{"label": "30 33 Split", "ok": true, "tries": 1, "seen": ["30 33 Split"], "reloc_px": null, "ms": 761}
+{"label": "29 Straight", "ok": true, "tries": 1, "seen": ["29 Straight"], "reloc_px": null, "ms": 772}
+{"label": "31 - 36 Six Line", "ok": true, "tries": 1, "seen": ["31 - 36 Six Line"], "reloc_px": null, "ms": 838}
+{"label": "13 16 Split", "ok": true, "tries": 1, "seen": ["13 16 Split"], "reloc_px": null, "ms": 757}
+{"label": "10 13 Split", "ok": true, "tries": 1, "seen": ["10 13 Split"], "reloc_px": null, "ms": 765}
+{"label": "31 32 34 35 Corner", "ok": true, "tries": 1, "seen": ["31 32 34 35 Corner"], "reloc_px": null, "ms": 789}
+{"label": "31 - 36 Six Line", "ok": true, "tries": 1, "seen": ["31 - 36 Six Line"], "reloc_px": null, "ms": 779}
+{"label": "20 21 23 24 Corner", "ok": true, "tries": 1, "seen": ["20 21 23 24 Corner"], "reloc_px": null, "ms": 794}
+{"label": "25 - 30 Six Line", "ok": true, "tries": 1, "seen": ["25 - 30 Six Line"], "reloc_px": null, "ms": 841}
+{"label": "20 Straight", "ok": true, "tries": 1, "seen": ["20 Straight"], "reloc_px": null, "ms": 842}
+{"label": "32 35 Split", "ok": true, "tries": 1, "seen": ["32 35 Split"], "reloc_px": null, "ms": 756}
+{"label": "20 Straight", "ok": true, "tries": 1, "seen": ["20 Straight"], "reloc_px": null, "ms": 779}
+{"label": "3 Straight", "ok": true, "tries": 1, "seen": ["3 Straight"], "reloc_px": null, "ms": 704}
+{"label": "34 - 36 Street", "ok": true, "tries": 1, "seen": ["34 - 36 Street"], "reloc_px": null, "ms": 785}
+{"label": "19 - 24 Six Line", "ok": true, "tries": 1, "seen": ["19 - 24 Six Line"], "reloc_px": null, "ms": 714}
+{"label": "35 Straight", "ok": true, "tries": 1, "seen": ["35 Straight"], "reloc_px": null, "ms": 709}
+{"label": "25 Straight", "ok": true, "tries": 1, "seen": ["25 Straight"], "reloc_px": null, "ms": 776}
+{"label": "1 - 6 Six Line", "ok": true, "tries": 1, "seen": ["1 - 6 Six Line"], "reloc_px": null, "ms": 776}
+{"label": "29 Straight", "ok": true, "tries": 1, "seen": ["29 Straight"], "reloc_px": null, "ms": 703}
+{"label": "10 13 Split", "ok": true, "tries": 1, "seen": ["10 13 Split"], "reloc_px": null, "ms": 758}
+{"label": "32 35 Split", "ok": true, "tries": 1, "seen": ["32 35 Split"], "reloc_px": null, "ms": 757}
+{"label": "1 - 6 Six Line", "ok": true, "tries": 1, "seen": ["1 - 6 Six Line"], "reloc_px": null, "ms": 772}
+{"label": "21 Straight", "ok": true, "tries": 1, "seen": ["21 Straight"], "reloc_px": null, "ms": 767}
+{"label": "18 21 Split", "ok": true, "tries": 1, "seen": ["18 21 Split"], "reloc_px": null, "ms": 692}
+{"label": "31 - 36 Six Line", "ok": true, "tries": 1, "seen": ["31 - 36 Six Line"], "reloc_px": null, "ms": 777}
+{"label": "25 - 27 Street", "ok": true, "tries": 1, "seen": ["25 - 27 Street"], "reloc_px": null, "ms": 839}
+{"label": "19 22 Split", "ok": true, "tries": 5, "seen": ["22 Straight", "19 - 24 Six Line", "22 Straight", "22 Straight", "19 22 Split"], "reloc_px": 2.0, "ms": 4301}
+{"label": "29 Straight", "ok": true, "tries": 1, "seen": ["29 Straight"], "reloc_px": null, "ms": 774}
+{"label": "2nd Dozen", "ok": true, "tries": 1, "seen": ["2nd Dozen"], "reloc_px": null, "ms": 780}
+{"label": "1st Dozen", "ok": true, "tries": 1, "seen": ["1st Dozen"], "reloc_px": null, "ms": 642}
+{"label": "15 Straight", "ok": true, "tries": 1, "seen": ["15 Straight"], "reloc_px": null, "ms": 774}
+{"label": "21 24 Split", "ok": true, "tries": 1, "seen": ["21 24 Split"], "reloc_px": null, "ms": 826}
+{"label": "16 - 21 Six Line", "ok": true, "tries": 1, "seen": ["16 - 21 Six Line"], "reloc_px": null, "ms": 783}
+{"label": "1st Dozen", "ok": true, "tries": 1, "seen": ["1st Dozen"], "reloc_px": null, "ms": 707}
+{"label": "4 - 6 Street", "ok": true, "tries": 3, "seen": ["1st Dozen", "1st Dozen", "4 - 6 Street"], "reloc_px": 6.7, "ms": 3736}
+{"label": "21 Straight", "ok": true, "tries": 1, "seen": ["21 Straight"], "reloc_px": null, "ms": 570}
+{"label": "Black", "ok": true, "tries": 1, "seen": ["Black"], "reloc_px": null, "ms": 689}
+{"label": "2nd Dozen", "ok": true, "tries": 1, "seen": ["2nd Dozen"], "reloc_px": null, "ms": 713}
+{"label": "18 Straight", "ok": true, "tries": 2, "seen": ["", "18 Straight"], "reloc_px": 11.7, "ms": 3475}
+{"label": "19 22 Split", "ok": true, "tries": 5, "seen": ["22 Straight", "19 - 24 Six Line", "22 Straight", "22 Straight", "19 22 Split"], "reloc_px": 12.2, "ms": 5449}
+{"label": "5 Straight", "ok": true, "tries": 1, "seen": ["5 Straight"], "reloc_px": null, "ms": 708}
+{"label": "22 - 24 Street", "ok": true, "tries": 1, "seen": ["22 - 24 Street"], "reloc_px": null, "ms": 714}
+{"label": "13 - 15 Street", "ok": true, "tries": 1, "seen": ["13 - 15 Street"], "reloc_px": null, "ms": 837}
+{"label": "4 - 9 Six Line", "ok": true, "tries": 1, "seen": ["4 - 9 Six Line"], "reloc_px": null, "ms": 839}
+{"label": "7 10 Split", "ok": true, "tries": 1, "seen": ["7 10 Split"], "reloc_px": null, "ms": 826}
+{"label": "1 Straight", "ok": true, "tries": 2, "seen": ["0", "1 Straight"], "reloc_px": 6.4, "ms": 3036}
+{"label": "28 31 Split", "ok": true, "tries": 5, "seen": ["31 Straight", "31 Straight", "28 29 31 32 Corner", "31 Straight", "28 31 Split"], "reloc_px": 0.0, "ms": 3925}
+{"label": "32 Straight", "ok": true, "tries": 2, "seen": ["32 33 35 36 Corner", "32 Straight"], "reloc_px": 2.0, "ms": 2595}
+{"label": "35 Straight", "ok": true, "tries": 1, "seen": ["35 Straight"], "reloc_px": null, "ms": 708}
+{"label": "13 14 Split", "ok": true, "tries": 3, "seen": ["13 14 16 17 Corner", "13 14 16 17 Corner", "13 14 Split"], "reloc_px": 2.7, "ms": 3161}
+{"label": "19 Straight", "ok": true, "tries": 1, "seen": ["19 Straight"], "reloc_px": null, "ms": 707}
+{"label": "26 27 Split", "ok": true, "tries": 2, "seen": ["27 Straight", "26 27 Split"], "reloc_px": 0.0, "ms": 2129}
+{"label": "17 18 20 21 Corner", "ok": true, "tries": 1, "seen": ["17 18 20 21 Corner"], "reloc_px": null, "ms": 736}
+{"label": "31 34 Split", "ok": true, "tries": 5, "seen": ["31 32 34 35 Corner", "34 Straight", "31 32 34 35 Corner", "31 32 34 35 Corner", "31 34 Split"], "reloc_px": 0.0, "ms": 4363}
+{"label": "7 - 12 Six Line", "ok": true, "tries": 1, "seen": ["7 - 12 Six Line"], "reloc_px": null, "ms": 714}
+{"label": "19 - 21 Street", "ok": true, "tries": 1, "seen": ["19 - 21 Street"], "reloc_px": null, "ms": 776}
+{"label": "17 20 Split", "ok": true, "tries": 1, "seen": ["17 20 Split"], "reloc_px": null, "ms": 831}
+{"label": "2 Straight", "ok": true, "tries": 1, "seen": ["2 Straight"], "reloc_px": null, "ms": 708}
+{"label": "16 - 21 Six Line", "ok": true, "tries": 1, "seen": ["16 - 21 Six Line"], "reloc_px": null, "ms": 713}
+{"label": "32 35 Split", "ok": true, "tries": 1, "seen": ["32 35 Split"], "reloc_px": null, "ms": 758}
+{"label": "23 24 Split", "ok": true, "tries": 1, "seen": ["23 24 Split"], "reloc_px": null, "ms": 827}
+{"label": "31 34 Split", "ok": true, "tries": 13, "seen": ["31 32 34 35 Corner", "34 Straight", "31 32 34 35 Corner", "31 32 34 35 Corner", "31 32 34 35 Corner", "34 Straight", "31 32 34 35 Corner", "34 Straight", "34 35 Split", "34 Straight", "31 32 34 35 Corner", "", "31 34 Split"], "reloc_px": 0.0, "ms": 10464}
+{"label": "33 Straight", "ok": true, "tries": 1, "seen": ["33 Straight"], "reloc_px": null, "ms": 502}
+{"label": "12 Straight", "ok": true, "tries": 1, "seen": ["12 Straight"], "reloc_px": null, "ms": 772}
+{"label": "13 - 15 Street", "ok": true, "tries": 1, "seen": ["13 - 15 Street"], "reloc_px": null, "ms": 840}
+{"label": "2nd Dozen", "ok": true, "tries": 1, "seen": ["2nd Dozen"], "reloc_px": null, "ms": 779}
+{"label": "2 Straight", "ok": true, "tries": 1, "seen": ["2 Straight"], "reloc_px": null, "ms": 705}
+{"label": "20 21 23 24 Corner", "ok": true, "tries": 1, "seen": ["20 21 23 24 Corner"], "reloc_px": null, "ms": 725}
+{"label": "32 35 Split", "ok": true, "tries": 1, "seen": ["32 35 Split"], "reloc_px": null, "ms": 825}
+{"label": "8 Straight", "ok": true, "tries": 1, "seen": ["8 Straight"], "reloc_px": null, "ms": 703}
+{"label": "17 18 20 21 Corner", "ok": true, "tries": 1, "seen": ["17 18 20 21 Corner"], "reloc_px": null, "ms": 796}
+{"label": "23 Straight", "ok": true, "tries": 1, "seen": ["23 Straight"], "reloc_px": null, "ms": 773}
+{"label": "7 - 9 Street", "ok": true, "tries": 3, "seen": ["1st Dozen", "1st Dozen", "7 - 9 Street"], "reloc_px": 0.0, "ms": 2447}
+{"label": "Even", "ok": true, "tries": 1, "seen": ["Even"], "reloc_px": null, "ms": 758}
+{"label": "14 Straight", "ok": true, "tries": 1, "seen": ["14 Straight"], "reloc_px": null, "ms": 773}
+{"label": "11 Straight", "ok": true, "tries": 1, "seen": ["11 Straight"], "reloc_px": null, "ms": 710}
+{"label": "20 21 Split", "ok": true, "tries": 1, "seen": ["20 21 Split"], "reloc_px": null, "ms": 825}
+{"label": "35 Straight", "ok": true, "tries": 1, "seen": ["35 Straight"], "reloc_px": null, "ms": 704}
+{"label": "31 34 Split", "ok": true, "tries": 13, "seen": ["31 32 34 35 Corner", "34 Straight", "31 32 34 35 Corner", "34 Straight", "31 32 34 35 Corner", "34 Straight", "31 32 34 35 Corner", "34 Straight", "34 35 Split", "34 Straight", "31 32 34 35 Corner", "34 35 Split", "31 34 Split"], "reloc_px": 1.7, "ms": 10771}
+{"label": "16 Straight", "ok": true, "tries": 1, "seen": ["16 Straight"], "reloc_px": null, "ms": 778}
+{"label": "Red", "ok": true, "tries": 1, "seen": ["Red"], "reloc_px": null, "ms": 744}
+{"label": "28 31 Split", "ok": true, "tries": 7, "seen": ["31 Straight", "31 Straight", "28 29 31 32 Corner", "31 Straight", "31 Straight", "31 Straight", "28 31 Split"], "reloc_px": 0.0, "ms": 4664}
+{"label": "24 Straight", "ok": true, "tries": 1, "seen": ["24 Straight"], "reloc_px": null, "ms": 507}
+{"label": "19 - 21 Street", "ok": true, "tries": 3, "seen": ["19 - 24 Six Line", "2nd Dozen", "19 - 21 Street"], "reloc_px": 0.0, "ms": 2852}
+{"label": "17 18 20 21 Corner", "ok": true, "tries": 1, "seen": ["17 18 20 21 Corner"], "reloc_px": null, "ms": 735}
+{"label": "5 Straight", "ok": true, "tries": 1, "seen": ["5 Straight"], "reloc_px": null, "ms": 705}
+{"label": "13 14 16 17 Corner", "ok": true, "tries": 1, "seen": ["13 14 16 17 Corner"], "reloc_px": null, "ms": 854}
+{"label": "10 - 12 Street", "ok": true, "tries": 1, "seen": ["10 - 12 Street"], "reloc_px": null, "ms": 844}
+{"label": "27 Straight", "ok": true, "tries": 1, "seen": ["27 Straight"], "reloc_px": null, "ms": 779}
+{"label": "16 17 19 20 Corner", "ok": true, "tries": 1, "seen": ["16 17 19 20 Corner"], "reloc_px": null, "ms": 854}
+{"label": "1st Dozen", "ok": true, "tries": 1, "seen": ["1st Dozen"], "reloc_px": null, "ms": 707}
+{"label": "7 - 9 Street", "ok": true, "tries": 3, "seen": ["1st Dozen", "1st Dozen", "7 - 9 Street"], "reloc_px": 6.4, "ms": 3086}
+{"label": "9 Straight", "ok": true, "tries": 1, "seen": ["9 Straight"], "reloc_px": null, "ms": 706}
+{"label": "9 Straight", "ok": true, "tries": 1, "seen": ["9 Straight"], "reloc_px": null, "ms": 290}
+{"label": "28 Straight", "ok": true, "tries": 1, "seen": ["28 Straight"], "reloc_px": null, "ms": 709}
+{"label": "16 - 21 Six Line", "ok": true, "tries": 1, "seen": ["16 - 21 Six Line"], "reloc_px": null, "ms": 781}
+{"label": "High", "ok": true, "tries": 1, "seen": ["High"], "reloc_px": null, "ms": 683}
+{"label": "19 - 24 Six Line", "ok": true, "tries": 1, "seen": ["19 - 24 Six Line"], "reloc_px": null, "ms": 780}
+{"label": "20 21 Split", "ok": true, "tries": 1, "seen": ["20 21 Split"], "reloc_px": null, "ms": 830}
+{"label": "7 - 9 Street", "ok": true, "tries": 3, "seen": ["1st Dozen", "1st Dozen", "7 - 9 Street"], "reloc_px": 1.4, "ms": 3399}
+{"label": "7 Straight", "ok": true, "tries": 3, "seen": ["7 - 12 Six Line", "7 - 12 Six Line", "7 Straight"], "reloc_px": 0.0, "ms": 2394}
+{"label": "31 32 Split", "ok": true, "tries": 1, "seen": ["31 32 Split"], "reloc_px": null, "ms": 758}
+{"label": "11 Straight", "ok": true, "tries": 1, "seen": ["11 Straight"], "reloc_px": null, "ms": 709}
+{"label": "7 - 9 Street", "ok": true, "tries": 3, "seen": ["7 - 12 Six Line", "1st Dozen", "7 - 9 Street"], "reloc_px": 7.0, "ms": 4470}
+{"label": "30 Straight", "ok": true, "tries": 1, "seen": ["30 Straight"], "reloc_px": null, "ms": 707}
+{"label": "20 23 Split", "ok": true, "tries": 5, "seen": ["23 Straight", "23 Straight", "20 21 23 24 Corner", "23 Straight", "20 23 Split"], "reloc_px": 11.6, "ms": 5607}
+{"label": "29 Straight", "ok": true, "tries": 2, "seen": ["29 30 32 33 Corner", "29 Straight"], "reloc_px": 4.3, "ms": 2530}
+{"label": "13 14 Split", "ok": true, "tries": 3, "seen": ["13 14 16 17 Corner", "13 Straight", "13 14 Split"], "reloc_px": 2.6, "ms": 3368}
+{"label": "22 Straight", "ok": true, "tries": 1, "seen": ["22 Straight"], "reloc_px": null, "ms": 709}
+{"label": "19 20 Split", "ok": true, "tries": 1, "seen": ["19 20 Split"], "reloc_px": null, "ms": 826}
+{"label": "27 30 Split", "ok": true, "tries": 1, "seen": ["27 30 Split"], "reloc_px": null, "ms": 895}
+{"label": "6 Straight", "ok": true, "tries": 1, "seen": ["6 Straight"], "reloc_px": null, "ms": 769}
+{"label": "Black", "ok": true, "tries": 1, "seen": ["Black"], "reloc_px": null, "ms": 625}
+{"label": "19 - 21 Street", "ok": true, "tries": 3, "seen": ["19 - 24 Six Line", "2nd Dozen", "19 - 21 Street"], "reloc_px": 3.3, "ms": 3506}
+{"label": "25 - 30 Six Line", "ok": true, "tries": 1, "seen": ["25 - 30 Six Line"], "reloc_px": null, "ms": 721}
+{"label": "20 23 Split", "ok": true, "tries": 5, "seen": ["23 Straight", "23 Straight", "20 21 23 24 Corner", "23 Straight", "20 23 Split"], "reloc_px": 0.0, "ms": 3879}
+{"label": "31 32 34 35 Corner", "ok": true, "tries": 1, "seen": ["31 32 34 35 Corner"], "reloc_px": null, "ms": 731}
+{"label": "22 Straight", "ok": true, "tries": 1, "seen": ["22 Straight"], "reloc_px": null, "ms": 772}
+{"label": "19 20 Split", "ok": true, "tries": 1, "seen": ["19 20 Split"], "reloc_px": null, "ms": 829}
+{"label": "22 Straight", "ok": true, "tries": 1, "seen": ["22 Straight"], "reloc_px": null, "ms": 709}
+{"label": "28 31 Split", "ok": true, "tries": 7, "seen": ["31 Straight", "31 Straight", "28 29 31 32 Corner", "31 Straight", "31 Straight", "31 Straight", "28 31 Split"], "reloc_px": 0.0, "ms": 4737}
+{"label": "22 25 Split", "ok": true, "tries": 7, "seen": ["25 Straight", "22 - 27 Six Line", "25 Straight", "25 Straight", "25 Straight", "25 Straight", "22 25 Split"], "reloc_px": 7.4, "ms": 5763}
+{"label": "10 - 12 Street", "ok": true, "tries": 3, "seen": ["1st Dozen", "1st Dozen", "10 - 12 Street"], "reloc_px": 2.5, "ms": 3422}
+{"label": "22 25 Split", "ok": true, "tries": 7, "seen": ["25 Straight", "22 - 27 Six Line", "25 Straight", "25 Straight", "25 Straight", "25 Straight", "22 25 Split"], "reloc_px": 0.0, "ms": 4601}
+{"label": "14 15 17 18 Corner", "ok": true, "tries": 1, "seen": ["14 15 17 18 Corner"], "reloc_px": null, "ms": 793}
+{"label": "16 17 Split", "ok": true, "tries": 1, "seen": ["16 17 Split"], "reloc_px": null, "ms": 825}
+{"label": "0 Straight", "ok": true, "tries": 1, "seen": ["0 Straight"], "reloc_px": null, "ms": 706}
+{"label": "25 28 Split", "ok": true, "tries": 15, "seen": ["28 Straight", "28 Straight", "28 Straight", "28 Straight", "28 Straight", "28 Straight", "28 Straight", "28 - 30 Street", "28 Straight", "28 - 30 Street", "25 26 28 29 Corner", "28 Straight", "25 - 30 Six Line", "28 Straight", "25 28 Split"], "reloc_px": 3.3, "ms": 9801}
+{"label": "8 Straight", "ok": true, "tries": 1, "seen": ["8 Straight"], "reloc_px": null, "ms": 706}
+{"label": "Odd", "ok": true, "tries": 1, "seen": ["Odd"], "reloc_px": null, "ms": 809}
+{"label": "30 Straight", "ok": true, "tries": 1, "seen": ["30 Straight"], "reloc_px": null, "ms": 773}
+{"label": "26 Straight", "ok": true, "tries": 1, "seen": ["26 Straight"], "reloc_px": null, "ms": 773}
+{"label": "23 24 Split", "ok": true, "tries": 1, "seen": ["23 24 Split"], "reloc_px": null, "ms": 830}
+{"label": "28 29 Split", "ok": true, "tries": 1, "seen": ["28 29 Split"], "reloc_px": null, "ms": 820}
+{"label": "34 35 Split", "ok": true, "tries": 13, "seen": ["35 Straight", "35 Straight", "35 Straight", "35 Straight", "35 Straight", "Column", "35 Straight", "34 Straight", "Column", "Column", "35 Straight", "Column", "34 35 Split"], "reloc_px": 3.6, "ms": 9298}
+{"label": "17 18 20 21 Corner", "ok": true, "tries": 1, "seen": ["17 18 20 21 Corner"], "reloc_px": null, "ms": 734}
+{"label": "10 - 12 Street", "ok": true, "tries": 1, "seen": ["10 - 12 Street"], "reloc_px": null, "ms": 774}
+{"label": "36 Straight", "ok": true, "tries": 2, "seen": ["", "36 Straight"], "reloc_px": 0.0, "ms": 2426}
+{"label": "25 - 27 Street", "ok": true, "tries": 5, "seen": ["25 - 30 Six Line", "25 - 30 Six Line", "25 - 30 Six Line", "25 - 30 Six Line", "25 - 27 Street"], "reloc_px": 3.4, "ms": 3736}
+{"label": "9 Straight", "ok": true, "tries": 1, "seen": ["9 Straight"], "reloc_px": null, "ms": 704}
+{"label": "3rd Dozen", "ok": true, "tries": 1, "seen": ["3rd Dozen"], "reloc_px": null, "ms": 780}
+{"label": "31 Straight", "ok": true, "tries": 1, "seen": ["31 Straight"], "reloc_px": null, "ms": 768}
+{"label": "36 Straight", "ok": true, "tries": 2, "seen": ["", "36 Straight"], "reloc_px": 16.9, "ms": 3988}
+{"label": "27 30 Split", "ok": true, "tries": 1, "seen": ["27 30 Split"], "reloc_px": null, "ms": 500}
+{"label": "19 20 22 23 Corner", "ok": true, "tries": 3, "seen": ["22 Straight", "22 Straight", "19 20 22 23 Corner"], "reloc_px": 8.9, "ms": 4135}
+{"label": "28 - 33 Six Line", "ok": true, "tries": 1, "seen": ["28 - 33 Six Line"], "reloc_px": null, "ms": 712}
+{"label": "20 21 Split", "ok": true, "tries": 3, "seen": ["20 21 23 24 Corner", "20 21 23 24 Corner", "20 21 Split"], "reloc_px": 2.0, "ms": 3038}
+{"label": "Red", "ok": true, "tries": 1, "seen": ["Red"], "reloc_px": null, "ms": 746}

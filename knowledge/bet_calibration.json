@@ -1,0 +1,65 @@
+{
+ "_doc": "spins, wins per bet spot (all-in bets) from data/runs/*/events.jsonl; see eval/calibrate_bets.py",
+ "_pity": {
+  "31 34 Split": [
+   [
+    8,
+    2
+   ],
+   [
+    16,
+    6
+   ],
+   [
+    10,
+    6
+   ],
+   [
+    6,
+    3
+   ]
+  ],
+  "31 Straight": [
+   [
+    72,
+    10
+   ],
+   [
+    76,
+    31
+   ],
+   [
+    40,
+    23
+   ],
+   [
+    14,
+    10
+   ]
+  ]
+ },
+ "31 - 36 Six Line": {
+  "spins": 28,
+  "wins": 7
+ },
+ "31 32 34 35 Corner": {
+  "spins": 12,
+  "wins": 4
+ },
+ "31 34 Split": {
+  "spins": 40,
+  "wins": 17
+ },
+ "31 Straight": {
+  "spins": 202,
+  "wins": 74
+ },
+ "3rd Dozen": {
+  "spins": 15,
+  "wins": 8
+ },
+ "Black": {
+  "spins": 76,
+  "wins": 61
+ }
+}

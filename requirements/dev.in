@@ -1,0 +1,6 @@
+# Development dependencies = runtime + tooling (PLAN.md §10.2). Heavy ML packages are added in the phase that needs them.
+-c runtime.txt
+-r runtime.in
+pytest
+ruff
+pip-tools

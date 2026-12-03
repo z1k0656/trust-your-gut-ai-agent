@@ -1,0 +1,134 @@
+id,rep,label
+0,table02/0579,Red
+1,table02/0504,Low
+2,market01_tt/0323,PAY
+3,market01_tt/0324,PAY
+4,market01_tt/0325,PAY
+5,table02/0636,High
+6,table02/0570,Black
+7,machine01_tt/0097,LEVER
+8,machine01_tt/0378,Bomb Ball
+9,table02/0458,3rd Dozen
+10,table02/0418,2nd Dozen
+11,machine01_tt/0058,Boxing Gloves
+12,machine01_tt/0065,Boxing Gloves
+13,market01_tt/0337,Ring for Reroll?
+14,machine01_tt/0146,Recharge Toggle
+15,machine01_tt/0379,Blowfish Ball
+16,table02/0568,Odd
+17,table02/0510,Even
+18,table02/0140,Column
+19,table02/0155,Column
+20,table02/0394,1st Dozen
+21,market01_tt/0261,Cashback
+22,machine01_tt/0313,Default Ball
+23,machine01_tt/0057,Empty Frame
+24,machine01_tt/0066,Empty Frame
+25,machine01_tt/0314,Double Yolk Ball
+26,machine01_tt/0166,Upgrade Bet Limit
+27,table02/0336,31 32 Split
+28,table02/0134,30 33 Split
+29,table02/0174,20 21 Split
+30,table02/0126,21 24 Split
+31,table02/0226,20 23 Split
+32,table02/0339,34 35 Split
+33,table02/0361,31 34 Split
+34,table02/0131,27 30 Split
+35,table02/0363,31 Straight
+36,table02/0124,21 Straight
+37,table02/0195,00 Straight
+38,table02/0132,30 Straight
+39,table02/0359,34 Straight
+40,table02/0127,24 Straight
+41,table02/0129,27 Straight
+42,table02/0224,20 Straight
+43,table02/0302,00 Straight
+44,table02/0459,34 - 36 Street
+45,table02/0438,31 - 36 Six Line
+46,table02/0337,31 32 34 35 Corner
+47,table02/0173,20 21 23 24 Corner
+48,table02/0238,35 36 Split
+49,table02/0162,33 36 Split
+50,table02/0262,32 35 Split
+51,table02/0272,22 23 Split
+52,table02/0333,28 29 Split
+53,table02/0364,28 31 Split
+54,table02/0367,25 28 Split
+55,table02/0370,22 25 Split
+56,table02/0177,17 18 Split
+57,table02/0317,10 13 Split
+58,table02/0169,26 27 Split
+59,table02/0172,23 24 Split
+60,table02/0220,14 17 Split
+61,table02/0223,17 20 Split
+62,table02/0137,36 Straight
+63,table02/0229,26 Straight
+64,table02/0135,33 Straight
+65,table02/0183,11 Straight
+66,table02/0233,29 Straight
+67,table02/0236,32 Straight
+68,table02/0259,35 Straight
+69,table02/0327,22 Straight
+70,table02/0330,25 Straight
+71,table02/0365,28 Straight
+72,table02/0227,23 Straight
+73,table02/0283,10 Straight
+74,table02/0180,14 Straight
+75,table02/0221,17 Straight
+76,table02/0383,10 - 12 Street
+77,table02/0427,22 - 24 Street
+78,table02/0430,25 - 27 Street
+79,table02/0433,28 - 30 Street
+80,table02/0435,28 - 33 Six Line
+81,table02/0382,10 - 15 Six Line
+82,table02/0429,22 - 27 Six Line
+83,table02/0432,25 - 30 Six Line
+84,table02/0264,28 29 31 32 Corner
+85,table02/0270,22 23 25 26 Corner
+86,table02/0267,25 26 28 29 Corner
+87,table02/0163,32 33 35 36 Corner
+88,table02/0181,11 12 14 15 Corner
+89,table02/0120,14 15 17 18 Corner
+90,table02/0217,10 11 13 14 Corner
+91,table02/0234,29 30 32 33 Corner
+92,table02/0176,17 18 20 21 Corner
+93,table02/0167,26 27 29 30 Corner
+94,table02/0170,23 24 26 27 Corner
+95,table02/0081,12 15 Split
+96,table02/0323,16 19 Split
+97,table02/0123,18 21 Split
+98,table02/0320,13 16 Split
+99,table02/0373,19 22 Split
+100,table02/0277,16 17 Split
+101,table02/0280,13 14 Split
+102,table02/0274,19 20 Split
+103,table02/0076,18 Straight
+104,table02/0079,15 Straight
+105,table02/0321,16 Straight
+106,table02/0082,12 Straight
+107,table02/0324,19 Straight
+108,table02/0318,13 Straight
+109,table02/0380,13 - 15 Street
+110,table02/0424,19 - 21 Street
+111,table02/0377,16 - 21 Six Line
+112,table02/0379,13 - 18 Six Line
+113,table02/0374,19 - 24 Six Line
+114,table02/0273,19 20 22 23 Corner
+115,table02/0279,13 14 16 17 Corner
+116,table02/0276,16 17 19 20 Corner
+117,table02/0314,7 10 Split
+118,table02/0092,0 Straight
+119,table02/0286,7 Straight
+120,table02/0289,4 Straight
+121,table02/0386,7 - 9 Street
+122,table02/0390,4 - 6 Street
+123,table02/0388,4 - 9 Six Line
+124,table02/0385,7 - 12 Six Line
+125,table02/0185,8 Straight
+126,table02/0087,6 Straight
+127,table02/0188,5 Straight
+128,table02/0084,9 Straight
+129,table02/0090,3 Straight
+130,table02/0190,2 Straight
+131,table02/0292,1 Straight
+132,table02/0308,1 - 6 Six Line

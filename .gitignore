@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv*/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Data, recordings, logs (large / local only)
+data/
+bench/results/*.json
+eval/reports/*.html
+eval/reports/*.png
+
+# Game art crops stay local (never published) - see PLAN.md §1.5
+assets/icons/*
+assets/anchors/*
+assets/glyphs/*
+assets/keyframes/*
+assets/offers/*
+assets/lcd/*
+assets/items/*
+!assets/**/.gitkeep
+
+# Models
+models/**/*.onnx
+models/vlm/*
+!models/**/.gitkeep
+
+# Tools / binaries
+tools-bin/

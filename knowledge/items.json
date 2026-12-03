@@ -1,0 +1,761 @@
+{
+ "_doc": "Item knowledge: Mementos, Balls, Offers, consumables. status: CONFIRMED (seen in our game, FACTS id), ASSUMED (public source, not yet seen). The in-game name (as the tooltip/panel title reads it, upper case) is the key used by the icon catalogue (agent/tyg/perception/item_icons.py). Sources: S = Steam guide Defender833 v1.05, W = trustyourgut.wiki, F = our FACTS. See docs/RESEARCH.md. The game has 104 Mementos and 49 Balls (W); this file grows as the agent reads tooltips in play or from the COLLECTION screen.",
+ "mementos": {
+  "2ND PLACE PRIZE": {
+   "rarity": "Common",
+   "effect": "+3 tokens whenever the Relaunch button is pressed (max 5 times per spin).",
+   "source": "COLLECTION screen 2026-12-02",
+   "status": "CONFIRMED"
+  },
+  "ARROW PIERCED APPLES": {
+   "rarity": "Rare",
+   "effect": "+3 Multiplier to Straight for each ball that lands on 13, 15 or 17.",
+   "source": "COLLECTION screen 2026-12-02",
+   "status": "CONFIRMED"
+  },
+  "BALL COLLECTION": {
+   "rarity": "Rare",
+   "effect": "+2 ball slots, -1 Memento slot.",
+   "source": "COLLECTION screen 2026-12-02",
+   "status": "CONFIRMED"
+  },
+  "BARREL VAULT": {
+   "rarity": "Rare",
+   "effect": "Cashback +10% if you have no tokens.",
+   "source": "COLLECTION screen 2026-12-02",
+   "status": "CONFIRMED"
+  },
+  "BEACH BUCKET": {
+   "rarity": "Rare",
+   "effect": "+4 Multiplier to all Bet Spots per empty Ball Slot (current +8).",
+   "source": "COLLECTION screen 2026-12-02",
+   "status": "CONFIRMED"
+  },
+  "BEAR TRAP": {
+   "rarity": "Common",
+   "effect": "On payout, +50 cash if only one spot is played. Stack.",
+   "source": "COLLECTION screen 2026-12-02",
+   "status": "CONFIRMED"
+  },
+  "BIKER HELMET": {
+   "rarity": "Common",
+   "effect": "Inside Bets fully covered by the Highest Played Dozen are unaffected by the Death Pocket effect for this spin.",
+   "source": "COLLECTION screen 2026-12-02",
+   "status": "CONFIRMED"
+  },
+  "BOOMERANG": {
+   "rarity": "Common",
+   "effect": "The first Offer reroll each day is free.",
+   "source": "COLLECTION screen 2026-12-02",
+   "status": "CONFIRMED"
+  },
+  "BOTTLE OF TREASURE": {
+   "rarity": "Common",
+   "effect": "+7 tokens if this breaks.",
+   "source": "COLLECTION screen 2026-12-02",
+   "status": "CONFIRMED"
+  },
+  "BOXING GLOVES": {
+   "rarity": "Rare",
+   "effect": "+1 Multiplier to Highest Bet for every time it wins; resets if the Highest Bet loses (current +0).",
+   "source": "COLLECTION screen 2026-12-02; earlier: F V40 (in-game tooltip)",
+   "status": "CONFIRMED"
+  },
+  "BROKEN CLOCK": {
+   "rarity": "Epic",
+   "effect": "+1 spin for every 6 balls or Mementos that break (remaining 6).",
+   "source": "COLLECTION screen 2026-12-02",
+   "status": "CONFIRMED"
+  },
+  "BROKEN PIGGY BANK": {
+   "rarity": "Common",
+   "effect": "+4 tokens whenever a Memento or ball breaks.",
+   "source": "COLLECTION screen 2026-12-02",
+   "status": "CONFIRMED"
+  },
+  "CALCULATOR": {
+   "rarity": "Common",
+   "effect": "+2 Multiplier to Highest Bet for each token you own, for one spin. Recharge 4.",
+   "source": "COLLECTION screen 2026-12-02",
+   "status": "CONFIRMED"
+  },
+  "CANDLE": {
+   "rarity": "Common",
+   "effect": "x2 Multiplier to all Inside Bets; lose x0.4 Multiplier after each spin; breaks at 0 (current x3.0).",
+   "source": "COLLECTION screen 2026-12-02",
+   "status": "CONFIRMED"
+  },
+  "CANNED FISH": {
+   "rarity": "Common",
+   "effect": "+2 Bet Limit levels; Outside Bets are locked.",
+   "source": "COLLECTION screen 2026-12-02",
+   "status": "CONFIRMED"
+  },
+  "CHATTERING TEETH": {
+   "rarity": "Common",
+   "effect": "After payout, breaks the Memento to its right; +1 Multiplier to Highest Bet. Stack.",
+   "source": "COLLECTION screen 2026-12-02; earlier: F V40 (in-game tooltip)",
+   "status": "CONFIRMED"
+  },
+  "CHESS KNIGHT": {
+   "rarity": "Common",
+   "effect": "+2 Multiplier to all Bet Spots if your Highest Bet is placed on a different Bet Spot than last spin.",
+   "source": "COLLECTION screen 2026-12-02",
+   "status": "CONFIRMED"
+  },
+  "CLONE DISK": {
+   "rarity": "Rare",
+   "effect": "On spin start, 6 random pockets gain a Clone Modifier for one spin.",
+   "source": "COLLECTION screen 2026-12-02",
+   "status": "CONFIRMED"
+  },
+  "CLOWN HAMMER": {
+   "rarity": "Epic",
+   "effect": "After payout, breaks 1 random Memento; x0.5 Multiplier to all Inside Bet Spots (current x1.0).",
+   "source": "COLLECTION screen 2026-12-02",
+   "status": "CONFIRMED"
+  },
+  "CREDIT CARD": {
+   "rarity": "Common",
+   "effect": "Go up to -10 tokens in debt.",
+   "source": "COLLECTION screen 2026-12-02; earlier: F V40 (in-game tooltip)",
+   "status": "CONFIRMED"
+  },
+  "CURSED BOOK": {
+   "rarity": "Common",
+   "effect": "Relaunches all balls the first time a ball lands in a Death Pocket. Breakable 50%.",
+   "source": "COLLECTION screen 2026-12-02",
+   "status": "CONFIRMED"
+  },
+  "DOUBLE ICE CREAM": {
+   "rarity": "Epic",
+   "effect": "+3 Bet Limit levels; -1 Bet Limit level after each spin; breaks at 0.",
+   "source": "COLLECTION screen 2026-12-02",
+   "status": "CONFIRMED"
+  },
+  "DOUBLE WATCH": {
+   "rarity": "Epic",
+   "effect": "Each day has +1 spin.",
+   "source": "COLLECTION screen 2026-12-02",
+   "status": "CONFIRMED"
+  },
+  "EGG CARTON": {
+   "rarity": "Common",
+   "effect": "+1 Ball Slot whenever a day ends with no Relaunch used.",
+   "source": "COLLECTION screen 2026-12-02",
+   "status": "CONFIRMED"
+  },
+  "EMPTY FRAME": {
+   "rarity": "Epic",
+   "effect": "x2 Multiplier to all Outside Bet Spots for this spin if no Inside Bets are placed.",
+   "source": "COLLECTION screen 2026-12-02; earlier: F V40 (in-game tooltip), S 3/6",
+   "status": "CONFIRMED"
+  },
+  "EXPLOSIVES": {
+   "rarity": "Epic",
+   "effect": "+1 Relaunch button charge. Recharge 4.",
+   "source": "COLLECTION screen 2026-12-02",
+   "status": "CONFIRMED"
+  },
+  "EYE BELL": {
+   "rarity": "Rare",
+   "effect": "Ball effects trigger 2 times. Breakable 20%.",
+   "source": "COLLECTION screen 2026-12-02",
+   "status": "CONFIRMED"
+  },
+  "FAKE MONEY BAG": {
+   "effect": "Creates Death Pockets when you are over the Bet Limit (patch-note mention).",
+   "source": "W",
+   "status": "ASSUMED"
+  },
+  "FIRE EXTINGUISHER": {
+   "rarity": "Common",
+   "effect": "After payout, +2 Multiplier to all Dozens if you have no Relaunch charges. Stack.",
+   "source": "COLLECTION screen 2026-12-02",
+   "status": "CONFIRMED"
+  },
+  "FIREWORKS": {
+   "rarity": "Common",
+   "effect": "x0.2 Multiplier to all Inside Bets per winning Inside Bet; lose x0.2 Multiplier per losing Inside Bet (current x1.0).",
+   "source": "COLLECTION screen 2026-12-02",
+   "status": "CONFIRMED"
+  },
+  "FISHBONE": {
+   "rarity": "Common",
+   "effect": "On payout, +3 Multiplier to Top Line if you have no tokens (current +0).",
+   "source": "COLLECTION screen 2026-12-02",
+   "status": "CONFIRMED"
+  },
+  "FLOWER POT": {
+   "rarity": "Rare",
+   "effect": "After payout, 3 random Outside Spots gain +3 Multiplier if this Memento has no adjacent Mementos.",
+   "source": "COLLECTION screen 2026-12-02",
+   "status": "CONFIRMED"
+  },
+  "FLUFFY HANDCUFFS": {
+   "rarity": "Epic",
+   "effect": "The other Memento's effect triggers twice if you have exactly 2 Mementos.",
+   "source": "COLLECTION screen 2026-12-02",
+   "status": "CONFIRMED"
+  },
+  "FUZZY DICE": {
+   "rarity": "Common",
+   "effect": "On spin start, random +1 to +7 Multiplier to Highest Bet for this spin. Breakable 20%.",
+   "source": "COLLECTION screen 2026-12-02; earlier: F V40 (in-game tooltip)",
+   "status": "CONFIRMED"
+  },
+  "GLUE": {
+   "rarity": "Common",
+   "effect": "Losing bets stay on the table. Doesn't work on Death Pockets.",
+   "source": "COLLECTION screen 2026-12-02",
+   "status": "CONFIRMED"
+  },
+  "GOLDEN DISK": {
+   "rarity": "Rare",
+   "effect": "On spin start, 7 random pockets gain a Golden Modifier for one spin.",
+   "source": "COLLECTION screen 2026-12-02",
+   "status": "CONFIRMED"
+  },
+  "GOLDEN FLARE GUN": {
+   "rarity": "Rare",
+   "effect": "After payout, lose all remaining Relaunch charges; +4 tokens for each charge lost.",
+   "source": "COLLECTION screen 2026-12-02",
+   "status": "CONFIRMED"
+  },
+  "GOLDEN PIGGY BANK": {
+   "rarity": "Common",
+   "effect": "After payout, sell price +2 tokens. Breakable 10%.",
+   "source": "COLLECTION screen 2026-12-02",
+   "status": "CONFIRMED"
+  },
+  "GOLDFISH": {
+   "rarity": "Epic",
+   "effect": "The first pocket each ball lands on gains a Golden Modifier if only 1 ball is launched from your Ball Slots.",
+   "source": "COLLECTION screen 2026-12-02; earlier: F V40 (in-game tooltip)",
+   "status": "CONFIRMED"
+  },
+  "GUMBALL MACHINE": {
+   "rarity": "Common",
+   "effect": "+1 Ball Slot.",
+   "source": "COLLECTION screen 2026-12-02; earlier: F V40 (in-game tooltip)",
+   "status": "CONFIRMED"
+  },
+  "HEALTH INSURANCE": {
+   "effect": "First missed target: +2 extra spins instead of losing; breaks after triggering and no longer appears in the Market (character select text).",
+   "source": "F V44, character screen",
+   "status": "CONFIRMED"
+  },
+  "ICE CUBE": {
+   "rarity": "Common",
+   "effect": "+10 Multiplier to Six Line while the Bet Limit Upgrade Machine is locked.",
+   "source": "COLLECTION screen 2026-12-02",
+   "status": "CONFIRMED"
+  },
+  "JACK-O'-LANTERN": {
+   "rarity": "Common",
+   "effect": "+1 Multiplier to Highest Bet whenever a ball or Memento breaks. Stack.",
+   "source": "COLLECTION screen 2026-12-02",
+   "status": "CONFIRMED"
+  },
+  "JAR OF MARBLES": {
+   "rarity": "Rare",
+   "effect": "+5 ball slots; -1 ball slot each spin (currently +0).",
+   "source": "COLLECTION screen 2026-12-02",
+   "status": "CONFIRMED"
+  },
+  "LOW DEMON": {
+   "effect": "Luck toward LOW (1-18) (named only as an example).",
+   "source": "W",
+   "status": "ASSUMED"
+  },
+  "MATCHBOX": {
+   "rarity": "Rare",
+   "effect": "+2 Multiplier to Highest Bet per empty Memento slot (current +10).",
+   "source": "COLLECTION screen 2026-12-02",
+   "status": "CONFIRMED"
+  },
+  "MINI SLOT MACHINE": {
+   "rarity": "Common",
+   "effect": "50% chance to gain +5 tokens. Doesn't take a Memento slot.",
+   "source": "COLLECTION screen 2026-12-02",
+   "status": "CONFIRMED"
+  },
+  "MOUSE TRAP": {
+   "rarity": "Rare",
+   "effect": "+5 Multiplier to Highest Bet for this spin if only one spot is played.",
+   "source": "COLLECTION screen 2026-12-02; earlier: S 3",
+   "status": "CONFIRMED"
+  },
+  "MP3 PLAYER": {
+   "rarity": "Common",
+   "effect": "+7 Multiplier to Black for one spin. Recharge 3.",
+   "source": "COLLECTION screen 2026-12-02",
+   "status": "CONFIRMED"
+  },
+  "NEWSPAPER HAT": {
+   "rarity": "Common",
+   "effect": "On spin start, increase the Highest Bet by +20 cash for this spin if you have 2 or fewer tokens. Stack.",
+   "source": "COLLECTION screen 2026-12-02",
+   "status": "CONFIRMED"
+  },
+  "OLIVE TIN": {
+   "effect": "?",
+   "source": "W (name only)",
+   "status": "ASSUMED"
+  },
+  "OYSTER": {
+   "rarity": "Rare",
+   "effect": "+10 Multiplier to Highest Inside Bet if no Outside Bets are placed.",
+   "source": "COLLECTION screen 2026-12-02",
+   "status": "CONFIRMED"
+  },
+  "PACKED TENTACLE": {
+   "rarity": "Epic",
+   "effect": "After payout, break the adjacent Mementos; this Memento's sell value grows by the sell value of the broken ones.",
+   "source": "COLLECTION screen 2026-12-02",
+   "status": "CONFIRMED"
+  },
+  "PAINT CAN": {
+   "rarity": "Rare",
+   "effect": "Choose a pocket to transform into 1-36 Red. Doesn't take a Memento slot.",
+   "source": "COLLECTION screen 2026-12-02",
+   "status": "CONFIRMED"
+  },
+  "PENCIL CAN": {
+   "rarity": "Common",
+   "effect": "Transform 4 random Red pockets into 17 for this spin. Recharge 3.",
+   "source": "COLLECTION screen 2026-12-02",
+   "status": "CONFIRMED"
+  },
+  "PINCUSHION": {
+   "rarity": "Rare",
+   "effect": "+2 Multiplier to all Line Bet Spots per ball that lands on the Highest Played Line Bet (current +0).",
+   "source": "COLLECTION screen 2026-12-02",
+   "status": "CONFIRMED"
+  },
+  "PIZZA BOXES": {
+   "rarity": "Rare",
+   "effect": "After payout, +0.5 Multiplier to Columns for each ball on the roulette (current +0).",
+   "source": "COLLECTION screen 2026-12-02",
+   "status": "CONFIRMED"
+  },
+  "PIÑATA": {
+   "rarity": "Common",
+   "effect": "Gain a random unowned Rare Memento if this breaks.",
+   "source": "COLLECTION screen 2026-12-02",
+   "status": "CONFIRMED"
+  },
+  "PURSE": {
+   "rarity": "Common",
+   "effect": "Cashback +5%.",
+   "source": "COLLECTION screen 2026-12-02",
+   "status": "CONFIRMED"
+  },
+  "RAVEN SKULL": {
+   "rarity": "Common",
+   "effect": "+1 Bet Limit level for each Death Pocket on the roulette (current +0).",
+   "source": "COLLECTION screen 2026-12-02",
+   "status": "CONFIRMED"
+  },
+  "RED MAGNET": {
+   "rarity": "Rare",
+   "effect": "+1 token to Cashback for every 5 tokens you own.",
+   "source": "COLLECTION screen 2026-12-02; earlier: F V40 (in-game tooltip)",
+   "status": "CONFIRMED"
+  },
+  "RED PEPPERS": {
+   "rarity": "Rare",
+   "effect": "+1 Multiplier to all Inside Bets for each Red pocket (current +18).",
+   "source": "COLLECTION screen 2026-12-02",
+   "status": "CONFIRMED"
+  },
+  "RED PHONE": {
+   "rarity": "Rare",
+   "effect": "+1 Bet Limit level and +1 Memento slot.",
+   "source": "COLLECTION screen 2026-12-02; earlier: F V40 (in-game tooltip)",
+   "status": "CONFIRMED"
+  },
+  "RESIN CUBE": {
+   "rarity": "Common",
+   "effect": "After payout, +1 token if the Market hasn't been rerolled today.",
+   "source": "COLLECTION screen 2026-12-02",
+   "status": "CONFIRMED"
+  },
+  "ROAD CONE": {
+   "rarity": "Epic",
+   "effect": "x3 Multiplier to all Bet Spots; -3 Bet Limit levels; the Bet Limit Upgrade Machine is locked.",
+   "source": "COLLECTION screen 2026-12-02",
+   "status": "CONFIRMED"
+  },
+  "SEALED CONTRACT": {
+   "rarity": "Common",
+   "effect": "The first ball is guaranteed to land on Black if 3 or more balls are launched from your Ball Slots in a spin.",
+   "source": "COLLECTION screen 2026-12-02; earlier: S 6",
+   "status": "CONFIRMED"
+  },
+  "SHOCK DISK": {
+   "rarity": "Rare",
+   "effect": "On spin start, 6 random pockets gain a Shock Modifier for one spin (a ball landing there recharges a random Memento by 1).",
+   "source": "COLLECTION screen 2026-12-02",
+   "status": "CONFIRMED"
+  },
+  "SILENT MASK": {
+   "rarity": "Rare",
+   "effect": "x0.5 Multiplier to all Outside Bets whenever a day ends with no Offer chosen (current x1.0).",
+   "source": "COLLECTION screen 2026-12-02",
+   "status": "CONFIRMED"
+  },
+  "SLINGSHOT": {
+   "rarity": "Common",
+   "effect": "Also launches balls in Reserve. Recharge 5.",
+   "source": "COLLECTION screen 2026-12-02; earlier: F V40 (in-game tooltip)",
+   "status": "CONFIRMED"
+  },
+  "SPEAKER": {
+   "rarity": "Common",
+   "effect": "After payout, 20% chance to gain an extra Offer.",
+   "source": "COLLECTION screen 2026-12-02",
+   "status": "CONFIRMED"
+  },
+  "SPRAY PAINT": {
+   "rarity": "Common",
+   "effect": "Choose a pocket to transform into Black. Doesn't take a Memento slot.",
+   "source": "COLLECTION screen 2026-12-02",
+   "status": "CONFIRMED"
+  },
+  "SURGICAL TRAY": {
+   "effect": "Gives a random consumable when it breaks (unlocked after using 3 consumables).",
+   "source": "GameBrief",
+   "status": "ASSUMED"
+  },
+  "SUSPICIOUS MUSHROOMS": {
+   "rarity": "Common",
+   "effect": "x2 Multiplier to all spots per landed ball in a Death Pocket, for today (current x1.0).",
+   "source": "COLLECTION screen 2026-12-02",
+   "status": "CONFIRMED"
+  },
+  "TAPED BOWLING PINS": {
+   "rarity": "Epic",
+   "effect": "x3 Multiplier to Street for one spin if only 1 ball is launched.",
+   "source": "COLLECTION screen 2026-12-02; earlier: F V40 (in-game tooltip)",
+   "status": "CONFIRMED"
+  },
+  "TARGET DUMMY": {
+   "rarity": "Rare",
+   "effect": "+0.5 Multiplier if the same single spot is played consecutively; resets if changed. Stack.",
+   "source": "COLLECTION screen 2026-12-02",
+   "status": "CONFIRMED"
+  },
+  "TEST TUBE": {
+   "rarity": "Epic",
+   "effect": "Transform 3 random pockets into a random Green pocket (0 or 00) if this breaks.",
+   "source": "COLLECTION screen 2026-12-02",
+   "status": "CONFIRMED"
+  },
+  "THREE SLICES OF PIZZA": {
+   "rarity": "Epic",
+   "effect": "Set each played bet's multiplier to the sum of all 3 played bet multipliers for this spin if exactly 3 equal bets are placed.",
+   "source": "COLLECTION screen 2026-12-02",
+   "status": "CONFIRMED"
+  },
+  "TOY GRAMOPHONE": {
+   "rarity": "Common",
+   "effect": "+1 Multiplier to all Bet Spots for every 5 tokens you own.",
+   "source": "COLLECTION screen 2026-12-02",
+   "status": "CONFIRMED"
+  },
+  "TOY ROCKET": {
+   "rarity": "Epic",
+   "effect": "x2 Multiplier to all Inside Bets for the last spin of the day.",
+   "source": "COLLECTION screen 2026-12-02",
+   "status": "CONFIRMED"
+  },
+  "TRASH CAN": {
+   "rarity": "Rare",
+   "effect": "+2 Memento slots.",
+   "source": "COLLECTION screen 2026-12-02",
+   "status": "CONFIRMED"
+  },
+  "VENOM DRINK": {
+   "rarity": "Rare",
+   "effect": "Choose a pocket to transform into a Death Pocket; gain +5 tokens. Doesn't take a Memento slot.",
+   "source": "COLLECTION screen 2026-12-02",
+   "status": "CONFIRMED"
+  },
+  "VOODOO DOLL": {
+   "rarity": "Rare",
+   "effect": "x1 Multiplier to Red for each Death Pocket; transform 2 random pockets into Death Pockets for this spin.",
+   "source": "COLLECTION screen 2026-12-02; earlier: F V40 (in-game tooltip)",
+   "status": "CONFIRMED"
+  },
+  "WATERCOLOR PALETTE": {
+   "rarity": "Epic",
+   "effect": "Choose 3 pockets; decrease each pocket's number by 1. Doesn't take a Memento slot.",
+   "source": "COLLECTION screen 2026-12-02",
+   "status": "CONFIRMED"
+  }
+ },
+ "balls": {
+  "AMBER BALL": {
+   "rarity": "Common",
+   "effect": "+40 cash if it lands on Black. Stack.",
+   "source": "COLLECTION screen 2026-12-02",
+   "status": "CONFIRMED"
+  },
+  "BARCODE BALL": {
+   "rarity": "Epic",
+   "effect": "Launches a copy of itself for every 5 Mementos purchased (max 5 times; current 0, 5 purchases left).",
+   "source": "COLLECTION screen 2026-12-02; earlier: F V40 (in-game tooltip)",
+   "status": "CONFIRMED"
+  },
+  "BILLIARD BALL": {
+   "rarity": "Common",
+   "effect": "Counts as 3 landed balls if it is the only ball launched.",
+   "source": "COLLECTION screen 2026-12-02",
+   "status": "CONFIRMED"
+  },
+  "BITTEN BALL": {
+   "rarity": "Common",
+   "effect": "Counts as +1 landed ball for each empty Ball Slot.",
+   "source": "COLLECTION screen 2026-12-02",
+   "status": "CONFIRMED"
+  },
+  "BLACKBERRY BALL": {
+   "rarity": "Common",
+   "effect": "+1 Multiplier to Black if it lands on Black.",
+   "source": "COLLECTION screen 2026-12-02; earlier: S 6",
+   "status": "CONFIRMED"
+  },
+  "BLOWFISH BALL": {
+   "rarity": "Rare",
+   "effect": "Relaunches the first time it lands on Black.",
+   "source": "COLLECTION screen 2026-12-02; earlier: F V40 (in-game tooltip), W",
+   "status": "CONFIRMED"
+  },
+  "BOMB BALL": {
+   "rarity": "Rare",
+   "effect": "Launches a copy of itself if you have no tokens.",
+   "source": "COLLECTION screen 2026-12-02; earlier: F V40 (in-game tooltip)",
+   "status": "CONFIRMED"
+  },
+  "BOWLING BALL": {
+   "rarity": "Common",
+   "effect": "Counts as 2 landed balls if it lands on Red.",
+   "source": "COLLECTION screen 2026-12-02; earlier: S 4",
+   "status": "CONFIRMED"
+  },
+  "CHEESE BALL": {
+   "rarity": "Rare",
+   "effect": "It cannot trigger a Death Pocket if it is relaunched.",
+   "source": "COLLECTION screen 2026-12-02",
+   "status": "CONFIRMED"
+  },
+  "CHEWED GUMBALL": {
+   "rarity": "Common",
+   "effect": "It's cheap.",
+   "source": "COLLECTION screen 2026-12-02",
+   "status": "CONFIRMED"
+  },
+  "CLOVER BALL": {
+   "rarity": "Common",
+   "effect": "Relaunches once if no bets win.",
+   "source": "COLLECTION screen 2026-12-02",
+   "status": "CONFIRMED"
+  },
+  "DEFAULT BALL": {
+   "rarity": "Common",
+   "effect": "Just a ball (cannot be sold).",
+   "source": "COLLECTION screen 2026-12-02",
+   "status": "CONFIRMED"
+  },
+  "DOLLY BALL": {
+   "rarity": "Rare",
+   "effect": "The pocket it's relaunched from gains the Clone Modifier if it's relaunched for the first time.",
+   "source": "COLLECTION screen 2026-12-02",
+   "status": "CONFIRMED"
+  },
+  "DOUBLE YOLK BALL": {
+   "rarity": "Common",
+   "effect": "Launches a copy of itself if it's relaunched, the first time this spin.",
+   "source": "COLLECTION screen 2026-12-02",
+   "status": "CONFIRMED"
+  },
+  "ERASER BALL": {
+   "rarity": "Common",
+   "effect": "Decreases the landed pocket's number by 1 (min 1). Breakable 10%.",
+   "source": "COLLECTION screen 2026-12-02",
+   "status": "CONFIRMED"
+  },
+  "EVIL EYE BALL": {
+   "rarity": "Common",
+   "effect": "Counts as 3 landed balls if it lands on one of your Straight bets.",
+   "source": "COLLECTION screen 2026-12-02",
+   "status": "CONFIRMED"
+  },
+  "EYE BALL (ERIC)": {
+   "effect": "From the Scalpel: copies the ball to its left (character-specific).",
+   "source": "W",
+   "status": "ASSUMED"
+  },
+  "FLARE METEOR BALL": {
+   "rarity": "Common",
+   "effect": "+100 cash if it lands on Red.",
+   "source": "COLLECTION screen 2026-12-02",
+   "status": "CONFIRMED"
+  },
+  "GOLDEN APPLE BALL": {
+   "rarity": "Common",
+   "effect": "+5 tokens if it lands on Green.",
+   "source": "COLLECTION screen 2026-12-02",
+   "status": "CONFIRMED"
+  },
+  "GOLDEN PIGGY BALL": {
+   "rarity": "Rare",
+   "effect": "The leftmost Memento gains +1 sell value if it lands on Low (1-18).",
+   "source": "COLLECTION screen 2026-12-02",
+   "status": "CONFIRMED"
+  },
+  "HEAVY BALL": {
+   "rarity": "Common",
+   "effect": "Counts as 2 landed balls. Cannot be relaunched.",
+   "source": "COLLECTION screen 2026-12-02; earlier: S 4",
+   "status": "CONFIRMED"
+  },
+  "JAWBREAKER BALL": {
+   "rarity": "Common",
+   "effect": "Breaks the rightmost Memento and gains +200 cash if it lands on the Highest Bet. Stack.",
+   "source": "COLLECTION screen 2026-12-02; earlier: S 3",
+   "status": "CONFIRMED"
+  },
+  "LIGHTBULB BALL": {
+   "rarity": "Epic",
+   "effect": "+5 Multiplier to all Outside Bet Spots covering the landed pocket, for this spin.",
+   "source": "COLLECTION screen 2026-12-02; earlier: S 6",
+   "status": "CONFIRMED"
+  },
+  "LIZARD EYE BALL": {
+   "rarity": "Rare",
+   "effect": "Always lands on the same colour as the first ball.",
+   "source": "COLLECTION screen 2026-12-02; earlier: S 6",
+   "status": "CONFIRMED"
+  },
+  "LUCKY KISS BALL": {
+   "rarity": "Legendary",
+   "effect": "x2 Multiplier to the Inside Bet if this ball lands on the same Inside Bet 3 spins in a row.",
+   "source": "COLLECTION screen 2026-12-02",
+   "status": "CONFIRMED"
+  },
+  "MUSHROOM BALL": {
+   "rarity": "Epic",
+   "effect": "Launches a copy of itself if it lands on Black (max 3 times).",
+   "source": "COLLECTION screen 2026-12-02",
+   "status": "CONFIRMED"
+  },
+  "ODD BALL": {
+   "rarity": "Rare",
+   "effect": "Gain a copy of this ball if it lands on Odd.",
+   "source": "COLLECTION screen 2026-12-02",
+   "status": "CONFIRMED"
+  },
+  "PAINT BALL": {
+   "rarity": "Epic",
+   "effect": "Transforms the landed pocket to Red (permanent). Breakable 30%.",
+   "source": "COLLECTION screen 2026-12-02",
+   "status": "CONFIRMED"
+  },
+  "PENCIL BALL": {
+   "rarity": "Common",
+   "effect": "Increases the landed pocket's number by 1 (max 36). Breakable 10%.",
+   "source": "COLLECTION screen 2026-12-02",
+   "status": "CONFIRMED"
+  },
+  "POISON BALL": {
+   "rarity": "Epic",
+   "effect": "Counts as +1 landed ball for every Death Pocket on the roulette.",
+   "source": "COLLECTION screen 2026-12-02; earlier: F V40 (in-game tooltip)",
+   "status": "CONFIRMED"
+  },
+  "RASPBERRY BALL": {
+   "rarity": "Rare",
+   "effect": "+0.5 Multiplier to Red if it lands on Red. Stack.",
+   "source": "COLLECTION screen 2026-12-02",
+   "status": "CONFIRMED"
+  },
+  "SILVER SKULL BALL": {
+   "rarity": "Rare",
+   "effect": "Transforms the adjacent pockets to 17 Black until next spin, if it lands on Black.",
+   "source": "COLLECTION screen 2026-12-02",
+   "status": "CONFIRMED"
+  },
+  "SLEEPING BALL": {
+   "rarity": "Epic",
+   "effect": "x0.25 Multiplier to all Bet Spots for this spin while this ball is in a Ball Slot (cannot be launched). Public guide: the code adds it to 1, so x1.25 (current x1.0).",
+   "source": "COLLECTION screen 2026-12-02; earlier: S 10",
+   "status": "CONFIRMED"
+  },
+  "SOAP BALL": {
+   "rarity": "Rare",
+   "effect": "x0.5 Multiplier to Top Line and Six Line if it lands on a pocket with a Modifier; removes the Modifier (current x1.0).",
+   "source": "COLLECTION screen 2026-12-02",
+   "status": "CONFIRMED"
+  },
+  "SPIKY BALL": {
+   "rarity": "Common",
+   "effect": "+2 Multiplier to Black for this spin if it lands on Black.",
+   "source": "COLLECTION screen 2026-12-02",
+   "status": "CONFIRMED"
+  },
+  "TOKEN BALL": {
+   "rarity": "Common",
+   "effect": "+1 token if it lands on the Highest Bet.",
+   "source": "COLLECTION screen 2026-12-02",
+   "status": "CONFIRMED"
+  },
+  "VOID METEOR BALL": {
+   "rarity": "Common",
+   "effect": "+100 cash if it lands on Black.",
+   "source": "COLLECTION screen 2026-12-02",
+   "status": "CONFIRMED"
+  },
+  "WIRE BALL": {
+   "rarity": "Rare",
+   "effect": "+1 Multiplier to all bets for one spin if it lands on the Highest Bet. Stack.",
+   "source": "COLLECTION screen 2026-12-02",
+   "status": "CONFIRMED"
+  },
+  "YIN YANG BALL": {
+   "rarity": "Epic",
+   "effect": "Launches a copy of itself.",
+   "source": "COLLECTION screen 2026-12-02",
+   "status": "CONFIRMED"
+  }
+ },
+ "consumables": {
+  "PINCERS": {
+   "effect": "Costs a finger: triggers the Cashback right away (worth 10 % of everything paid in).",
+   "source": "S 9",
+   "status": "ASSUMED"
+  },
+  "SAW": {
+   "effect": "Costs the hand: +2 spins today. Use fingers (Pincers) first.",
+   "source": "S 9",
+   "status": "ASSUMED"
+  },
+  "SCALPEL": {
+   "effect": "Costs an eye: gives a new (character) ball.",
+   "source": "S 9",
+   "status": "ASSUMED"
+  },
+  "SCISSORS": {
+   "effect": "Costs the tongue: cancels the Showdown (keep for day 10).",
+   "source": "S 9",
+   "status": "ASSUMED"
+  },
+  "SYRINGE": {
+   "effect": "Restores everything cut off.",
+   "source": "S 9",
+   "status": "ASSUMED"
+  }
+ },
+ "_keywords": "Breakable, Death Pocket, Recharge, Stack (tooltip keywords, F V40)"
+}

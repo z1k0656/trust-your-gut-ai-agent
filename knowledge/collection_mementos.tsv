@@ -1,0 +1,79 @@
+idx	name	rarity	effect
+0	FIREWORKS	Common	x0.2 Multiplier to all Inside Bets per winning Inside Bet; lose x0.2 Multiplier per losing Inside Bet (current x1.0).
+1	VENOM DRINK	Rare	Choose a pocket to transform into a Death Pocket; gain +5 tokens. Doesn't take a Memento slot.
+2	SUSPICIOUS MUSHROOMS	Common	x2 Multiplier to all spots per landed ball in a Death Pocket, for today (current x1.0).
+3	SPEAKER	Common	After payout, 20% chance to gain an extra Offer.
+4	JACK-O'-LANTERN	Common	+1 Multiplier to Highest Bet whenever a ball or Memento breaks. Stack.
+6	RED PEPPERS	Rare	+1 Multiplier to all Inside Bets for each Red pocket (current +18).
+7	SILENT MASK	Rare	x0.5 Multiplier to all Outside Bets whenever a day ends with no Offer chosen (current x1.0).
+8	TAPED BOWLING PINS	Epic	x3 Multiplier to Street for one spin if only 1 ball is launched.
+9	BALL COLLECTION	Rare	+2 ball slots, -1 Memento slot.
+10	CURSED BOOK	Common	Relaunches all balls the first time a ball lands in a Death Pocket. Breakable 50%.
+11	EYE BELL	Rare	Ball effects trigger 2 times. Breakable 20%.
+12	BROKEN PIGGY BANK	Common	+4 tokens whenever a Memento or ball breaks.
+13	BOTTLE OF TREASURE	Common	+7 tokens if this breaks.
+14	SHOCK DISK	Rare	On spin start, 6 random pockets gain a Shock Modifier for one spin (a ball landing there recharges a random Memento by 1).
+15	PIÑATA	Common	Gain a random unowned Rare Memento if this breaks.
+16	RED PHONE	Rare	+1 Bet Limit level and +1 Memento slot.
+17	PENCIL CAN	Common	Transform 4 random Red pockets into 17 for this spin. Recharge 3.
+18	JAR OF MARBLES	Rare	+5 ball slots; -1 ball slot each spin (currently +0).
+19	ROAD CONE	Epic	x3 Multiplier to all Bet Spots; -3 Bet Limit levels; the Bet Limit Upgrade Machine is locked.
+20	VOODOO DOLL	Rare	x1 Multiplier to Red for each Death Pocket; transform 2 random pockets into Death Pockets for this spin.
+21	CANNED FISH	Common	+2 Bet Limit levels; Outside Bets are locked.
+22	DOUBLE ICE CREAM	Epic	+3 Bet Limit levels; -1 Bet Limit level after each spin; breaks at 0.
+23	ICE CUBE	Common	+10 Multiplier to Six Line while the Bet Limit Upgrade Machine is locked.
+24	BIKER HELMET	Common	Inside Bets fully covered by the Highest Played Dozen are unaffected by the Death Pocket effect for this spin.
+25	BEACH BUCKET	Rare	+4 Multiplier to all Bet Spots per empty Ball Slot (current +8).
+26	TEST TUBE	Epic	Transform 3 random pockets into a random Green pocket (0 or 00) if this breaks.
+27	SLINGSHOT	Common	Also launches balls in Reserve. Recharge 5.
+28	PIZZA BOXES	Rare	After payout, +0.5 Multiplier to Columns for each ball on the roulette (current +0).
+29	CALCULATOR	Common	+2 Multiplier to Highest Bet for each token you own, for one spin. Recharge 4.
+30	BROKEN CLOCK	Epic	+1 spin for every 6 balls or Mementos that break (remaining 6).
+31	PACKED TENTACLE	Epic	After payout, break the adjacent Mementos; this Memento's sell value grows by the sell value of the broken ones.
+32	RAVEN SKULL	Common	+1 Bet Limit level for each Death Pocket on the roulette (current +0).
+33	EGG CARTON	Common	+1 Ball Slot whenever a day ends with no Relaunch used.
+34	WATERCOLOR PALETTE	Epic	Choose 3 pockets; decrease each pocket's number by 1. Doesn't take a Memento slot.
+35	FISHBONE	Common	On payout, +3 Multiplier to Top Line if you have no tokens (current +0).
+36	GOLDEN FLARE GUN	Rare	After payout, lose all remaining Relaunch charges; +4 tokens for each charge lost.
+37	FIRE EXTINGUISHER	Common	After payout, +2 Multiplier to all Dozens if you have no Relaunch charges. Stack.
+38	FLUFFY HANDCUFFS	Epic	The other Memento's effect triggers twice if you have exactly 2 Mementos.
+39	RESIN CUBE	Common	After payout, +1 token if the Market hasn't been rerolled today.
+40	ARROW PIERCED APPLES	Rare	+3 Multiplier to Straight for each ball that lands on 13, 15 or 17.
+41	CLOWN HAMMER	Epic	After payout, breaks 1 random Memento; x0.5 Multiplier to all Inside Bet Spots (current x1.0).
+42	CREDIT CARD	Common	Go up to -10 tokens in debt.
+43	GUMBALL MACHINE	Common	+1 Ball Slot.
+44	BEAR TRAP	Common	On payout, +50 cash if only one spot is played. Stack.
+45	PURSE	Common	Cashback +5%.
+46	GOLDEN PIGGY BANK	Common	After payout, sell price +2 tokens. Breakable 10%.
+47	MOUSE TRAP	Rare	+5 Multiplier to Highest Bet for this spin if only one spot is played.
+48	DOUBLE WATCH	Epic	Each day has +1 spin.
+49	BOOMERANG	Common	The first Offer reroll each day is free.
+50	EXPLOSIVES	Epic	+1 Relaunch button charge. Recharge 4.
+51	CHATTERING TEETH	Common	After payout, breaks the Memento to its right; +1 Multiplier to Highest Bet. Stack.
+52	TRASH CAN	Rare	+2 Memento slots.
+53	TOY GRAMOPHONE	Common	+1 Multiplier to all Bet Spots for every 5 tokens you own.
+54	CLONE DISK	Rare	On spin start, 6 random pockets gain a Clone Modifier for one spin.
+55	GOLDEN DISK	Rare	On spin start, 7 random pockets gain a Golden Modifier for one spin.
+56	PINCUSHION	Rare	+2 Multiplier to all Line Bet Spots per ball that lands on the Highest Played Line Bet (current +0).
+57	EMPTY FRAME	Epic	x2 Multiplier to all Outside Bet Spots for this spin if no Inside Bets are placed.
+58	BOXING GLOVES	Rare	+1 Multiplier to Highest Bet for every time it wins; resets if the Highest Bet loses (current +0).
+59	SEALED CONTRACT	Common	The first ball is guaranteed to land on Black if 3 or more balls are launched from your Ball Slots in a spin.
+60	MATCHBOX	Rare	+2 Multiplier to Highest Bet per empty Memento slot (current +10).
+61	2ND PLACE PRIZE	Common	+3 tokens whenever the Relaunch button is pressed (max 5 times per spin).
+62	RED MAGNET	Rare	+1 token to Cashback for every 5 tokens you own.
+63	FUZZY DICE	Common	On spin start, random +1 to +7 Multiplier to Highest Bet for this spin. Breakable 20%.
+64	MP3 PLAYER	Common	+7 Multiplier to Black for one spin. Recharge 3.
+65	TOY ROCKET	Epic	x2 Multiplier to all Inside Bets for the last spin of the day.
+66	TARGET DUMMY	Rare	+0.5 Multiplier if the same single spot is played consecutively; resets if changed. Stack.
+67	PAINT CAN	Rare	Choose a pocket to transform into 1-36 Red. Doesn't take a Memento slot.
+68	FLOWER POT	Rare	After payout, 3 random Outside Spots gain +3 Multiplier if this Memento has no adjacent Mementos.
+69	GLUE	Common	Losing bets stay on the table. Doesn't work on Death Pockets.
+70	OYSTER	Rare	+10 Multiplier to Highest Inside Bet if no Outside Bets are placed.
+71	CANDLE	Common	x2 Multiplier to all Inside Bets; lose x0.4 Multiplier after each spin; breaks at 0 (current x3.0).
+72	MINI SLOT MACHINE	Common	50% chance to gain +5 tokens. Doesn't take a Memento slot.
+73	SPRAY PAINT	Common	Choose a pocket to transform into Black. Doesn't take a Memento slot.
+74	BARREL VAULT	Rare	Cashback +10% if you have no tokens.
+75	GOLDFISH	Epic	The first pocket each ball lands on gains a Golden Modifier if only 1 ball is launched from your Ball Slots.
+76	THREE SLICES OF PIZZA	Epic	Set each played bet's multiplier to the sum of all 3 played bet multipliers for this spin if exactly 3 equal bets are placed.
+77	CHESS KNIGHT	Common	+2 Multiplier to all Bet Spots if your Highest Bet is placed on a different Bet Spot than last spin.
+78	NEWSPAPER HAT	Common	On spin start, increase the Highest Bet by +20 cash for this spin if you have 2 or fewer tokens. Stack.

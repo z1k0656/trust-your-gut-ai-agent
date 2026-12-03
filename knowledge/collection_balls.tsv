@@ -1,0 +1,39 @@
+idx	name	rarity	effect
+0	CHEESE BALL	Rare	It cannot trigger a Death Pocket if it is relaunched.
+1	MUSHROOM BALL	Epic	Launches a copy of itself if it lands on Black (max 3 times).
+2	EVIL EYE BALL	Common	Counts as 3 landed balls if it lands on one of your Straight bets.
+3	SILVER SKULL BALL	Rare	Transforms the adjacent pockets to 17 Black until next spin, if it lands on Black.
+4	POISON BALL	Epic	Counts as +1 landed ball for every Death Pocket on the roulette.
+5	PENCIL BALL	Common	Increases the landed pocket's number by 1 (max 36). Breakable 10%.
+6	ERASER BALL	Common	Decreases the landed pocket's number by 1 (min 1). Breakable 10%.
+7	DOUBLE YOLK BALL	Common	Launches a copy of itself if it's relaunched, the first time this spin.
+8	LUCKY KISS BALL	Legendary	x2 Multiplier to the Inside Bet if this ball lands on the same Inside Bet 3 spins in a row.
+9	BARCODE BALL	Epic	Launches a copy of itself for every 5 Mementos purchased (max 5 times; current 0, 5 purchases left).
+10	WIRE BALL	Rare	+1 Multiplier to all bets for one spin if it lands on the Highest Bet. Stack.
+11	DOLLY BALL	Rare	The pocket it's relaunched from gains the Clone Modifier if it's relaunched for the first time.
+12	SLEEPING BALL	Epic	x0.25 Multiplier to all Bet Spots for this spin while this ball is in a Ball Slot (cannot be launched). Public guide: the code adds it to 1, so x1.25 (current x1.0).
+13	SOAP BALL	Rare	x0.5 Multiplier to Top Line and Six Line if it lands on a pocket with a Modifier; removes the Modifier (current x1.0).
+14	VOID METEOR BALL	Common	+100 cash if it lands on Black.
+15	FLARE METEOR BALL	Common	+100 cash if it lands on Red.
+16	SPIKY BALL	Common	+2 Multiplier to Black for this spin if it lands on Black.
+17	AMBER BALL	Common	+40 cash if it lands on Black. Stack.
+18	DEFAULT BALL	Common	Just a ball (cannot be sold).
+19	PAINT BALL	Epic	Transforms the landed pocket to Red (permanent). Breakable 30%.
+20	TOKEN BALL	Common	+1 token if it lands on the Highest Bet.
+21	YIN YANG BALL	Epic	Launches a copy of itself.
+22	BLOWFISH BALL	Rare	Relaunches the first time it lands on Black.
+23	JAWBREAKER BALL	Common	Breaks the rightmost Memento and gains +200 cash if it lands on the Highest Bet. Stack.
+24	BILLIARD BALL	Common	Counts as 3 landed balls if it is the only ball launched.
+25	LIZARD EYE BALL	Rare	Always lands on the same colour as the first ball.
+26	HEAVY BALL	Common	Counts as 2 landed balls. Cannot be relaunched.
+27	CLOVER BALL	Common	Relaunches once if no bets win.
+28	GOLDEN APPLE BALL	Common	+5 tokens if it lands on Green.
+29	BOWLING BALL	Common	Counts as 2 landed balls if it lands on Red.
+30	BLACKBERRY BALL	Common	+1 Multiplier to Black if it lands on Black.
+31	RASPBERRY BALL	Rare	+0.5 Multiplier to Red if it lands on Red. Stack.
+32	CHEWED GUMBALL	Common	It's cheap.
+33	BOMB BALL	Rare	Launches a copy of itself if you have no tokens.
+34	ODD BALL	Rare	Gain a copy of this ball if it lands on Odd.
+35	BITTEN BALL	Common	Counts as +1 landed ball for each empty Ball Slot.
+36	GOLDEN PIGGY BALL	Rare	The leftmost Memento gains +1 sell value if it lands on Low (1-18).
+37	LIGHTBULB BALL	Epic	+5 Multiplier to all Outside Bet Spots covering the landed pocket, for this spin.

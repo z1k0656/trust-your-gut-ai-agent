@@ -1,0 +1,235 @@
+{
+ "_doc": "Phase-detection anchors (PLAN.md v4 \u00a75.1). Boxes are [x0, y0, x1, y1] in 960x540 (half-res) coordinates. 'src' is the frame in data/shots/ the template is cut from (art goes to assets/anchors/, git-ignored); 'search' is where to look (template box grown by 'pad' if absent); 'min' is the NCC threshold. Prompt words are right-aligned at the bottom right and can shift horizontally, so they search the whole prompt strip. 'mask': true matches white-text masks (prompts sit on varying backgrounds).",
+ "anchors": {
+  "warning": {
+   "src": "p1_r_boot",
+   "box": [
+    395,
+    140,
+    570,
+    185
+   ],
+   "pad": 12,
+   "min": 0.7
+  },
+  "menu_logo": {
+   "src": "p1_r_menu2",
+   "box": [
+    30,
+    40,
+    350,
+    155
+   ],
+   "pad": 12,
+   "min": 0.7
+  },
+  "char_select": {
+   "src": "p1_newrun_1",
+   "box": [
+    48,
+    50,
+    242,
+    72
+   ],
+   "pad": 12,
+   "min": 0.7
+  },
+  "options": {
+   "src": "p1_options_game",
+   "box": [
+    742,
+    502,
+    850,
+    522
+   ],
+   "pad": 12,
+   "min": 0.7
+  },
+  "offer": {
+   "src": "p1_d3_offer",
+   "box": [
+    500,
+    456,
+    648,
+    484
+   ],
+   "pad": 16,
+   "min": 0.65
+  },
+  "convert": {
+   "src": "p1_d4_chili",
+   "box": [
+    20,
+    336,
+    102,
+    358
+   ],
+   "pad": 16,
+   "min": 0.7
+  },
+  "showdown": {
+   "src": "p1_d4_start",
+   "box": [
+    372,
+    272,
+    515,
+    302
+   ],
+   "pad": 20,
+   "min": 0.6
+  },
+  "prompt_pass": {
+   "src": "p1_spin2_5",
+   "box": [
+    773,
+    488,
+    820,
+    507
+   ],
+   "search": [
+    560,
+    470,
+    960,
+    525
+   ],
+   "min": 0.7,
+   "mask": true
+  },
+  "prompt_next_bet": {
+   "src": "p1_spin2_5",
+   "box": [
+    863,
+    488,
+    946,
+    507
+   ],
+   "search": [
+    560,
+    470,
+    960,
+    525
+   ],
+   "min": 0.7,
+   "mask": true
+  },
+  "prompt_confirm": {
+   "src": "p1_settle_4",
+   "box": [
+    868,
+    488,
+    944,
+    507
+   ],
+   "search": [
+    560,
+    470,
+    960,
+    525
+   ],
+   "min": 0.7,
+   "mask": true
+  },
+  "prompt_continue": {
+   "src": "p1_pay_view",
+   "box": [
+    858,
+    488,
+    942,
+    507
+   ],
+   "search": [
+    560,
+    470,
+    960,
+    525
+   ],
+   "min": 0.7,
+   "mask": true
+  },
+  "prompt_skip": {
+   "src": "p1_d7_1",
+   "box": [
+    912,
+    489,
+    943,
+    506
+   ],
+   "search": [
+    560,
+    470,
+    960,
+    525
+   ],
+   "min": 0.7,
+   "mask": true
+  },
+  "monitor": {
+   "src": "p1_settle_4",
+   "box": [
+    230,
+    60,
+    700,
+    500
+   ],
+   "pad": 60,
+   "min": 0.25
+  },
+  "wheel_display": {
+   "src": "p1_d4s1_wheel",
+   "box": [
+    420,
+    268,
+    532,
+    290
+   ],
+   "pad": 40,
+   "min": 0.6
+  },
+  "run_end": {
+   "src": "p4_run_end",
+   "box": [
+    44,
+    36,
+    132,
+    70
+   ],
+   "pad": 16,
+   "min": 0.7
+  },
+  "convert_death": {
+   "src": "p4_convert_death",
+   "box": [
+    118,
+    368,
+    150,
+    386
+   ],
+   "pad": 10,
+   "min": 0.8,
+   "_note": "'Death' label of the CONVERT x1 card (Death Pocket choice); not a phase rule"
+  },
+  "paused": {
+   "src": "p4_paused",
+   "box": [
+    62,
+    56,
+    186,
+    84
+   ],
+   "pad": 12,
+   "min": 0.75
+  },
+  "run_end_wrap": {
+   "src": "p5_wrap",
+   "box": [
+    46,
+    52,
+    298,
+    86
+   ],
+   "pad": 16,
+   "min": 0.7,
+   "_note": "THAT'S A WRAP! title of the run summary (leaderboard beside it), run41 2026-12-03"
+  }
+ }
+}

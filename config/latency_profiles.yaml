@@ -1,0 +1,19 @@
+# PLAN.md §6. All reported results use human_parity.
+human_parity:
+  max_decision_perception_hz: 10
+  reaction_delay_ms: 250
+  min_think_ms: {bet: 500, relaunch: 400, shop: 1500, offer: 1500, other: 300}
+  max_clicks_per_s: 4
+  max_keys_per_s: 6
+  fitts: {a_ms: 100, b_ms: 100}
+  camera_turn: {max_deg_per_s: 360, a_ms: 100, b_ms: 80}   # PLAN.md v4 §6
+  hover_dwell_ms: 150
+dev:
+  max_decision_perception_hz: 0     # 0 = unlimited
+  reaction_delay_ms: 0
+  min_think_ms: {bet: 0, relaunch: 0, shop: 0, offer: 0, other: 0}
+  max_clicks_per_s: 20
+  max_keys_per_s: 20
+  fitts: {a_ms: 0, b_ms: 0}
+  camera_turn: {max_deg_per_s: 0, a_ms: 0, b_ms: 0}
+  hover_dwell_ms: 0

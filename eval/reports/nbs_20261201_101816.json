@@ -1,0 +1,115 @@
+{
+ "summary": {
+  "n": 9,
+  "success": 9,
+  "first_try": 7,
+  "mean_tries_ok": 2.11,
+  "ms_p50": 769,
+  "ms_p95": 5085,
+  "wrong_clicks": 0,
+  "relocalizations": 2,
+  "stopped": "Stop: not at the table reference view: view does not match the keyframe (response 0.072)"
+ },
+ "results": [
+  {
+   "label": "30 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "30 Straight"
+   ],
+   "reloc_px": null,
+   "ms": 641
+  },
+  {
+   "label": "18 21 Split",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "18 21 Split"
+   ],
+   "reloc_px": null,
+   "ms": 885
+  },
+  {
+   "label": "35 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "35 Straight"
+   ],
+   "reloc_px": null,
+   "ms": 710
+  },
+  {
+   "label": "20 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "20 Straight"
+   ],
+   "reloc_px": null,
+   "ms": 777
+  },
+  {
+   "label": "6 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "6 Straight"
+   ],
+   "reloc_px": null,
+   "ms": 769
+  },
+  {
+   "label": "33 36 Split",
+   "ok": true,
+   "tries": 5,
+   "seen": [
+    "36 Straight",
+    "36 Straight",
+    "36 Straight",
+    "36 Straight",
+    "33 36 Split"
+   ],
+   "reloc_px": 2.0,
+   "ms": 5085
+  },
+  {
+   "label": "9 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "9 Straight"
+   ],
+   "reloc_px": null,
+   "ms": 707
+  },
+  {
+   "label": "35 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "35 Straight"
+   ],
+   "reloc_px": null,
+   "ms": 706
+  },
+  {
+   "label": "31 34 Split",
+   "ok": true,
+   "tries": 7,
+   "seen": [
+    "34 Straight",
+    "34 Straight",
+    "34 Straight",
+    "34 Straight",
+    "34 Straight",
+    "34 Straight",
+    "31 34 Split"
+   ],
+   "reloc_px": 5.5,
+   "ms": 8161
+  }
+ ]
+}

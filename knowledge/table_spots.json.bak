@@ -1,0 +1,852 @@
+{
+ "0 Straight": {
+  "u": 640.0,
+  "v": 590.0,
+  "n": 8,
+  "pitch_deg": -30.0,
+  "view": "table"
+ },
+ "00 Straight": {
+  "u": 562.0,
+  "v": 671.3,
+  "n": 1,
+  "pitch_deg": -30.0,
+  "view": "table",
+  "refined_from": 3
+ },
+ "1 - 6 Six Line": {
+  "u": 680.0,
+  "v": 672.5,
+  "n": 4,
+  "pitch_deg": -30.0,
+  "view": "table"
+ },
+ "1 Straight": {
+  "u": 667.7,
+  "v": 654.6,
+  "n": 3,
+  "pitch_deg": -30.0,
+  "view": "table",
+  "refined_from": 1
+ },
+ "10 - 12 Street": {
+  "u": 830.0,
+  "v": 680.0,
+  "n": 2,
+  "pitch_deg": -30.0,
+  "view": "table"
+ },
+ "10 - 15 Six Line": {
+  "u": 860.0,
+  "v": 687.5,
+  "n": 2,
+  "pitch_deg": -30.0,
+  "view": "table"
+ },
+ "10 11 13 14 Corner": {
+  "u": 860.0,
+  "v": 650.0,
+  "n": 3,
+  "pitch_deg": -30.0,
+  "view": "table"
+ },
+ "10 13 Split": {
+  "u": 857.1,
+  "v": 665.0,
+  "n": 1,
+  "pitch_deg": -30.0,
+  "view": "table",
+  "refined_from": 2
+ },
+ "10 Straight": {
+  "u": 839.4,
+  "v": 658.7,
+  "n": 3,
+  "pitch_deg": -30.0,
+  "view": "table",
+  "refined_from": 2
+ },
+ "11 12 14 15 Corner": {
+  "u": 870.0,
+  "v": 620.0,
+  "n": 2,
+  "pitch_deg": -30.0,
+  "view": "table"
+ },
+ "11 Straight": {
+  "u": 840.0,
+  "v": 627.5,
+  "n": 2,
+  "pitch_deg": -30.0,
+  "view": "table"
+ },
+ "12 15 Split": {
+  "u": 880.0,
+  "v": 597.5,
+  "n": 2,
+  "pitch_deg": -30.0,
+  "view": "table"
+ },
+ "12 Straight": {
+  "u": 850.0,
+  "v": 590.0,
+  "n": 2,
+  "pitch_deg": -30.0,
+  "view": "table"
+ },
+ "13 - 15 Street": {
+  "u": 887.2,
+  "v": 680.1,
+  "n": 2,
+  "pitch_deg": -30.0,
+  "view": "table",
+  "refined_from": 2
+ },
+ "13 - 18 Six Line": {
+  "u": 907.9,
+  "v": 683.4,
+  "n": 3,
+  "pitch_deg": -30.0,
+  "view": "table",
+  "refined_from": 1
+ },
+ "13 14 16 17 Corner": {
+  "u": 920.0,
+  "v": 650.0,
+  "n": 1,
+  "pitch_deg": -30.0,
+  "view": "table"
+ },
+ "13 14 Split": {
+  "u": 896.8,
+  "v": 644.2,
+  "n": 1,
+  "pitch_deg": -30.0,
+  "view": "table",
+  "refined_from": 4
+ },
+ "13 16 Split": {
+  "u": 908.0,
+  "v": 665.2,
+  "n": 1,
+  "pitch_deg": -30.0,
+  "view": "table",
+  "refined_from": 1
+ },
+ "13 Straight": {
+  "u": 890.0,
+  "v": 665.0,
+  "n": 2,
+  "pitch_deg": -30.0,
+  "view": "table"
+ },
+ "14 15 17 18 Corner": {
+  "u": 930.0,
+  "v": 612.5,
+  "n": 4,
+  "pitch_deg": -30.0,
+  "view": "table"
+ },
+ "14 17 Split": {
+  "u": 920.0,
+  "v": 635.0,
+  "n": 1,
+  "pitch_deg": -30.0,
+  "view": "table"
+ },
+ "14 Straight": {
+  "u": 900.0,
+  "v": 627.5,
+  "n": 2,
+  "pitch_deg": -30.0,
+  "view": "table"
+ },
+ "15 Straight": {
+  "u": 900.0,
+  "v": 590.0,
+  "n": 3,
+  "pitch_deg": -30.0,
+  "view": "table"
+ },
+ "16 - 21 Six Line": {
+  "u": 960.0,
+  "v": 695.0,
+  "n": 3,
+  "pitch_deg": -30.0,
+  "view": "table"
+ },
+ "16 17 19 20 Corner": {
+  "u": 980.0,
+  "v": 650.0,
+  "n": 1,
+  "pitch_deg": -30.0,
+  "view": "table"
+ },
+ "16 17 Split": {
+  "u": 950.0,
+  "v": 650.0,
+  "n": 2,
+  "pitch_deg": -30.0,
+  "view": "table"
+ },
+ "16 19 Split": {
+  "u": 971.5,
+  "v": 672.8,
+  "n": 2,
+  "pitch_deg": -30.0,
+  "view": "table",
+  "refined_from": 4
+ },
+ "16 Straight": {
+  "u": 940.0,
+  "v": 665.0,
+  "n": 3,
+  "pitch_deg": -30.0,
+  "view": "table"
+ },
+ "17 18 20 21 Corner": {
+  "u": 980.0,
+  "v": 620.0,
+  "n": 1,
+  "pitch_deg": -30.0,
+  "view": "table"
+ },
+ "17 18 Split": {
+  "u": 960.0,
+  "v": 620.0,
+  "n": 1,
+  "pitch_deg": -30.0,
+  "view": "table"
+ },
+ "17 20 Split": {
+  "u": 980.0,
+  "v": 635.0,
+  "n": 1,
+  "pitch_deg": -30.0,
+  "view": "table"
+ },
+ "17 Straight": {
+  "u": 950.0,
+  "v": 635.0,
+  "n": 2,
+  "pitch_deg": -30.0,
+  "view": "table"
+ },
+ "18 21 Split": {
+  "u": 980.0,
+  "v": 605.0,
+  "n": 1,
+  "pitch_deg": -30.0,
+  "view": "table"
+ },
+ "18 Straight": {
+  "u": 960.0,
+  "v": 590.0,
+  "n": 4,
+  "pitch_deg": -30.0,
+  "view": "table"
+ },
+ "19 - 21 Street": {
+  "u": 1009.9,
+  "v": 689.3,
+  "n": 2,
+  "pitch_deg": -30.0,
+  "view": "table",
+  "refined_from": 7
+ },
+ "19 - 24 Six Line": {
+  "u": 1030.0,
+  "v": 687.5,
+  "n": 2,
+  "pitch_deg": -30.0,
+  "view": "table"
+ },
+ "19 20 22 23 Corner": {
+  "u": 1040.0,
+  "v": 665.0,
+  "n": 3,
+  "pitch_deg": -30.0,
+  "view": "table"
+ },
+ "19 20 Split": {
+  "u": 1003.8,
+  "v": 652.4,
+  "n": 2,
+  "pitch_deg": -30.0,
+  "view": "table",
+  "refined_from": 2
+ },
+ "19 22 Split": {
+  "u": 1024.9,
+  "v": 672.7,
+  "n": 1,
+  "pitch_deg": -30.0,
+  "view": "table",
+  "refined_from": 2
+ },
+ "19 Straight": {
+  "u": 1000.0,
+  "v": 672.5,
+  "n": 2,
+  "pitch_deg": -30.0,
+  "view": "table"
+ },
+ "1st Dozen": {
+  "u": 710.0,
+  "v": 702.5,
+  "n": 28,
+  "pitch_deg": -30.0,
+  "view": "table"
+ },
+ "2 Straight": {
+  "u": 680.0,
+  "v": 620.0,
+  "n": 3,
+  "pitch_deg": -30.0,
+  "view": "table"
+ },
+ "20 21 23 24 Corner": {
+  "u": 1040.4,
+  "v": 617.3,
+  "n": 1,
+  "pitch_deg": -30.0,
+  "view": "table",
+  "refined_from": 2
+ },
+ "20 21 Split": {
+  "u": 1010.0,
+  "v": 620.0,
+  "n": 2,
+  "pitch_deg": -30.0,
+  "view": "table"
+ },
+ "20 23 Split": {
+  "u": 1031.4,
+  "v": 634.4,
+  "n": 1,
+  "pitch_deg": -30.0,
+  "view": "table",
+  "refined_from": 2
+ },
+ "20 Straight": {
+  "u": 1010.0,
+  "v": 635.0,
+  "n": 2,
+  "pitch_deg": -30.0,
+  "view": "table"
+ },
+ "21 24 Split": {
+  "u": 1040.0,
+  "v": 605.0,
+  "n": 1,
+  "pitch_deg": -30.0,
+  "view": "table"
+ },
+ "21 Straight": {
+  "u": 1010.0,
+  "v": 605.0,
+  "n": 2,
+  "pitch_deg": -30.0,
+  "view": "table"
+ },
+ "22 - 24 Street": {
+  "u": 1063.8,
+  "v": 694.7,
+  "n": 2,
+  "pitch_deg": -30.0,
+  "view": "table",
+  "refined_from": 2
+ },
+ "22 - 27 Six Line": {
+  "u": 1088.4,
+  "v": 693.6,
+  "n": 1,
+  "pitch_deg": -30.0,
+  "view": "table",
+  "refined_from": 2
+ },
+ "22 23 25 26 Corner": {
+  "u": 1090.0,
+  "v": 657.5,
+  "n": 4,
+  "pitch_deg": -30.0,
+  "view": "table"
+ },
+ "22 23 Split": {
+  "u": 1059.8,
+  "v": 656.1,
+  "n": 1,
+  "pitch_deg": -30.0,
+  "view": "table",
+  "refined_from": 2
+ },
+ "22 25 Split": {
+  "u": 1075.7,
+  "v": 677.4,
+  "n": 1,
+  "pitch_deg": -30.0,
+  "view": "table",
+  "refined_from": 1
+ },
+ "22 Straight": {
+  "u": 1060.0,
+  "v": 680.0,
+  "n": 3,
+  "pitch_deg": -30.0,
+  "view": "table"
+ },
+ "23 24 26 27 Corner": {
+  "u": 1090.0,
+  "v": 620.0,
+  "n": 2,
+  "pitch_deg": -30.0,
+  "view": "table"
+ },
+ "23 24 Split": {
+  "u": 1059.8,
+  "v": 625.9,
+  "n": 1,
+  "pitch_deg": -30.0,
+  "view": "table",
+  "refined_from": 1
+ },
+ "23 Straight": {
+  "u": 1069.7,
+  "v": 641.3,
+  "n": 2,
+  "pitch_deg": -30.0,
+  "view": "table",
+  "refined_from": 1
+ },
+ "24 Straight": {
+  "u": 1060.0,
+  "v": 605.0,
+  "n": 3,
+  "pitch_deg": -30.0,
+  "view": "table"
+ },
+ "25 - 27 Street": {
+  "u": 1129.1,
+  "v": 701.5,
+  "n": 2,
+  "pitch_deg": -30.0,
+  "view": "table",
+  "refined_from": 1
+ },
+ "25 - 30 Six Line": {
+  "u": 1154.0,
+  "v": 693.7,
+  "n": 1,
+  "pitch_deg": -30.0,
+  "view": "table",
+  "refined_from": 3
+ },
+ "25 26 28 29 Corner": {
+  "u": 1153.3,
+  "v": 667.4,
+  "n": 3,
+  "pitch_deg": -30.0,
+  "view": "table",
+  "refined_from": 2
+ },
+ "25 28 Split": {
+  "u": 1144.3,
+  "v": 678.0,
+  "n": 1,
+  "pitch_deg": -30.0,
+  "view": "table",
+  "refined_from": 3
+ },
+ "25 Straight": {
+  "u": 1120.0,
+  "v": 680.0,
+  "n": 3,
+  "pitch_deg": -30.0,
+  "view": "table"
+ },
+ "26 27 29 30 Corner": {
+  "u": 1139.3,
+  "v": 626.3,
+  "n": 3,
+  "pitch_deg": -30.0,
+  "view": "table",
+  "refined_from": 1
+ },
+ "26 27 Split": {
+  "u": 1119.4,
+  "v": 626.4,
+  "n": 1,
+  "pitch_deg": -30.0,
+  "view": "table",
+  "refined_from": 5
+ },
+ "26 Straight": {
+  "u": 1119.6,
+  "v": 638.2,
+  "n": 3,
+  "pitch_deg": -30.0,
+  "view": "table",
+  "refined_from": 2
+ },
+ "27 30 Split": {
+  "u": 1140.0,
+  "v": 605.0,
+  "n": 1,
+  "pitch_deg": -30.0,
+  "view": "table"
+ },
+ "27 Straight": {
+  "u": 1110.0,
+  "v": 605.0,
+  "n": 2,
+  "pitch_deg": -30.0,
+  "view": "table"
+ },
+ "28 - 30 Street": {
+  "u": 1188.7,
+  "v": 704.4,
+  "n": 2,
+  "pitch_deg": -30.0,
+  "view": "table",
+  "refined_from": 1
+ },
+ "28 - 33 Six Line": {
+  "u": 1220.0,
+  "v": 710.0,
+  "n": 3,
+  "pitch_deg": -30.0,
+  "view": "table"
+ },
+ "28 29 31 32 Corner": {
+  "u": 1210.0,
+  "v": 657.5,
+  "n": 4,
+  "pitch_deg": -30.0,
+  "view": "table"
+ },
+ "28 29 Split": {
+  "u": 1180.0,
+  "v": 665.0,
+  "n": 1,
+  "pitch_deg": -30.0,
+  "view": "table"
+ },
+ "28 31 Split": {
+  "u": 1208.1,
+  "v": 690.0,
+  "n": 1,
+  "pitch_deg": -30.0,
+  "view": "table",
+  "refined_from": 1
+ },
+ "28 Straight": {
+  "u": 1190.0,
+  "v": 680.0,
+  "n": 2,
+  "pitch_deg": -30.0,
+  "view": "table"
+ },
+ "29 30 32 33 Corner": {
+  "u": 1209.0,
+  "v": 640.7,
+  "n": 2,
+  "pitch_deg": -30.0,
+  "view": "table",
+  "refined_from": 1
+ },
+ "29 Straight": {
+  "u": 1179.7,
+  "v": 645.9,
+  "n": 2,
+  "pitch_deg": -30.0,
+  "view": "table",
+  "refined_from": 2
+ },
+ "2nd Dozen": {
+  "u": 960.0,
+  "v": 710.0,
+  "n": 25,
+  "pitch_deg": -30.0,
+  "view": "table"
+ },
+ "3 Straight": {
+  "u": 690.0,
+  "v": 590.0,
+  "n": 2,
+  "pitch_deg": -30.0,
+  "view": "table"
+ },
+ "30 33 Split": {
+  "u": 1200.0,
+  "v": 612.5,
+  "n": 2,
+  "pitch_deg": -30.0,
+  "view": "table"
+ },
+ "30 Straight": {
+  "u": 1179.3,
+  "v": 607.8,
+  "n": 3,
+  "pitch_deg": -30.0,
+  "view": "table",
+  "refined_from": 4
+ },
+ "31 - 36 Six Line": {
+  "u": 1280.0,
+  "v": 710.0,
+  "n": 3,
+  "pitch_deg": -30.0,
+  "view": "table"
+ },
+ "31 32 34 35 Corner": {
+  "u": 1270.0,
+  "v": 665.0,
+  "n": 2,
+  "pitch_deg": -30.0,
+  "view": "table"
+ },
+ "31 32 Split": {
+  "u": 1240.0,
+  "v": 665.0,
+  "n": 1,
+  "pitch_deg": -30.0,
+  "view": "table"
+ },
+ "31 34 Split": {
+  "u": 1270.8,
+  "v": 691.1,
+  "n": 1,
+  "pitch_deg": -30.0,
+  "view": "table",
+  "refined_from": 5
+ },
+ "31 Straight": {
+  "u": 1250.0,
+  "v": 687.5,
+  "n": 4,
+  "pitch_deg": -30.0,
+  "view": "table"
+ },
+ "32 33 35 36 Corner": {
+  "u": 1250.0,
+  "v": 627.5,
+  "n": 2,
+  "pitch_deg": -30.0,
+  "view": "table"
+ },
+ "32 35 Split": {
+  "u": 1256.2,
+  "v": 652.3,
+  "n": 1,
+  "pitch_deg": -30.0,
+  "view": "table",
+  "refined_from": 2
+ },
+ "32 Straight": {
+  "u": 1238.0,
+  "v": 654.4,
+  "n": 2,
+  "pitch_deg": -30.0,
+  "view": "table",
+  "refined_from": 1
+ },
+ "33 36 Split": {
+  "u": 1246.4,
+  "v": 617.1,
+  "n": 1,
+  "pitch_deg": -30.0,
+  "view": "table",
+  "refined_from": 3
+ },
+ "33 Straight": {
+  "u": 1229.0,
+  "v": 611.2,
+  "n": 2,
+  "pitch_deg": -30.0,
+  "view": "table",
+  "refined_from": 2
+ },
+ "34 - 36 Street": {
+  "u": 1312.1,
+  "v": 714.0,
+  "n": 1,
+  "pitch_deg": -30.0,
+  "view": "table",
+  "refined_from": 3
+ },
+ "34 35 Split": {
+  "u": 1310.0,
+  "v": 665.0,
+  "n": 2,
+  "pitch_deg": -30.0,
+  "view": "table"
+ },
+ "34 Straight": {
+  "u": 1310.0,
+  "v": 687.5,
+  "n": 4,
+  "pitch_deg": -30.0,
+  "view": "table"
+ },
+ "35 36 Split": {
+  "u": 1286.1,
+  "v": 637.7,
+  "n": 2,
+  "pitch_deg": -30.0,
+  "view": "table",
+  "refined_from": 2
+ },
+ "35 Straight": {
+  "u": 1300.0,
+  "v": 650.0,
+  "n": 3,
+  "pitch_deg": -30.0,
+  "view": "table"
+ },
+ "36 Straight": {
+  "u": 1277.7,
+  "v": 617.1,
+  "n": 5,
+  "pitch_deg": -30.0,
+  "view": "table",
+  "refined_from": 2
+ },
+ "3rd Dozen": {
+  "u": 1240.0,
+  "v": 725.0,
+  "n": 35,
+  "pitch_deg": -30.0,
+  "view": "table"
+ },
+ "4 - 6 Street": {
+  "u": 697.2,
+  "v": 664.0,
+  "n": 1,
+  "pitch_deg": -30.0,
+  "view": "table",
+  "refined_from": 1
+ },
+ "4 - 9 Six Line": {
+  "u": 729.9,
+  "v": 677.1,
+  "n": 2,
+  "pitch_deg": -30.0,
+  "view": "table",
+  "refined_from": 2
+ },
+ "4 Straight": {
+  "u": 719.9,
+  "v": 654.7,
+  "n": 2,
+  "pitch_deg": -30.0,
+  "view": "table",
+  "refined_from": 4
+ },
+ "5 Straight": {
+  "u": 730.0,
+  "v": 620.0,
+  "n": 2,
+  "pitch_deg": -30.0,
+  "view": "table"
+ },
+ "6 Straight": {
+  "u": 750.0,
+  "v": 590.0,
+  "n": 2,
+  "pitch_deg": -30.0,
+  "view": "table"
+ },
+ "7 - 12 Six Line": {
+  "u": 800.0,
+  "v": 680.0,
+  "n": 1,
+  "pitch_deg": -30.0,
+  "view": "table"
+ },
+ "7 - 9 Street": {
+  "u": 768.9,
+  "v": 673.7,
+  "n": 2,
+  "pitch_deg": -30.0,
+  "view": "table",
+  "refined_from": 6
+ },
+ "7 10 Split": {
+  "u": 799.1,
+  "v": 658.9,
+  "n": 1,
+  "pitch_deg": -30.0,
+  "view": "table",
+  "refined_from": 3
+ },
+ "7 Straight": {
+  "u": 780.0,
+  "v": 665.0,
+  "n": 3,
+  "pitch_deg": -30.0,
+  "view": "table"
+ },
+ "8 Straight": {
+  "u": 780.0,
+  "v": 620.0,
+  "n": 3,
+  "pitch_deg": -30.0,
+  "view": "table"
+ },
+ "9 Straight": {
+  "u": 810.0,
+  "v": 590.0,
+  "n": 2,
+  "pitch_deg": -30.0,
+  "view": "table"
+ },
+ "Black": {
+  "u": 1040.0,
+  "v": 755.0,
+  "n": 25,
+  "pitch_deg": -30.0,
+  "view": "table"
+ },
+ "Column": {
+  "u": 1400.0,
+  "v": 620.0,
+  "n": 1,
+  "pitch_deg": -30.0,
+  "view": "table"
+ },
+ "Even": {
+  "u": 780.0,
+  "v": 755.0,
+  "n": 31,
+  "pitch_deg": -30.0,
+  "view": "table"
+ },
+ "High": {
+  "u": 1300.0,
+  "v": 770.0,
+  "n": 22,
+  "pitch_deg": -30.0,
+  "view": "table"
+ },
+ "Low": {
+  "u": 640.0,
+  "v": 755.0,
+  "n": 32,
+  "pitch_deg": -30.0,
+  "view": "table"
+ },
+ "Odd": {
+  "u": 1160.0,
+  "v": 770.0,
+  "n": 24,
+  "pitch_deg": -30.0,
+  "view": "table"
+ },
+ "Red": {
+  "u": 900.0,
+  "v": 755.0,
+  "n": 29,
+  "pitch_deg": -30.0,
+  "view": "table"
+ }
+}

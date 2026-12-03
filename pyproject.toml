@@ -1,0 +1,18 @@
+[project]
+name = "tyg-agent"
+version = "0.0.1"
+description = "Screen-only, human-parity AI for Trust Your Gut (see PLAN.md)"
+requires-python = ">=3.12"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["agent", "."]
+markers = ["live: touches the real desktop (injects keys, needs the game, etc.). Opt-in only: TYG_LIVE=1"]
+
+[tool.ruff]
+line-length = 120
+extend-exclude = [".venv-dev", ".venv-runtime", "data", "models"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+ignore = ["B008", "E501", "E402"]

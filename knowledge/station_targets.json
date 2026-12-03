@@ -1,0 +1,104 @@
+{
+ "Cashback": {
+  "market": {
+   "u": 1580.0,
+   "v": 520.0,
+   "n": 16,
+   "pitch_deg": -12.0
+  }
+ },
+ "LEVER": {
+  "table": {
+   "u": 1395.0,
+   "v": 285.0,
+   "n": 2,
+   "pitch_deg": -30.0
+  }
+ },
+ "PAY": {
+  "market": {
+   "u": 1440.0,
+   "v": 540.0,
+   "n": 3,
+   "pitch_deg": -12.0
+  }
+ },
+ "Recharge Toggle": {
+  "table": {
+   "u": 1290.0,
+   "v": 300.0,
+   "n": 3,
+   "pitch_deg": -30.0
+  }
+ },
+ "Ring for Reroll?": {
+  "market": {
+   "u": 900.0,
+   "v": 560.0,
+   "n": 4,
+   "pitch_deg": -12.0
+  }
+ },
+ "Upgrade Bet Limit": {
+  "table": {
+   "u": 1125.0,
+   "v": 330.0,
+   "n": 4,
+   "pitch_deg": -30.0
+  }
+ },
+ "Market Ball L": {
+  "market": {
+   "u": 785.0,
+   "v": 545.0,
+   "n": 0,
+   "pitch_deg": -12.0,
+   "note": "left basket on the Market counter (ball variants); title ends with 'Ball'"
+  }
+ },
+ "Market Ball R": {
+  "market": {
+   "u": 1003.0,
+   "v": 545.0,
+   "n": 0,
+   "pitch_deg": -12.0,
+   "note": "right basket on the Market counter"
+  }
+ },
+ "Market Memento 1": {
+  "market": {
+   "u": 700.0,
+   "v": 415.0,
+   "n": 4,
+   "pitch_deg": -12.0,
+   "note": "item in hanging cage 1 (left to right), Mementos; hover-swept 2026-12-02 (data/sweeps/cages_20261202_215846, 20 px grid): centre of the points that read FIRE EXTINGUISHER; hovers only in the column u=700 (v 385-445)"
+  }
+ },
+ "Market Memento 2": {
+  "market": {
+   "u": 852.0,
+   "v": 378.0,
+   "n": 32,
+   "pitch_deg": -12.0,
+   "note": "item in hanging cage 2 (left to right), Mementos; hover-swept 2026-12-02 (data/sweeps/cages_20261202_215846, 20 px grid): centre of the points that read BIKER HELMET; hovers over u 822-882, v 298-458"
+  }
+ },
+ "Market Memento 3": {
+  "market": {
+   "u": 982.0,
+   "v": 372.0,
+   "n": 15,
+   "pitch_deg": -12.0,
+   "note": "item in hanging cage 3 (left to right), Mementos; hover-swept 2026-12-02 (data/sweeps/cages_20261202_215846, 20 px grid): centre of the points that read RESIN CUBE; hovers over u 972-992, v 302-442"
+  }
+ },
+ "Market Memento 4": {
+  "market": {
+   "u": 1118.0,
+   "v": 455.0,
+   "n": 0,
+   "pitch_deg": -12.0,
+   "note": "item in hanging cage 4 (left to right), Mementos; measured from a Market-view frame 2026-12-02. Hover sweep 2026-12-02 could not check it: its item (Road Cone) showed no panel anywhere (V77)"
+  }
+ }
+}

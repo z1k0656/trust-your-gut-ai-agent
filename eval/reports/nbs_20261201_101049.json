@@ -1,0 +1,1663 @@
+{
+ "summary": {
+  "n": 150,
+  "success": 150,
+  "first_try": 114,
+  "mean_tries_ok": 1.99,
+  "ms_p50": 779,
+  "ms_p95": 6186,
+  "wrong_clicks": 0,
+  "relocalizations": 36,
+  "stopped": null
+ },
+ "results": [
+  {
+   "label": "17 20 Split",
+   "ok": true,
+   "tries": 5,
+   "seen": [
+    "20 Straight",
+    "16 17 19 20 Corner",
+    "20 Straight",
+    "20 Straight",
+    "17 20 Split"
+   ],
+   "reloc_px": 0.7,
+   "ms": 4100
+  },
+  {
+   "label": "19 22 Split",
+   "ok": true,
+   "tries": 7,
+   "seen": [
+    "22 Straight",
+    "22 - 24 Street",
+    "22 Straight",
+    "22 Straight",
+    "19 - 24 Six Line",
+    "22 Straight",
+    "19 22 Split"
+   ],
+   "reloc_px": 1.6,
+   "ms": 7716
+  },
+  {
+   "label": "13 - 15 Street",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "13 - 15 Street"
+   ],
+   "reloc_px": null,
+   "ms": 716
+  },
+  {
+   "label": "34 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "34 Straight"
+   ],
+   "reloc_px": null,
+   "ms": 712
+  },
+  {
+   "label": "22 23 25 26 Corner",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "22 23 25 26 Corner"
+   ],
+   "reloc_px": null,
+   "ms": 844
+  },
+  {
+   "label": "25 28 Split",
+   "ok": true,
+   "tries": 7,
+   "seen": [
+    "28 Straight",
+    "28 Straight",
+    "28 Straight",
+    "28 Straight",
+    "28 Straight",
+    "28 Straight",
+    "25 28 Split"
+   ],
+   "reloc_px": 5.0,
+   "ms": 4958
+  },
+  {
+   "label": "14 15 17 18 Corner",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "14 15 17 18 Corner"
+   ],
+   "reloc_px": null,
+   "ms": 726
+  },
+  {
+   "label": "12 15 Split",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "12 15 Split"
+   ],
+   "reloc_px": null,
+   "ms": 818
+  },
+  {
+   "label": "10 Straight",
+   "ok": true,
+   "tries": 3,
+   "seen": [
+    "10 - 15 Six Line",
+    "10 - 15 Six Line",
+    "10 Straight"
+   ],
+   "reloc_px": 2.5,
+   "ms": 3421
+  },
+  {
+   "label": "1 - 6 Six Line",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "1 - 6 Six Line"
+   ],
+   "reloc_px": null,
+   "ms": 708
+  },
+  {
+   "label": "22 23 Split",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "22 23 Split"
+   ],
+   "reloc_px": null,
+   "ms": 757
+  },
+  {
+   "label": "28 29 31 32 Corner",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "28 29 31 32 Corner"
+   ],
+   "reloc_px": null,
+   "ms": 778
+  },
+  {
+   "label": "19 20 Split",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "19 20 Split"
+   ],
+   "reloc_px": null,
+   "ms": 827
+  },
+  {
+   "label": "7 - 12 Six Line",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "7 - 12 Six Line"
+   ],
+   "reloc_px": null,
+   "ms": 779
+  },
+  {
+   "label": "4 - 6 Street",
+   "ok": true,
+   "tries": 9,
+   "seen": [
+    "1st Dozen",
+    "1st Dozen",
+    "1st Dozen",
+    "1st Dozen",
+    "1st Dozen",
+    "1st Dozen",
+    "1st Dozen",
+    "1st Dozen",
+    "4 - 6 Street"
+   ],
+   "reloc_px": 1.2,
+   "ms": 4780
+  },
+  {
+   "label": "10 13 Split",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "10 13 Split"
+   ],
+   "reloc_px": null,
+   "ms": 823
+  },
+  {
+   "label": "17 18 20 21 Corner",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "17 18 20 21 Corner"
+   ],
+   "reloc_px": null,
+   "ms": 843
+  },
+  {
+   "label": "27 30 Split",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "27 30 Split"
+   ],
+   "reloc_px": null,
+   "ms": 832
+  },
+  {
+   "label": "28 - 30 Street",
+   "ok": true,
+   "tries": 2,
+   "seen": [
+    "28 - 33 Six Line",
+    "28 - 30 Street"
+   ],
+   "reloc_px": 5.1,
+   "ms": 3019
+  },
+  {
+   "label": "21 24 Split",
+   "ok": true,
+   "tries": 5,
+   "seen": [
+    "24 Straight",
+    "24 Straight",
+    "24 Straight",
+    "24 Straight",
+    "21 24 Split"
+   ],
+   "reloc_px": 1.2,
+   "ms": 3346
+  },
+  {
+   "label": "19 - 24 Six Line",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "19 - 24 Six Line"
+   ],
+   "reloc_px": null,
+   "ms": 710
+  },
+  {
+   "label": "4 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "4 Straight"
+   ],
+   "reloc_px": null,
+   "ms": 777
+  },
+  {
+   "label": "15 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "15 Straight"
+   ],
+   "reloc_px": null,
+   "ms": 704
+  },
+  {
+   "label": "7 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "7 Straight"
+   ],
+   "reloc_px": null,
+   "ms": 774
+  },
+  {
+   "label": "13 - 15 Street",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "13 - 15 Street"
+   ],
+   "reloc_px": null,
+   "ms": 839
+  },
+  {
+   "label": "18 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "18 Straight"
+   ],
+   "reloc_px": null,
+   "ms": 774
+  },
+  {
+   "label": "16 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "16 Straight"
+   ],
+   "reloc_px": null,
+   "ms": 774
+  },
+  {
+   "label": "1 Straight",
+   "ok": true,
+   "tries": 2,
+   "seen": [
+    "0",
+    "1 Straight"
+   ],
+   "reloc_px": 3.1,
+   "ms": 3417
+  },
+  {
+   "label": "8 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "8 Straight"
+   ],
+   "reloc_px": null,
+   "ms": 703
+  },
+  {
+   "label": "31 32 Split",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "31 32 Split"
+   ],
+   "reloc_px": null,
+   "ms": 758
+  },
+  {
+   "label": "7 - 9 Street",
+   "ok": true,
+   "tries": 3,
+   "seen": [
+    "1st Dozen",
+    "1st Dozen",
+    "7 - 9 Street"
+   ],
+   "reloc_px": 1.2,
+   "ms": 2598
+  },
+  {
+   "label": "18 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "18 Straight"
+   ],
+   "reloc_px": null,
+   "ms": 702
+  },
+  {
+   "label": "7 - 12 Six Line",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "7 - 12 Six Line"
+   ],
+   "reloc_px": null,
+   "ms": 835
+  },
+  {
+   "label": "19 - 21 Street",
+   "ok": true,
+   "tries": 3,
+   "seen": [
+    "19 - 24 Six Line",
+    "2nd Dozen",
+    "19 - 21 Street"
+   ],
+   "reloc_px": 2.0,
+   "ms": 5313
+  },
+  {
+   "label": "16 17 19 20 Corner",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "16 17 19 20 Corner"
+   ],
+   "reloc_px": null,
+   "ms": 779
+  },
+  {
+   "label": "14 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "14 Straight"
+   ],
+   "reloc_px": null,
+   "ms": 777
+  },
+  {
+   "label": "19 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "19 Straight"
+   ],
+   "reloc_px": null,
+   "ms": 774
+  },
+  {
+   "label": "19 20 Split",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "19 20 Split"
+   ],
+   "reloc_px": null,
+   "ms": 764
+  },
+  {
+   "label": "31 - 36 Six Line",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "31 - 36 Six Line"
+   ],
+   "reloc_px": null,
+   "ms": 847
+  },
+  {
+   "label": "Low",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "Low"
+   ],
+   "reloc_px": null,
+   "ms": 807
+  },
+  {
+   "label": "35 36 Split",
+   "ok": true,
+   "tries": 5,
+   "seen": [
+    "35 Straight",
+    "35 Straight",
+    "36 Straight",
+    "35 Straight",
+    "35 36 Split"
+   ],
+   "reloc_px": 10.9,
+   "ms": 4672
+  },
+  {
+   "label": "Even",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "Even"
+   ],
+   "reloc_px": null,
+   "ms": 756
+  },
+  {
+   "label": "Black",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "Black"
+   ],
+   "reloc_px": null,
+   "ms": 690
+  },
+  {
+   "label": "Odd",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "Odd"
+   ],
+   "reloc_px": null,
+   "ms": 684
+  },
+  {
+   "label": "21 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "21 Straight"
+   ],
+   "reloc_px": null,
+   "ms": 771
+  },
+  {
+   "label": "12 15 Split",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "12 15 Split"
+   ],
+   "reloc_px": null,
+   "ms": 822
+  },
+  {
+   "label": "Black",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "Black"
+   ],
+   "reloc_px": null,
+   "ms": 625
+  },
+  {
+   "label": "3 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "3 Straight"
+   ],
+   "reloc_px": null,
+   "ms": 770
+  },
+  {
+   "label": "20 21 Split",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "20 21 Split"
+   ],
+   "reloc_px": null,
+   "ms": 765
+  },
+  {
+   "label": "32 33 35 36 Corner",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "32 33 35 36 Corner"
+   ],
+   "reloc_px": null,
+   "ms": 713
+  },
+  {
+   "label": "22 - 27 Six Line",
+   "ok": true,
+   "tries": 7,
+   "seen": [
+    "25 - 27 Street",
+    "3rd Dozen",
+    "25 - 27 Street",
+    "25 - 27 Street",
+    "25 - 27 Street",
+    "25 - 27 Street",
+    "22 - 27 Six Line"
+   ],
+   "reloc_px": 3.9,
+   "ms": 5530
+  },
+  {
+   "label": "26 27 Split",
+   "ok": true,
+   "tries": 2,
+   "seen": [
+    "26 27 29 30 Corner",
+    "26 27 Split"
+   ],
+   "reloc_px": 1.0,
+   "ms": 2252
+  },
+  {
+   "label": "17 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "17 Straight"
+   ],
+   "reloc_px": null,
+   "ms": 706
+  },
+  {
+   "label": "15 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "15 Straight"
+   ],
+   "reloc_px": null,
+   "ms": 706
+  },
+  {
+   "label": "17 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "17 Straight"
+   ],
+   "reloc_px": null,
+   "ms": 711
+  },
+  {
+   "label": "25 26 28 29 Corner",
+   "ok": true,
+   "tries": 2,
+   "seen": [
+    "28 29 Split",
+    "25 26 28 29 Corner"
+   ],
+   "reloc_px": 2.0,
+   "ms": 4589
+  },
+  {
+   "label": "19 - 24 Six Line",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "19 - 24 Six Line"
+   ],
+   "reloc_px": null,
+   "ms": 716
+  },
+  {
+   "label": "12 15 Split",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "12 15 Split"
+   ],
+   "reloc_px": null,
+   "ms": 825
+  },
+  {
+   "label": "7 10 Split",
+   "ok": true,
+   "tries": 3,
+   "seen": [
+    "7 - 12 Six Line",
+    "7 - 12 Six Line",
+    "7 10 Split"
+   ],
+   "reloc_px": 1.8,
+   "ms": 3413
+  },
+  {
+   "label": "High",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "High"
+   ],
+   "reloc_px": null,
+   "ms": 621
+  },
+  {
+   "label": "28 29 31 32 Corner",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "28 29 31 32 Corner"
+   ],
+   "reloc_px": null,
+   "ms": 839
+  },
+  {
+   "label": "9 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "9 Straight"
+   ],
+   "reloc_px": null,
+   "ms": 703
+  },
+  {
+   "label": "19 22 Split",
+   "ok": true,
+   "tries": 7,
+   "seen": [
+    "19 - 24 Six Line",
+    "19 - 24 Six Line",
+    "22 Straight",
+    "22 Straight",
+    "19 - 24 Six Line",
+    "22 Straight",
+    "19 22 Split"
+   ],
+   "reloc_px": 3.3,
+   "ms": 7260
+  },
+  {
+   "label": "0 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "0 Straight"
+   ],
+   "reloc_px": null,
+   "ms": 641
+  },
+  {
+   "label": "19 20 Split",
+   "ok": true,
+   "tries": 2,
+   "seen": [
+    "20 Straight",
+    "19 20 Split"
+   ],
+   "reloc_px": 7.6,
+   "ms": 3028
+  },
+  {
+   "label": "28 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "28 Straight"
+   ],
+   "reloc_px": null,
+   "ms": 707
+  },
+  {
+   "label": "34 - 36 Street",
+   "ok": true,
+   "tries": 5,
+   "seen": [
+    "34 Straight",
+    "3rd Dozen",
+    "Column",
+    "Column",
+    "34 - 36 Street"
+   ],
+   "reloc_px": 2.6,
+   "ms": 6512
+  },
+  {
+   "label": "Odd",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "Odd"
+   ],
+   "reloc_px": null,
+   "ms": 748
+  },
+  {
+   "label": "19 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "19 Straight"
+   ],
+   "reloc_px": null,
+   "ms": 773
+  },
+  {
+   "label": "Black",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "Black"
+   ],
+   "reloc_px": null,
+   "ms": 688
+  },
+  {
+   "label": "4 - 6 Street",
+   "ok": true,
+   "tries": 9,
+   "seen": [
+    "1st Dozen",
+    "1st Dozen",
+    "1st Dozen",
+    "1st Dozen",
+    "1st Dozen",
+    "1st Dozen",
+    "1st Dozen",
+    "1st Dozen",
+    "4 - 6 Street"
+   ],
+   "reloc_px": 2.1,
+   "ms": 5592
+  },
+  {
+   "label": "26 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "26 Straight"
+   ],
+   "reloc_px": null,
+   "ms": 703
+  },
+  {
+   "label": "16 17 19 20 Corner",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "16 17 19 20 Corner"
+   ],
+   "reloc_px": null,
+   "ms": 795
+  },
+  {
+   "label": "22 25 Split",
+   "ok": true,
+   "tries": 7,
+   "seen": [
+    "25 Straight",
+    "22 - 27 Six Line",
+    "25 Straight",
+    "25 Straight",
+    "25 Straight",
+    "25 Straight",
+    "22 25 Split"
+   ],
+   "reloc_px": 2.5,
+   "ms": 5563
+  },
+  {
+   "label": "23 24 26 27 Corner",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "23 24 26 27 Corner"
+   ],
+   "reloc_px": null,
+   "ms": 733
+  },
+  {
+   "label": "2nd Dozen",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "2nd Dozen"
+   ],
+   "reloc_px": null,
+   "ms": 841
+  },
+  {
+   "label": "19 20 22 23 Corner",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "19 20 22 23 Corner"
+   ],
+   "reloc_px": null,
+   "ms": 837
+  },
+  {
+   "label": "23 24 Split",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "23 24 Split"
+   ],
+   "reloc_px": null,
+   "ms": 824
+  },
+  {
+   "label": "24 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "24 Straight"
+   ],
+   "reloc_px": null,
+   "ms": 693
+  },
+  {
+   "label": "14 17 Split",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "14 17 Split"
+   ],
+   "reloc_px": null,
+   "ms": 829
+  },
+  {
+   "label": "17 18 Split",
+   "ok": true,
+   "tries": 3,
+   "seen": [
+    "17 18 20 21 Corner",
+    "17 18 20 21 Corner",
+    "17 18 Split"
+   ],
+   "reloc_px": 5.8,
+   "ms": 2676
+  },
+  {
+   "label": "19 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "19 Straight"
+   ],
+   "reloc_px": null,
+   "ms": 706
+  },
+  {
+   "label": "18 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "18 Straight"
+   ],
+   "reloc_px": null,
+   "ms": 771
+  },
+  {
+   "label": "7 10 Split",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "7 10 Split"
+   ],
+   "reloc_px": null,
+   "ms": 827
+  },
+  {
+   "label": "7 - 12 Six Line",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "7 - 12 Six Line"
+   ],
+   "reloc_px": null,
+   "ms": 713
+  },
+  {
+   "label": "10 - 15 Six Line",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "10 - 15 Six Line"
+   ],
+   "reloc_px": null,
+   "ms": 712
+  },
+  {
+   "label": "11 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "11 Straight"
+   ],
+   "reloc_px": null,
+   "ms": 772
+  },
+  {
+   "label": "10 - 15 Six Line",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "10 - 15 Six Line"
+   ],
+   "reloc_px": null,
+   "ms": 780
+  },
+  {
+   "label": "25 - 30 Six Line",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "25 - 30 Six Line"
+   ],
+   "reloc_px": null,
+   "ms": 716
+  },
+  {
+   "label": "31 - 36 Six Line",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "31 - 36 Six Line"
+   ],
+   "reloc_px": null,
+   "ms": 840
+  },
+  {
+   "label": "19 - 24 Six Line",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "19 - 24 Six Line"
+   ],
+   "reloc_px": null,
+   "ms": 783
+  },
+  {
+   "label": "27 30 Split",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "27 30 Split"
+   ],
+   "reloc_px": null,
+   "ms": 767
+  },
+  {
+   "label": "28 - 30 Street",
+   "ok": true,
+   "tries": 13,
+   "seen": [
+    "28 - 33 Six Line",
+    "28 - 33 Six Line",
+    "28 Straight",
+    "28 - 33 Six Line",
+    "28 Straight",
+    "28 - 33 Six Line",
+    "28 Straight",
+    "28 - 33 Six Line",
+    "28 Straight",
+    "28 - 33 Six Line",
+    "28 Straight",
+    "28 31 Split",
+    "28 - 30 Street"
+   ],
+   "reloc_px": 4.4,
+   "ms": 11963
+  },
+  {
+   "label": "31 32 Split",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "31 32 Split"
+   ],
+   "reloc_px": null,
+   "ms": 761
+  },
+  {
+   "label": "25 26 28 29 Corner",
+   "ok": true,
+   "tries": 2,
+   "seen": [
+    "28 29 Split",
+    "25 26 28 29 Corner"
+   ],
+   "reloc_px": 0.5,
+   "ms": 2281
+  },
+  {
+   "label": "33 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "33 Straight"
+   ],
+   "reloc_px": null,
+   "ms": 638
+  },
+  {
+   "label": "20 21 Split",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "20 21 Split"
+   ],
+   "reloc_px": null,
+   "ms": 829
+  },
+  {
+   "label": "13 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "13 Straight"
+   ],
+   "reloc_px": null,
+   "ms": 774
+  },
+  {
+   "label": "32 35 Split",
+   "ok": true,
+   "tries": 7,
+   "seen": [
+    "35 Straight",
+    "31 32 34 35 Corner",
+    "32 33 35 36 Corner",
+    "35 Straight",
+    "35 Straight",
+    "35 Straight",
+    "32 35 Split"
+   ],
+   "reloc_px": 3.6,
+   "ms": 7457
+  },
+  {
+   "label": "16 17 Split",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "16 17 Split"
+   ],
+   "reloc_px": null,
+   "ms": 823
+  },
+  {
+   "label": "10 Straight",
+   "ok": true,
+   "tries": 3,
+   "seen": [
+    "10 - 15 Six Line",
+    "10 - 15 Six Line",
+    "10 Straight"
+   ],
+   "reloc_px": 6.3,
+   "ms": 3480
+  },
+  {
+   "label": "22 25 Split",
+   "ok": true,
+   "tries": 7,
+   "seen": [
+    "25 Straight",
+    "25 Straight",
+    "25 Straight",
+    "25 Straight",
+    "25 Straight",
+    "25 Straight",
+    "22 25 Split"
+   ],
+   "reloc_px": 2.5,
+   "ms": 5698
+  },
+  {
+   "label": "16 17 Split",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "16 17 Split"
+   ],
+   "reloc_px": null,
+   "ms": 828
+  },
+  {
+   "label": "31 32 34 35 Corner",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "31 32 34 35 Corner"
+   ],
+   "reloc_px": null,
+   "ms": 787
+  },
+  {
+   "label": "31 - 36 Six Line",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "31 - 36 Six Line"
+   ],
+   "reloc_px": null,
+   "ms": 777
+  },
+  {
+   "label": "23 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "23 Straight"
+   ],
+   "reloc_px": null,
+   "ms": 772
+  },
+  {
+   "label": "19 - 24 Six Line",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "19 - 24 Six Line"
+   ],
+   "reloc_px": null,
+   "ms": 847
+  },
+  {
+   "label": "16 - 21 Six Line",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "16 - 21 Six Line"
+   ],
+   "reloc_px": null,
+   "ms": 781
+  },
+  {
+   "label": "20 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "20 Straight"
+   ],
+   "reloc_px": null,
+   "ms": 777
+  },
+  {
+   "label": "23 24 Split",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "23 24 Split"
+   ],
+   "reloc_px": null,
+   "ms": 764
+  },
+  {
+   "label": "36 Straight",
+   "ok": true,
+   "tries": 8,
+   "seen": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "36 Straight"
+   ],
+   "reloc_px": 1.9,
+   "ms": 11378
+  },
+  {
+   "label": "29 Straight",
+   "ok": true,
+   "tries": 2,
+   "seen": [
+    "29 30 32 33 Corner",
+    "29 Straight"
+   ],
+   "reloc_px": 0.1,
+   "ms": 2175
+  },
+  {
+   "label": "2 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "2 Straight"
+   ],
+   "reloc_px": null,
+   "ms": 705
+  },
+  {
+   "label": "31 32 34 35 Corner",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "31 32 34 35 Corner"
+   ],
+   "reloc_px": null,
+   "ms": 784
+  },
+  {
+   "label": "28 29 Split",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "28 29 Split"
+   ],
+   "reloc_px": null,
+   "ms": 820
+  },
+  {
+   "label": "16 17 Split",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "16 17 Split"
+   ],
+   "reloc_px": null,
+   "ms": 822
+  },
+  {
+   "label": "2 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "2 Straight"
+   ],
+   "reloc_px": null,
+   "ms": 703
+  },
+  {
+   "label": "12 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "12 Straight"
+   ],
+   "reloc_px": null,
+   "ms": 772
+  },
+  {
+   "label": "9 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "9 Straight"
+   ],
+   "reloc_px": null,
+   "ms": 767
+  },
+  {
+   "label": "10 13 Split",
+   "ok": true,
+   "tries": 5,
+   "seen": [
+    "13 Straight",
+    "10 - 15 Six Line",
+    "13 Straight",
+    "13 Straight",
+    "10 13 Split"
+   ],
+   "reloc_px": 4.6,
+   "ms": 4803
+  },
+  {
+   "label": "34 - 36 Street",
+   "ok": true,
+   "tries": 5,
+   "seen": [
+    "34 Straight",
+    "3rd Dozen",
+    "Column",
+    "Column",
+    "34 - 36 Street"
+   ],
+   "reloc_px": 1.5,
+   "ms": 4996
+  },
+  {
+   "label": "17 18 Split",
+   "ok": true,
+   "tries": 3,
+   "seen": [
+    "17 18 20 21 Corner",
+    "17 18 20 21 Corner",
+    "17 18 Split"
+   ],
+   "reloc_px": 0.3,
+   "ms": 4874
+  },
+  {
+   "label": "19 - 24 Six Line",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "19 - 24 Six Line"
+   ],
+   "reloc_px": null,
+   "ms": 715
+  },
+  {
+   "label": "4 - 6 Street",
+   "ok": true,
+   "tries": 9,
+   "seen": [
+    "1st Dozen",
+    "1st Dozen",
+    "1st Dozen",
+    "1st Dozen",
+    "1st Dozen",
+    "1st Dozen",
+    "1st Dozen",
+    "1st Dozen",
+    "4 - 6 Street"
+   ],
+   "reloc_px": 5.6,
+   "ms": 7096
+  },
+  {
+   "label": "29 30 32 33 Corner",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "29 30 32 33 Corner"
+   ],
+   "reloc_px": null,
+   "ms": 731
+  },
+  {
+   "label": "30 33 Split",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "30 33 Split"
+   ],
+   "reloc_px": null,
+   "ms": 699
+  },
+  {
+   "label": "High",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "High"
+   ],
+   "reloc_px": null,
+   "ms": 683
+  },
+  {
+   "label": "17 20 Split",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "17 20 Split"
+   ],
+   "reloc_px": null,
+   "ms": 766
+  },
+  {
+   "label": "13 14 16 17 Corner",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "13 14 16 17 Corner"
+   ],
+   "reloc_px": null,
+   "ms": 845
+  },
+  {
+   "label": "20 21 23 24 Corner",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "20 21 23 24 Corner"
+   ],
+   "reloc_px": null,
+   "ms": 794
+  },
+  {
+   "label": "15 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "15 Straight"
+   ],
+   "reloc_px": null,
+   "ms": 773
+  },
+  {
+   "label": "19 20 Split",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "19 20 Split"
+   ],
+   "reloc_px": null,
+   "ms": 827
+  },
+  {
+   "label": "25 - 27 Street",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "25 - 27 Street"
+   ],
+   "reloc_px": null,
+   "ms": 774
+  },
+  {
+   "label": "1 Straight",
+   "ok": true,
+   "tries": 4,
+   "seen": [
+    "0",
+    "1 - 3 Street",
+    "0",
+    "1 Straight"
+   ],
+   "reloc_px": 8.7,
+   "ms": 6186
+  },
+  {
+   "label": "10 - 15 Six Line",
+   "ok": true,
+   "tries": 3,
+   "seen": [
+    "2nd Dozen",
+    "2nd Dozen",
+    "10 - 15 Six Line"
+   ],
+   "reloc_px": 0.1,
+   "ms": 2743
+  },
+  {
+   "label": "20 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "20 Straight"
+   ],
+   "reloc_px": null,
+   "ms": 713
+  },
+  {
+   "label": "33 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "33 Straight"
+   ],
+   "reloc_px": null,
+   "ms": 770
+  },
+  {
+   "label": "11 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "11 Straight"
+   ],
+   "reloc_px": null,
+   "ms": 772
+  },
+  {
+   "label": "19 20 22 23 Corner",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "19 20 22 23 Corner"
+   ],
+   "reloc_px": null,
+   "ms": 793
+  },
+  {
+   "label": "35 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "35 Straight"
+   ],
+   "reloc_px": null,
+   "ms": 772
+  },
+  {
+   "label": "32 35 Split",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "32 35 Split"
+   ],
+   "reloc_px": null,
+   "ms": 758
+  },
+  {
+   "label": "2 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "2 Straight"
+   ],
+   "reloc_px": null,
+   "ms": 704
+  },
+  {
+   "label": "1 - 6 Six Line",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "1 - 6 Six Line"
+   ],
+   "reloc_px": null,
+   "ms": 826
+  },
+  {
+   "label": "2 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "2 Straight"
+   ],
+   "reloc_px": null,
+   "ms": 768
+  },
+  {
+   "label": "19 20 22 23 Corner",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "19 20 22 23 Corner"
+   ],
+   "reloc_px": null,
+   "ms": 786
+  },
+  {
+   "label": "2 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "2 Straight"
+   ],
+   "reloc_px": null,
+   "ms": 704
+  },
+  {
+   "label": "14 15 17 18 Corner",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "14 15 17 18 Corner"
+   ],
+   "reloc_px": null,
+   "ms": 720
+  },
+  {
+   "label": "4 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "4 Straight"
+   ],
+   "reloc_px": null,
+   "ms": 772
+  },
+  {
+   "label": "31 34 Split",
+   "ok": true,
+   "tries": 8,
+   "seen": [
+    "31 32 34 35 Corner",
+    "31 32 34 35 Corner",
+    "31 32 34 35 Corner",
+    "31 32 34 35 Corner",
+    "31 32 34 35 Corner",
+    "34 Straight",
+    "31 32 34 35 Corner",
+    "31 34 Split"
+   ],
+   "reloc_px": 7.0,
+   "ms": 6333
+  },
+  {
+   "label": "22 25 Split",
+   "ok": true,
+   "tries": 7,
+   "seen": [
+    "25 Straight",
+    "25 Straight",
+    "22 23 25 26 Corner",
+    "25 Straight",
+    "25 Straight",
+    "25 Straight",
+    "22 25 Split"
+   ],
+   "reloc_px": 1.1,
+   "ms": 4896
+  }
+ ]
+}

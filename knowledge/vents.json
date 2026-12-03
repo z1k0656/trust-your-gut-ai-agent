@@ -1,0 +1,5 @@
+{
+ "_doc": "Vent routes from the table spot (table keyframe pose): turn yaw counts, walk W walk_ms, then pitch counts (+ = down). The vent keyframe (assets/keyframes/vent1.png, local) is the frame at the end of the route; pitch_deg = table pitch (-30) minus pitch counts in degrees; tool_uv = where the tool lies in that frame (full-res px). FACTS V83-V84.",
+ "vent1": {"yaw": 970, "walk_ms": 1600, "walk_back_ms": 1430, "pitch": 760, "pitch_deg": -69.4, "tool_uv": [1130, 580],
+           "where": "low on the wall under the INSIDE BETS chart, right of the table"}
+}

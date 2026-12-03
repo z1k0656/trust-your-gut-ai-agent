@@ -1,0 +1,8 @@
+# Resource and safety budgets (PLAN.md §9.4). Gates fail when exceeded.
+vram_margin_mb: 512            # agent + models <= 8192 - game_peak - margin
+game_fps_drop_max_pct: 10
+agent_ram_max_mb: 6144
+perception_p95_ms_classic: 150
+killswitch_max_latency_ms: 100
+min_free_disk_gb: 30
+data_disk_cap_gb: 5

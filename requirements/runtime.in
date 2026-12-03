@@ -1,0 +1,13 @@
+# Runtime agent dependencies (PLAN.md §10.1). Keep this list minimal: no training/labeling/notebook packages.
+numpy
+opencv-python   # full build: windows-capture depends on it (headless would clash on cv2)
+pywin32
+pynput
+psutil
+nvidia-ml-py
+pydantic
+orjson
+PyYAML
+windows-capture
+mss
+onnxruntime-directml

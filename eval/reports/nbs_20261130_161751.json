@@ -1,0 +1,2046 @@
+{
+ "summary": {
+  "n": 200,
+  "success": 199,
+  "first_try": 154,
+  "mean_tries_ok": 2.1,
+  "ms_p50": 783,
+  "ms_p95": 4850,
+  "wrong_clicks": 0
+ },
+ "results": [
+  {
+   "label": "High",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "High"
+   ],
+   "ms": 622
+  },
+  {
+   "label": "Black",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "Black"
+   ],
+   "ms": 691
+  },
+  {
+   "label": "10 13 Split",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "10 13 Split"
+   ],
+   "ms": 849
+  },
+  {
+   "label": "12 15 Split",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "12 15 Split"
+   ],
+   "ms": 831
+  },
+  {
+   "label": "11 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "11 Straight"
+   ],
+   "ms": 781
+  },
+  {
+   "label": "21 24 Split",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "21 24 Split"
+   ],
+   "ms": 826
+  },
+  {
+   "label": "8 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "8 Straight"
+   ],
+   "ms": 701
+  },
+  {
+   "label": "14 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "14 Straight"
+   ],
+   "ms": 775
+  },
+  {
+   "label": "35 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "35 Straight"
+   ],
+   "ms": 706
+  },
+  {
+   "label": "7 - 9 Street",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "7 - 9 Street"
+   ],
+   "ms": 712
+  },
+  {
+   "label": "32 33 35 36 Corner",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "32 33 35 36 Corner"
+   ],
+   "ms": 781
+  },
+  {
+   "label": "Even",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "Even"
+   ],
+   "ms": 757
+  },
+  {
+   "label": "19 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "19 Straight"
+   ],
+   "ms": 779
+  },
+  {
+   "label": "18 21 Split",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "18 21 Split"
+   ],
+   "ms": 823
+  },
+  {
+   "label": "3 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "3 Straight"
+   ],
+   "ms": 769
+  },
+  {
+   "label": "16 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "16 Straight"
+   ],
+   "ms": 712
+  },
+  {
+   "label": "3 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "3 Straight"
+   ],
+   "ms": 706
+  },
+  {
+   "label": "10 - 12 Street",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "10 - 12 Street"
+   ],
+   "ms": 777
+  },
+  {
+   "label": "29 30 32 33 Corner",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "29 30 32 33 Corner"
+   ],
+   "ms": 789
+  },
+  {
+   "label": "32 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "32 Straight"
+   ],
+   "ms": 641
+  },
+  {
+   "label": "14 17 Split",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "14 17 Split"
+   ],
+   "ms": 766
+  },
+  {
+   "label": "23 24 Split",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "23 24 Split"
+   ],
+   "ms": 827
+  },
+  {
+   "label": "31 32 34 35 Corner",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "31 32 34 35 Corner"
+   ],
+   "ms": 789
+  },
+  {
+   "label": "22 23 25 26 Corner",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "22 23 25 26 Corner"
+   ],
+   "ms": 844
+  },
+  {
+   "label": "7 - 12 Six Line",
+   "ok": true,
+   "tries": 3,
+   "seen": [
+    "10 - 12 Street",
+    "1st Dozen",
+    "7 - 12 Six Line"
+   ],
+   "ms": 2202
+  },
+  {
+   "label": "34 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "34 Straight"
+   ],
+   "ms": 781
+  },
+  {
+   "label": "High",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "High"
+   ],
+   "ms": 811
+  },
+  {
+   "label": "26 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "26 Straight"
+   ],
+   "ms": 774
+  },
+  {
+   "label": "21 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "21 Straight"
+   ],
+   "ms": 775
+  },
+  {
+   "label": "28 - 33 Six Line",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "28 - 33 Six Line"
+   ],
+   "ms": 712
+  },
+  {
+   "label": "23 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "23 Straight"
+   ],
+   "ms": 775
+  },
+  {
+   "label": "26 27 Split",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "26 27 Split"
+   ],
+   "ms": 761
+  },
+  {
+   "label": "19 - 21 Street",
+   "ok": true,
+   "tries": 3,
+   "seen": [
+    "19 - 24 Six Line",
+    "19 - 24 Six Line",
+    "19 - 21 Street"
+   ],
+   "ms": 1932
+  },
+  {
+   "label": "10 - 12 Street",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "10 - 12 Street"
+   ],
+   "ms": 781
+  },
+  {
+   "label": "Low",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "Low"
+   ],
+   "ms": 745
+  },
+  {
+   "label": "1 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "1 Straight"
+   ],
+   "ms": 775
+  },
+  {
+   "label": "21 24 Split",
+   "ok": true,
+   "tries": 5,
+   "seen": [
+    "24 Straight",
+    "20 21 23 24 Corner",
+    "24 Straight",
+    "24 Straight",
+    "21 24 Split"
+   ],
+   "ms": 3295
+  },
+  {
+   "label": "25 - 30 Six Line",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "25 - 30 Six Line"
+   ],
+   "ms": 775
+  },
+  {
+   "label": "1st Dozen",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "1st Dozen"
+   ],
+   "ms": 641
+  },
+  {
+   "label": "22 - 24 Street",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "22 - 24 Street"
+   ],
+   "ms": 710
+  },
+  {
+   "label": "23 24 26 27 Corner",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "23 24 26 27 Corner"
+   ],
+   "ms": 846
+  },
+  {
+   "label": "Red",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "Red"
+   ],
+   "ms": 811
+  },
+  {
+   "label": "27 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "27 Straight"
+   ],
+   "ms": 846
+  },
+  {
+   "label": "14 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "14 Straight"
+   ],
+   "ms": 775
+  },
+  {
+   "label": "28 29 Split",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "28 29 Split"
+   ],
+   "ms": 819
+  },
+  {
+   "label": "15 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "15 Straight"
+   ],
+   "ms": 704
+  },
+  {
+   "label": "17 20 Split",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "17 20 Split"
+   ],
+   "ms": 830
+  },
+  {
+   "label": "17 18 Split",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "17 18 Split"
+   ],
+   "ms": 762
+  },
+  {
+   "label": "1 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "1 Straight"
+   ],
+   "ms": 704
+  },
+  {
+   "label": "15 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "15 Straight"
+   ],
+   "ms": 775
+  },
+  {
+   "label": "2 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "2 Straight"
+   ],
+   "ms": 769
+  },
+  {
+   "label": "15 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "15 Straight"
+   ],
+   "ms": 773
+  },
+  {
+   "label": "13 16 Split",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "13 16 Split"
+   ],
+   "ms": 825
+  },
+  {
+   "label": "26 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "26 Straight"
+   ],
+   "ms": 772
+  },
+  {
+   "label": "26 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "26 Straight"
+   ],
+   "ms": 290
+  },
+  {
+   "label": "21 24 Split",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "21 24 Split"
+   ],
+   "ms": 827
+  },
+  {
+   "label": "26 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "26 Straight"
+   ],
+   "ms": 774
+  },
+  {
+   "label": "32 35 Split",
+   "ok": true,
+   "tries": 4,
+   "seen": [
+    "32 Straight",
+    "31 32 34 35 Corner",
+    "32 Straight",
+    "32 35 Split"
+   ],
+   "ms": 2839
+  },
+  {
+   "label": "28 29 Split",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "28 29 Split"
+   ],
+   "ms": 820
+  },
+  {
+   "label": "16 - 21 Six Line",
+   "ok": true,
+   "tries": 4,
+   "seen": [
+    "2nd Dozen",
+    "2nd Dozen",
+    "16 - 18 Street",
+    "16 - 21 Six Line"
+   ],
+   "ms": 2578
+  },
+  {
+   "label": "24 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "24 Straight"
+   ],
+   "ms": 778
+  },
+  {
+   "label": "6 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "6 Straight"
+   ],
+   "ms": 707
+  },
+  {
+   "label": "22 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "22 Straight"
+   ],
+   "ms": 710
+  },
+  {
+   "label": "35 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "35 Straight"
+   ],
+   "ms": 771
+  },
+  {
+   "label": "27 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "27 Straight"
+   ],
+   "ms": 784
+  },
+  {
+   "label": "4 - 6 Street",
+   "ok": true,
+   "tries": 3,
+   "seen": [
+    "1st Dozen",
+    "1st Dozen",
+    "4 - 6 Street"
+   ],
+   "ms": 1809
+  },
+  {
+   "label": "21 24 Split",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "21 24 Split"
+   ],
+   "ms": 767
+  },
+  {
+   "label": "6 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "6 Straight"
+   ],
+   "ms": 773
+  },
+  {
+   "label": "29 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "29 Straight"
+   ],
+   "ms": 713
+  },
+  {
+   "label": "20 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "20 Straight"
+   ],
+   "ms": 842
+  },
+  {
+   "label": "21 24 Split",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "21 24 Split"
+   ],
+   "ms": 827
+  },
+  {
+   "label": "Even",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "Even"
+   ],
+   "ms": 755
+  },
+  {
+   "label": "24 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "24 Straight"
+   ],
+   "ms": 781
+  },
+  {
+   "label": "14 17 Split",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "14 17 Split"
+   ],
+   "ms": 830
+  },
+  {
+   "label": "3rd Dozen",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "3rd Dozen"
+   ],
+   "ms": 781
+  },
+  {
+   "label": "22 23 Split",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "22 23 Split"
+   ],
+   "ms": 824
+  },
+  {
+   "label": "34 35 Split",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "34 35 Split"
+   ],
+   "ms": 825
+  },
+  {
+   "label": "35 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "35 Straight"
+   ],
+   "ms": 640
+  },
+  {
+   "label": "25 - 30 Six Line",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "25 - 30 Six Line"
+   ],
+   "ms": 850
+  },
+  {
+   "label": "31 34 Split",
+   "ok": true,
+   "tries": 2,
+   "seen": [
+    "34 Straight",
+    "31 34 Split"
+   ],
+   "ms": 1541
+  },
+  {
+   "label": "27 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "27 Straight"
+   ],
+   "ms": 710
+  },
+  {
+   "label": "17 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "17 Straight"
+   ],
+   "ms": 711
+  },
+  {
+   "label": "25 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "25 Straight"
+   ],
+   "ms": 775
+  },
+  {
+   "label": "19 - 24 Six Line",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "19 - 24 Six Line"
+   ],
+   "ms": 783
+  },
+  {
+   "label": "26 27 29 30 Corner",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "26 27 29 30 Corner"
+   ],
+   "ms": 855
+  },
+  {
+   "label": "26 27 Split",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "26 27 Split"
+   ],
+   "ms": 700
+  },
+  {
+   "label": "26 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "26 Straight"
+   ],
+   "ms": 704
+  },
+  {
+   "label": "8 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "8 Straight"
+   ],
+   "ms": 706
+  },
+  {
+   "label": "6 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "6 Straight"
+   ],
+   "ms": 701
+  },
+  {
+   "label": "20 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "20 Straight"
+   ],
+   "ms": 777
+  },
+  {
+   "label": "31 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "31 Straight"
+   ],
+   "ms": 773
+  },
+  {
+   "label": "Red",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "Red"
+   ],
+   "ms": 810
+  },
+  {
+   "label": "25 - 27 Street",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "25 - 27 Street"
+   ],
+   "ms": 841
+  },
+  {
+   "label": "25 - 30 Six Line",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "25 - 30 Six Line"
+   ],
+   "ms": 648
+  },
+  {
+   "label": "20 23 Split",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "20 23 Split"
+   ],
+   "ms": 892
+  },
+  {
+   "label": "28 31 Split",
+   "ok": true,
+   "tries": 5,
+   "seen": [
+    "31 Straight",
+    "31 Straight",
+    "28 29 31 32 Corner",
+    "31 Straight",
+    "28 31 Split"
+   ],
+   "ms": 3464
+  },
+  {
+   "label": "34 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "34 Straight"
+   ],
+   "ms": 846
+  },
+  {
+   "label": "28 29 Split",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "28 29 Split"
+   ],
+   "ms": 821
+  },
+  {
+   "label": "34 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "34 Straight"
+   ],
+   "ms": 777
+  },
+  {
+   "label": "25 - 27 Street",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "25 - 27 Street"
+   ],
+   "ms": 785
+  },
+  {
+   "label": "25 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "25 Straight"
+   ],
+   "ms": 639
+  },
+  {
+   "label": "31 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "31 Straight"
+   ],
+   "ms": 769
+  },
+  {
+   "label": "17 18 20 21 Corner",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "17 18 20 21 Corner"
+   ],
+   "ms": 786
+  },
+  {
+   "label": "2 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "2 Straight"
+   ],
+   "ms": 705
+  },
+  {
+   "label": "7 10 Split",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "7 10 Split"
+   ],
+   "ms": 892
+  },
+  {
+   "label": "33 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "33 Straight"
+   ],
+   "ms": 710
+  },
+  {
+   "label": "8 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "8 Straight"
+   ],
+   "ms": 701
+  },
+  {
+   "label": "14 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "14 Straight"
+   ],
+   "ms": 780
+  },
+  {
+   "label": "Odd",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "Odd"
+   ],
+   "ms": 745
+  },
+  {
+   "label": "30 33 Split",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "30 33 Split"
+   ],
+   "ms": 824
+  },
+  {
+   "label": "19 - 21 Street",
+   "ok": true,
+   "tries": 3,
+   "seen": [
+    "2nd Dozen",
+    "2nd Dozen",
+    "19 - 21 Street"
+   ],
+   "ms": 1929
+  },
+  {
+   "label": "4 - 9 Six Line",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "4 - 9 Six Line"
+   ],
+   "ms": 713
+  },
+  {
+   "label": "25 28 Split",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "25 28 Split"
+   ],
+   "ms": 760
+  },
+  {
+   "label": "19 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "19 Straight"
+   ],
+   "ms": 773
+  },
+  {
+   "label": "19 22 Split",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "19 22 Split"
+   ],
+   "ms": 761
+  },
+  {
+   "label": "7 - 12 Six Line",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "7 - 12 Six Line"
+   ],
+   "ms": 845
+  },
+  {
+   "label": "34 - 36 Street",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "34 - 36 Street"
+   ],
+   "ms": 784
+  },
+  {
+   "label": "8 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "8 Straight"
+   ],
+   "ms": 707
+  },
+  {
+   "label": "26 27 Split",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "26 27 Split"
+   ],
+   "ms": 765
+  },
+  {
+   "label": "28 29 Split",
+   "ok": true,
+   "tries": 3,
+   "seen": [
+    "25 26 28 29 Corner",
+    "25 26 28 29 Corner",
+    "28 29 Split"
+   ],
+   "ms": 1862
+  },
+  {
+   "label": "27 30 Split",
+   "ok": true,
+   "tries": 6,
+   "seen": [
+    "27 Straight",
+    "27 Straight",
+    "27 Straight",
+    "27 Straight",
+    "27 Straight",
+    "27 30 Split"
+   ],
+   "ms": 3084
+  },
+  {
+   "label": "26 27 Split",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "26 27 Split"
+   ],
+   "ms": 836
+  },
+  {
+   "label": "31 34 Split",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "31 34 Split"
+   ],
+   "ms": 827
+  },
+  {
+   "label": "30 33 Split",
+   "ok": true,
+   "tries": 3,
+   "seen": [
+    "30 Straight",
+    "29 30 32 33 Corner",
+    "30 33 Split"
+   ],
+   "ms": 2467
+  },
+  {
+   "label": "29 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "29 Straight"
+   ],
+   "ms": 771
+  },
+  {
+   "label": "22 25 Split",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "22 25 Split"
+   ],
+   "ms": 819
+  },
+  {
+   "label": "19 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "19 Straight"
+   ],
+   "ms": 712
+  },
+  {
+   "label": "35 36 Split",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "35 36 Split"
+   ],
+   "ms": 761
+  },
+  {
+   "label": "16 19 Split",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "16 19 Split"
+   ],
+   "ms": 758
+  },
+  {
+   "label": "25 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "25 Straight"
+   ],
+   "ms": 771
+  },
+  {
+   "label": "26 Straight",
+   "ok": true,
+   "tries": 2,
+   "seen": [
+    "23 24 26 27 Corner",
+    "26 Straight"
+   ],
+   "ms": 1550
+  },
+  {
+   "label": "21 24 Split",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "21 24 Split"
+   ],
+   "ms": 830
+  },
+  {
+   "label": "32 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "32 Straight"
+   ],
+   "ms": 776
+  },
+  {
+   "label": "30 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "30 Straight"
+   ],
+   "ms": 776
+  },
+  {
+   "label": "Odd",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "Odd"
+   ],
+   "ms": 809
+  },
+  {
+   "label": "11 12 14 15 Corner",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "11 12 14 15 Corner"
+   ],
+   "ms": 770
+  },
+  {
+   "label": "5 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "5 Straight"
+   ],
+   "ms": 768
+  },
+  {
+   "label": "7 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "7 Straight"
+   ],
+   "ms": 706
+  },
+  {
+   "label": "20 21 Split",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "20 21 Split"
+   ],
+   "ms": 764
+  },
+  {
+   "label": "34 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "34 Straight"
+   ],
+   "ms": 778
+  },
+  {
+   "label": "00 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "00 Straight"
+   ],
+   "ms": 711
+  },
+  {
+   "label": "7 10 Split",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "7 10 Split"
+   ],
+   "ms": 828
+  },
+  {
+   "label": "16 17 19 20 Corner",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "16 17 19 20 Corner"
+   ],
+   "ms": 851
+  },
+  {
+   "label": "36 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "36 Straight"
+   ],
+   "ms": 771
+  },
+  {
+   "label": "13 - 15 Street",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "13 - 15 Street"
+   ],
+   "ms": 710
+  },
+  {
+   "label": "10 13 Split",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "10 13 Split"
+   ],
+   "ms": 761
+  },
+  {
+   "label": "28 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "28 Straight"
+   ],
+   "ms": 704
+  },
+  {
+   "label": "31 34 Split",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "31 34 Split"
+   ],
+   "ms": 825
+  },
+  {
+   "label": "10 11 13 14 Corner",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "10 11 13 14 Corner"
+   ],
+   "ms": 794
+  },
+  {
+   "label": "19 - 21 Street",
+   "ok": true,
+   "tries": 3,
+   "seen": [
+    "2nd Dozen",
+    "2nd Dozen",
+    "19 - 21 Street"
+   ],
+   "ms": 1927
+  },
+  {
+   "label": "29 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "29 Straight"
+   ],
+   "ms": 837
+  },
+  {
+   "label": "17 18 Split",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "17 18 Split"
+   ],
+   "ms": 828
+  },
+  {
+   "label": "32 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "32 Straight"
+   ],
+   "ms": 703
+  },
+  {
+   "label": "Odd",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "Odd"
+   ],
+   "ms": 811
+  },
+  {
+   "label": "13 - 15 Street",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "13 - 15 Street"
+   ],
+   "ms": 777
+  },
+  {
+   "label": "3rd Dozen",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "3rd Dozen"
+   ],
+   "ms": 712
+  },
+  {
+   "label": "27 30 Split",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "27 30 Split"
+   ],
+   "ms": 834
+  },
+  {
+   "label": "13 16 Split",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "13 16 Split"
+   ],
+   "ms": 822
+  },
+  {
+   "label": "Even",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "Even"
+   ],
+   "ms": 817
+  },
+  {
+   "label": "19 - 21 Street",
+   "ok": true,
+   "tries": 3,
+   "seen": [
+    "2nd Dozen",
+    "2nd Dozen",
+    "19 - 21 Street"
+   ],
+   "ms": 1799
+  },
+  {
+   "label": "17 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "17 Straight"
+   ],
+   "ms": 777
+  },
+  {
+   "label": "7 Straight",
+   "ok": true,
+   "tries": 3,
+   "seen": [
+    "7 - 12 Six Line",
+    "7 - 12 Six Line",
+    "7 Straight"
+   ],
+   "ms": 1924
+  },
+  {
+   "label": "16 19 Split",
+   "ok": true,
+   "tries": 5,
+   "seen": [
+    "19 Straight",
+    "16 - 21 Six Line",
+    "19 Straight",
+    "19 Straight",
+    "16 19 Split"
+   ],
+   "ms": 3261
+  },
+  {
+   "label": "Odd",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "Odd"
+   ],
+   "ms": 814
+  },
+  {
+   "label": "10 13 Split",
+   "ok": true,
+   "tries": 7,
+   "seen": [
+    "13 Straight",
+    "10 - 15 Six Line",
+    "13 Straight",
+    "13 Straight",
+    "13 Straight",
+    "13 Straight",
+    "10 13 Split"
+   ],
+   "ms": 3956
+  },
+  {
+   "label": "23 24 26 27 Corner",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "23 24 26 27 Corner"
+   ],
+   "ms": 783
+  },
+  {
+   "label": "34 35 Split",
+   "ok": true,
+   "tries": 5,
+   "seen": [
+    "35 Straight",
+    "34 Straight",
+    "35 Straight",
+    "35 Straight",
+    "34 35 Split"
+   ],
+   "ms": 3332
+  },
+  {
+   "label": "4 - 6 Street",
+   "ok": true,
+   "tries": 3,
+   "seen": [
+    "1st Dozen",
+    "1st Dozen",
+    "4 - 6 Street"
+   ],
+   "ms": 1795
+  },
+  {
+   "label": "10 - 12 Street",
+   "ok": true,
+   "tries": 5,
+   "seen": [
+    "10 - 15 Six Line",
+    "10 - 15 Six Line",
+    "10 - 15 Six Line",
+    "10 - 15 Six Line",
+    "10 - 12 Street"
+   ],
+   "ms": 2712
+  },
+  {
+   "label": "10 13 Split",
+   "ok": true,
+   "tries": 7,
+   "seen": [
+    "13 Straight",
+    "10 - 15 Six Line",
+    "13 Straight",
+    "13 Straight",
+    "13 Straight",
+    "13 Straight",
+    "10 13 Split"
+   ],
+   "ms": 3976
+  },
+  {
+   "label": "21 24 Split",
+   "ok": true,
+   "tries": 7,
+   "seen": [
+    "24 Straight",
+    "20 21 23 24 Corner",
+    "24 Straight",
+    "24 Straight",
+    "24 Straight",
+    "24 Straight",
+    "21 24 Split"
+   ],
+   "ms": 4217
+  },
+  {
+   "label": "21 24 Split",
+   "ok": true,
+   "tries": 7,
+   "seen": [
+    "24 Straight",
+    "20 21 23 24 Corner",
+    "24 Straight",
+    "24 Straight",
+    "24 Straight",
+    "24 Straight",
+    "21 24 Split"
+   ],
+   "ms": 4069
+  },
+  {
+   "label": "15 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "15 Straight"
+   ],
+   "ms": 771
+  },
+  {
+   "label": "17 Straight",
+   "ok": true,
+   "tries": 3,
+   "seen": [
+    "16 17 19 20 Corner",
+    "16 17 19 20 Corner",
+    "17 Straight"
+   ],
+   "ms": 1879
+  },
+  {
+   "label": "32 35 Split",
+   "ok": true,
+   "tries": 5,
+   "seen": [
+    "31 32 34 35 Corner",
+    "31 32 34 35 Corner",
+    "35 Straight",
+    "31 32 34 35 Corner",
+    "32 35 Split"
+   ],
+   "ms": 3370
+  },
+  {
+   "label": "1 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "1 Straight"
+   ],
+   "ms": 704
+  },
+  {
+   "label": "11 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "11 Straight"
+   ],
+   "ms": 773
+  },
+  {
+   "label": "13 - 18 Six Line",
+   "ok": true,
+   "tries": 11,
+   "seen": [
+    "2nd Dozen",
+    "2nd Dozen",
+    "2nd Dozen",
+    "2nd Dozen",
+    "2nd Dozen",
+    "2nd Dozen",
+    "2nd Dozen",
+    "2nd Dozen",
+    "16 - 18 Street",
+    "2nd Dozen",
+    "13 - 18 Six Line"
+   ],
+   "ms": 5624
+  },
+  {
+   "label": "10 Straight",
+   "ok": true,
+   "tries": 11,
+   "seen": [
+    "10 13 Split",
+    "10 - 15 Six Line",
+    "10 13 Split",
+    "10 13 Split",
+    "10 13 Split",
+    "13 Straight",
+    "10 - 15 Six Line",
+    "10 - 15 Six Line",
+    "10 13 Split",
+    "13 - 15 Street",
+    "10 Straight"
+   ],
+   "ms": 7106
+  },
+  {
+   "label": "1 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "1 Straight"
+   ],
+   "ms": 768
+  },
+  {
+   "label": "10 - 15 Six Line",
+   "ok": true,
+   "tries": 7,
+   "seen": [
+    "2nd Dozen",
+    "2nd Dozen",
+    "13 - 15 Street",
+    "2nd Dozen",
+    "2nd Dozen",
+    "2nd Dozen",
+    "10 - 15 Six Line"
+   ],
+   "ms": 4116
+  },
+  {
+   "label": "35 36 Split",
+   "ok": true,
+   "tries": 15,
+   "seen": [
+    "35 Straight",
+    "35 Straight",
+    "35 Straight",
+    "35 Straight",
+    "35 Straight",
+    "Column",
+    "35 Straight",
+    "35 Straight",
+    "Column",
+    "35 Straight",
+    "36 Straight",
+    "Column",
+    "35 Straight",
+    "Column",
+    "35 36 Split"
+   ],
+   "ms": 9010
+  },
+  {
+   "label": "1 - 6 Six Line",
+   "ok": true,
+   "tries": 7,
+   "seen": [
+    "4 - 6 Street",
+    "1st Dozen",
+    "4 - 6 Street",
+    "4 - 6 Street",
+    "1st Dozen",
+    "4 - 6 Street",
+    "1 - 6 Six Line"
+   ],
+   "ms": 4494
+  },
+  {
+   "label": "21 Straight",
+   "ok": true,
+   "tries": 3,
+   "seen": [
+    "20 21 23 24 Corner",
+    "20 21 23 24 Corner",
+    "21 Straight"
+   ],
+   "ms": 1892
+  },
+  {
+   "label": "18 21 Split",
+   "ok": true,
+   "tries": 7,
+   "seen": [
+    "17 18 20 21 Corner",
+    "20 21 Split",
+    "21 Straight",
+    "21 Straight",
+    "17 18 20 21 Corner",
+    "21 Straight",
+    "18 21 Split"
+   ],
+   "ms": 4899
+  },
+  {
+   "label": "13 14 Split",
+   "ok": true,
+   "tries": 11,
+   "seen": [
+    "13 14 16 17 Corner",
+    "13 16 Split",
+    "13 14 16 17 Corner",
+    "13 14 16 17 Corner",
+    "13 14 16 17 Corner",
+    "13 14 16 17 Corner",
+    "13 14 16 17 Corner",
+    "13 16 Split",
+    "13 14 16 17 Corner",
+    "16 Straight",
+    "13 14 Split"
+   ],
+   "ms": 6823
+  },
+  {
+   "label": "7 10 Split",
+   "ok": true,
+   "tries": 11,
+   "seen": [
+    "10 Straight",
+    "10 - 12 Street",
+    "10 Straight",
+    "10 Straight",
+    "7 - 12 Six Line",
+    "10 Straight",
+    "7 - 12 Six Line",
+    "10 - 12 Street",
+    "10 Straight",
+    "10 - 12 Street",
+    "7 10 Split"
+   ],
+   "ms": 7384
+  },
+  {
+   "label": "14 17 Split",
+   "ok": true,
+   "tries": 7,
+   "seen": [
+    "13 14 16 17 Corner",
+    "16 17 Split",
+    "17 Straight",
+    "17 Straight",
+    "13 14 16 17 Corner",
+    "17 Straight",
+    "14 17 Split"
+   ],
+   "ms": 4850
+  },
+  {
+   "label": "35 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "35 Straight"
+   ],
+   "ms": 707
+  },
+  {
+   "label": "16 - 21 Six Line",
+   "ok": true,
+   "tries": 3,
+   "seen": [
+    "2nd Dozen",
+    "2nd Dozen",
+    "16 - 21 Six Line"
+   ],
+   "ms": 1874
+  },
+  {
+   "label": "27 30 Split",
+   "ok": true,
+   "tries": 7,
+   "seen": [
+    "30 Straight",
+    "26 27 29 30 Corner",
+    "30 Straight",
+    "30 Straight",
+    "30 Straight",
+    "30 Straight",
+    "27 30 Split"
+   ],
+   "ms": 4110
+  },
+  {
+   "label": "33 36 Split",
+   "ok": true,
+   "tries": 15,
+   "seen": [
+    "36 Straight",
+    "35 36 Split",
+    "36 Straight",
+    "36 Straight",
+    "36 Straight",
+    "35 36 Split",
+    "32 33 35 36 Corner",
+    "35 Straight",
+    "36 Straight",
+    "35 Straight",
+    "36 Straight",
+    "36 Straight",
+    "32 33 35 36 Corner",
+    "36 Straight",
+    "33 36 Split"
+   ],
+   "ms": 10171
+  },
+  {
+   "label": "0 Straight",
+   "ok": true,
+   "tries": 1,
+   "seen": [
+    "0 Straight"
+   ],
+   "ms": 776
+  },
+  {
+   "label": "22 - 27 Six Line",
+   "ok": true,
+   "tries": 11,
+   "seen": [
+    "25 - 27 Street",
+    "3rd Dozen",
+    "25 - 27 Street",
+    "25 - 27 Street",
+    "25 - 27 Street",
+    "25 - 27 Street",
+    "25 - 27 Street",
+    "3rd Dozen",
+    "25 Straight",
+    "3rd Dozen",
+    "22 - 27 Six Line"
+   ],
+   "ms": 6764
+  },
+  {
+   "label": "29 Straight",
+   "ok": true,
+   "tries": 5,
+   "seen": [
+    "29 32 Split",
+    "28 29 31 32 Corner",
+    "29 32 Split",
+    "29 32 Split",
+    "29 Straight"
+   ],
+   "ms": 3382
+  },
+  {
+   "label": "10 - 15 Six Line",
+   "ok": true,
+   "tries": 11,
+   "seen": [
+    "2nd Dozen",
+    "2nd Dozen",
+    "13 - 15 Street",
+    "2nd Dozen",
+    "2nd Dozen",
+    "2nd Dozen",
+    "2nd Dozen",
+    "2nd Dozen",
+    "13 - 15 Street",
+    "2nd Dozen",
+    "10 - 15 Six Line"
+   ],
+   "ms": 6232
+  },
+  {
+   "label": "6 Straight",
+   "ok": true,
+   "tries": 3,
+   "seen": [
+    "6",
+    "5",
+    "6 Straight"
+   ],
+   "ms": 3160
+  },
+  {
+   "label": "17 Straight",
+   "ok": true,
+   "tries": 3,
+   "seen": [
+    "16 17 19 20 Corner",
+    "16 17 19 20 Corner",
+    "17 Straight"
+   ],
+   "ms": 1890
+  },
+  {
+   "label": "14 15 17 18 Corner",
+   "ok": true,
+   "tries": 7,
+   "seen": [
+    "17 18 Split",
+    "17 Straight",
+    "18 Straight",
+    "17 18 Split",
+    "17 18 Split",
+    "17 18 Split",
+    "14 15 17 18 Corner"
+   ],
+   "ms": 4414
+  },
+  {
+   "label": "10 - 12 Street",
+   "ok": false,
+   "tries": 15,
+   "seen": [
+    "10 - 15 Six Line",
+    "10 - 15 Six Line",
+    "10 - 15 Six Line",
+    "10 - 15 Six Line",
+    "10 - 15 Six Line",
+    "10 - 15 Six Line",
+    "10 - 15 Six Line",
+    "2nd Dozen",
+    "10 - 15 Six Line",
+    "2nd Dozen",
+    "10 Straight",
+    "10 13 Split",
+    "1st Dozen",
+    "13 - 15 Street",
+    "1st Dozen"
+   ],
+   "ms": 8939
+  }
+ ]
+}
